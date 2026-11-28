@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cooper's Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Cooper's custody calendar. Opens inside Family Hub (custody toggle) or on its own.
+   Rules come from custody.js. Notes and one-off swaps come from Family Hub's shared data. */
+:root{
+  --bg:#f6f7f3; --surface:#ffffff; --ink:#1c241e; --muted:#5f6b62; --line:#dfe4db;
+  --mum:#d6edd3; --mum-hol:#93cc8e; --mum-ink:#1f5a2a;
+  --dad:#fbf0b6; --dad-hol:#f0cf58; --dad-ink:#7a5a00;
+  --alert:#b8322a; --accent:#2d6a4f; --focus:#2d6a4f;
+  --font-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --r:10px; color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.45}
+[hidden]{display:none!important}
+.wrap{max-width:1280px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:16px}
+.embed .wrap{padding-top:12px}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0}
+h1{font-size:1.9rem;letter-spacing:-.01em}
+.sub{margin:2px 0 0;color:var(--muted)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.now{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;min-width:0}
+.now .sw{width:14px;height:40px;border-radius:4px;flex:none}
+.now b{font-family:var(--font-display);font-size:1.1rem}
+.now small{display:block;color:var(--muted)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.nav{display:flex;align-items:center;gap:8px}
+.nav h2{font-size:1.5rem;min-width:11ch;text-align:center}
+.iconbtn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:1.2rem;line-height:1}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700}
+select{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--surface);padding:7px 12px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.88rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:16px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
+.legend .redtxt{color:var(--alert);font-weight:700}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}}
+.cal{min-width:0}
+.dows{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:4px}
+.dows div{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:0 6px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cell{position:relative;min-height:108px;border-radius:8px;border:1px solid transparent;padding:6px 6px 14px;text-align:left;display:flex;flex-direction:column;gap:3px;min-width:0;overflow:hidden;color:var(--ink)}
+.cell.mum{background:var(--mum)} .cell.mum-hol{background:var(--mum-hol)}
+.cell.dad{background:var(--dad)} .cell.dad-hol{background:var(--dad-hol)}
+.cell.none{background:var(--surface);color:var(--muted)}
+.cell.out{opacity:.45}
+.cell.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.cell .num{display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.cell .num b{font-family:var(--font-display);font-size:1.05rem}
+.cell .num.we b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.cell .tag{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.cell.today .num b{background:var(--ink);color:var(--bg);border-radius:6px;padding:0 6px}
+.cell .ln{font-size:.74rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.cell .ln.red{color:var(--alert);font-weight:700}
+.cell .ln.co{font-weight:700}
+.cell .ln.sp{font-weight:700;color:var(--accent);border-left:3px solid var(--accent);padding-left:4px}
+.cell .ln.un{color:var(--accent);font-weight:700}
+.cell .night{margin-top:auto;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.cell .night.dad{color:var(--dad-ink)} .cell .night.mum{color:var(--mum-ink)}
+.strip{position:absolute;left:6px;right:6px;bottom:5px;height:5px;border-radius:3px;display:flex;overflow:hidden;background:var(--line)}
+.strip i{display:block;height:100%}
+.strip .mum{background:var(--mum-ink)} .strip .dad{background:var(--dad-ink)}
+.dots{display:none;gap:3px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--ink);display:block}
+.dots i.red{background:var(--alert)}
+@media (max-width:640px){
+  .cell{min-height:58px;padding:4px 4px 11px}
+  .cell .ln,.cell .tag,.cell .night{display:none}
+  .dots{display:flex}
+  .nav h2{font-size:1.2rem}
+  .dows div{padding:0 2px;font-size:.66rem}
+}
+.detail{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:14px;min-width:0}
+.detail h3{font-size:1.25rem}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-weight:700;font-size:.85rem}
+.pill.mum{background:var(--mum);color:var(--mum-ink)} .pill.dad{background:var(--dad);color:var(--dad-ink)}
+.pill.mum-hol{background:var(--mum-hol);color:var(--ink)} .pill.dad-hol{background:var(--dad-hol);color:var(--ink)}
+.tl{display:grid;gap:4px}
+.tl .bar{display:flex;height:16px;border-radius:5px;overflow:hidden;border:1px solid var(--line)}
+.tl .bar i{display:block;height:100%}
+.tl .bar .mum{background:var(--mum-hol)} .tl .bar .dad{background:var(--dad-hol)}
+.tl .ticks{display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.sect{display:grid;gap:6px}
+.sect h4{margin:0;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+.sect ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.sect li{display:flex;gap:8px;align-items:flex-start}
+.sect li .t{font-variant-numeric:tabular-nums;font-weight:700;min-width:62px}
+.sect li.red{color:var(--alert);font-weight:700}
+.empty{color:var(--muted);font-size:.9rem}
+.unote{background:var(--bg);border-radius:8px;padding:8px 10px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.unote p{margin:0;white-space:pre-wrap;min-width:0;overflow-wrap:anywhere}
+.linkbtn{border:0;background:none;color:var(--muted);text-decoration:underline;padding:0;font-size:.82rem;flex:none}
+form{display:grid;gap:8px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+label{font-size:.8rem;color:var(--muted);display:grid;gap:3px}
+input,textarea,form select{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 8px;width:100%;min-width:0}
+textarea{min-height:56px;resize:vertical}
+.msg{font-size:.82rem;color:var(--muted);min-height:1em}
+.tabs{display:flex;gap:6px}
+.tabs button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 10px;font-size:.85rem}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:10px}
+.panel h3{font-size:1.15rem}
+.up{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.up button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:10px;text-align:left;display:grid;gap:2px}
+.up .d{font-family:var(--font-display);font-weight:700}
+.up .w{font-size:.85rem;color:var(--muted)}
+.year{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.mini h4{margin:0 0 6px;font-family:var(--font-display);font-size:1rem}
+.mini .g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.mini .g button,.mini .g span{aspect-ratio:1;max-width:100%;border:0;border-radius:3px;font-size:.66rem;padding:0;display:grid;place-items:center;font-variant-numeric:tabular-nums;color:var(--ink)}
+.mini .g button.mum{background:var(--mum)} .mini .g button.mum-hol{background:var(--mum-hol)}
+.mini .g button.dad{background:var(--dad)} .mini .g button.dad-hol{background:var(--dad-hol)}
+.mini .g button.none{background:var(--bg);color:var(--muted)}
+.mini .g button.mk{box-shadow:inset 0 0 0 2px var(--alert)}
+.mini .g button.spd{box-shadow:inset 0 0 0 2px var(--accent);font-weight:700}
+.dots i.sp{background:var(--accent)}
+.mini .g button.today{outline:2px solid var(--ink);outline-offset:-1px}
+.rules{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
+.rules summary{font-family:var(--font-display);font-weight:700;font-size:1.1rem;cursor:pointer}
+.rules .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 28px;margin-top:10px}
+.rules h4{margin:10px 0 4px;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.rules ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.rules table{border-collapse:collapse;font-size:.88rem;width:100%}
+.rules td,.rules th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.foot{color:var(--muted);font-size:.82rem;max-width:75ch}
+@media (prefers-reduced-motion:no-preference){.cell{transition:box-shadow .12s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Cooper's Calendar</h1>
+      <p class="sub">Who Cooper is with, changeovers and school holidays. A planning guide for Becc and Aaron.</p>
+    </div>
+    <div class="now" id="nowCard" aria-live="polite"></div>
+  </header>
+
+  <div class="toolbar">
+    <div class="nav">
+      <button class="iconbtn" id="prev" aria-label="Previous">&#8249;</button>
+      <h2 id="label"></h2>
+      <button class="iconbtn" id="next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="tools">
+      <button class="btn" id="todayBtn">Today</button>
+      <select id="jumpMonth" aria-label="Month"></select>
+      <select id="jumpYear" aria-label="Year"></select>
+      <div class="seg" role="group" aria-label="View">
+        <button id="vMonth" data-view="month" aria-pressed="true">Month</button>
+        <button id="vYear" data-view="year" aria-pressed="false">Year</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><i style="background:var(--mum)"></i>Mum (Becc)</span>
+    <span><i style="background:var(--dad)"></i>Dad (Paul)</span>
+    <span><i style="background:var(--mum-hol)"></i>Mum, school holidays</span>
+    <span><i style="background:var(--dad-hol)"></i>Dad, school holidays</span>
+    <span>Colour = who has Cooper overnight; bottom bar = 6am to 10pm</span>
+    <span class="redtxt">Red text = term start/end or holiday change</span>
+    <span><i style="border:2px solid var(--accent)"></i>Special occasion (birthdays, Easter, Christmas, Mother's/Father's Day)</span>
+    <span><b>Underlined date</b> = weekend</span>
+  </div>
+
+  <div class="layout">
+    <section class="cal" id="cal" aria-label="Calendar"></section>
+    <aside class="detail" id="detail" aria-live="polite"></aside>
+  </div>
+
+  <section class="panel">
+    <h3>Coming up</h3>
+    <div class="up" id="upcoming"></div>
+  </section>
+
+  <details class="rules" id="rules">
+    <summary>How the calendar works</summary>
+    <div class="cols">
+      <div>
+        <h4>School terms (agreed pattern)</h4>
+        <ul>
+          <li><b>Week 1</b> restarts at the start of every term.</li>
+          <li><b>Week 1:</b> Monday 3:00pm pick-up from school for an overnight with Dad, who drops Cooper at school on Tuesday; Mum picks up Tuesday afternoon. Then Friday after school Dad picks up for the weekend.</li>
+          <li><b>Week 2:</b> the weekend runs into Monday: Dad does the school drop-off and pick-up and returns Cooper to Mum's home at 7:00pm. No other Dad time until the following Monday.</li>
+          <li>This replaces the Wednesday visits and overnights in Orders 4.9 and 4.10, as agreed.</li>
+          <li><b>First Monday of term:</b> the Week 1 overnight only happens if that Monday is a school day. If it is a school development day it is still holidays, so there is no overnight.</li>
+          <li>Monday overnights on a public holiday show a 3:00pm pick-up from Mum's home. Times are often arranged on the day.</li>
+        </ul>
+        <h4>School holidays (Order 5.5)</h4>
+        <ul>
+          <li>Holidays start when school finishes on the last student day (3:00pm) and end 5:00pm on the Sunday before the new term (Order 12).</li>
+          <li><b>Terms 1, 2, 3:</b> even years Dad has the first half, odd years the second half. The changeover is 9:00am on the halfway day.</li>
+          <li><b>Summer (Term 4):</b> week about in 7-day blocks from the last school day, changing at 9:00am on the same weekday. Even years Dad has the first week, odd years the second week, then alternating.</li>
+          <li>Holidays override the Week 1 / Week 2 pattern.</li>
+        </ul>
+        <h4>Agreed arrangements</h4>
+        <ul id="agreedList"></ul>
+      </div>
+      <div>
+        <h4>Special occasions (Orders 6 to 8)</h4>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Day</th><th>Even years</th><th>Odd years</th></tr></thead>
+          <tbody>
+            <tr><td>Christmas</td><td>Mum 4pm Eve to noon Xmas; Dad noon Xmas to noon Boxing Day</td><td>Dad 4pm Eve to noon Xmas; Mum noon Xmas to noon Boxing Day</td></tr>
+            <tr><td>Easter</td><td>Dad 4pm Sat to noon Sun; Mum noon Sun to 4pm Mon</td><td>Mum 4pm Sat to noon Sun; Dad noon Sun to 4pm Mon</td></tr>
+            <tr><td>Cooper's birthday 15 Dec</td><td>Mum 5pm 14th to school (or noon); Dad after school (or 2pm) to 7pm</td><td>Dad 5pm 14th to school (or noon); Mum after school (or 2pm) to 7pm</td></tr>
+            <tr><td>Father's Day / Dad's birthday 22 Jan</td><td colspan="2">Dad 9am to 4pm if Cooper is not already with him</td></tr>
+            <tr><td>Mother's Day / Mum's birthday 6 Mar</td><td colspan="2">Mum 9am to 4pm if Cooper is not already with her</td></tr>
+          </tbody>
+        </table></div>
+        <p class="foot">Special occasions sit on top of the normal pattern. They change the times inside a block, never its length, and they don't reset the week cycle.</p>
+        <h4>Changeovers (Order 12)</h4>
+        <ul>
+          <li>Pick-up and drop-off are always Dad's responsibility.</li>
+          <li>Changeovers happen at school when they fall on a school day at the start or end of school; otherwise at Mum's home.</li>
+          <li>Holiday changeovers are 9:00am unless agreed otherwise.</li>
+        </ul>
+      </div>
+    </div>
+    <h4>NSW term dates used (Eastern division, student days)</h4>
+    <div class="tablewrap"><table id="termTable"></table></div>
+    <p class="foot">Source: NSW Department of Education term calendars. 2028 student days aren't published yet. The calendar assumes students start the day after a Monday development day in Terms 2 to 4 and on Wed 2 Feb in Term 1, and the department's last day of Term 4. Check these when the school confirms. Agreed arrangements and one-off changes are shown on top of everything else. This is a planning guide, not a legal document.</p>
+  </details>
+</div>
+
+<script src="custody/custody.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v); } kids.flat().forEach(k => k != null && e.append(k)); return e; };
+  // Inside Family Hub, notes and one-off changes come from (and are saved to) Family Hub's shared data.
+  let P = null; try { if (window.parent !== window && window.parent.FHCustody) P = window.parent.FHCustody; } catch (e) {}
+  if (P) document.documentElement.classList.add("embed");
+  const now = new Date();
+  const TODAY = di(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  const NOW_T = TODAY * DAY + now.getHours() * 60 + now.getMinutes();
+  const clampDay = i => Math.min(Math.max(i, RANGE_START), RANGE_END);
+
+  let state = { view: "month", sel: clampDay(TODAY) };
+  try { const v = localStorage.getItem("cooper-view"); if (v === "year" || v === "month") state.view = v; } catch (e) {}
+  if (P && P.selected) { try { const s = P.selected(); if (s) state.sel = clampDay(fromIso(s)); } catch (e) {} }
+  let userNotes = [], userChanges = [], canEdit = false, dbState = P ? "on" : "off";
+
+  const cls = d => !d.inRange ? "none" : d.night + (d.hol ? "-hol" : "");
+
+  /* ---------- selectors ---------- */
+  for (let m = 0; m < 12; m++) $("#jumpMonth").append(el("option", { value: m, text: MON[m] }));
+  for (let y = 2026; y <= 2028; y++) $("#jumpYear").append(el("option", { value: y, text: y }));
+  $("#jumpMonth").addEventListener("change", () => jump());
+  $("#jumpYear").addEventListener("change", () => jump());
+  function jump() { const y = +$("#jumpYear").value, m = +$("#jumpMonth").value + 1; state.sel = clampDay(di(y, m, Math.min(ymd(state.sel)[2], 28))); render(); }
+  $("#prev").addEventListener("click", () => step(-1));
+  $("#next").addEventListener("click", () => step(1));
+  function step(n) {
+    let [y, m] = ymd(state.sel);
+    if (state.view === "year") y += n; else { m += n; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } }
+    state.sel = clampDay(di(y, m, 1)); render();
+  }
+  $("#todayBtn").addEventListener("click", () => { state.sel = clampDay(TODAY); state.view = "month"; render(); });
+  document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { state.view = b.dataset.view; try { localStorage.setItem("cooper-view", state.view); } catch (e) {} render(); }));
+
+  /* ---------- month ---------- */
+  function renderMonth() {
+    const [y, m] = ymd(state.sel);
+    const first = di(y, m, 1), start = first - ((dow(first) + 6) % 7);
+    const next = m === 12 ? di(y + 1, 1, 1) : di(y, m + 1, 1);
+    const end = next + ((7 - ((dow(next) + 6) % 7)) % 7);
+    const grid = el("div", { class: "grid", role: "grid" });
+    for (let i = start; i < end; i++) {
+      const d = dayInfo(i), [, mm, dd] = ymd(i);
+      const lines = [];
+      const un = userNotes.filter(n => n.date === iso(i));
+      d.notes.filter(n => n.k === "red").forEach(n => lines.push(el("div", { class: "ln red", text: n.text })));
+      if (d.ph) lines.push(el("div", { class: "ln", text: d.ph }));
+      d.notes.filter(n => n.k === "sp").forEach(n => lines.push(el("div", { class: "ln sp", text: n.text })));
+      if (d.inRange) d.trans.forEach(t => lines.push(el("div", { class: "ln co", text: `${fmtTime(t.t % DAY)} to ${NAME[t.to]} · ${t.place === "School" ? "School" : t.place}` })));
+      if (d.inRange && d.mumPickup) lines.push(el("div", { class: "ln red", text: "3:00pm Mum picks up from school" }));
+      un.forEach(n => lines.push(el("div", { class: "ln un", text: n.text })));
+      const wk = d.notes.find(n => n.k === "week");
+      const strip = el("div", { class: "strip", "aria-hidden": "true" });
+      if (d.inRange) {
+        const a = T(i, 6), b = T(i, 22);
+        d.segs.forEach(s => { const s0 = Math.max(s.s, a), s1 = Math.min(s.e, b); if (s1 > s0) strip.append(el("i", { class: s.who, style: `width:${((s1 - s0) / (b - a)) * 100}%` })); });
+      }
+      const dots = el("div", { class: "dots", "aria-hidden": "true" });
+      if (d.trans.length && d.inRange) dots.append(el("i"));
+      if (d.notes.some(n => n.k === "red")) dots.append(el("i", { class: "red" }));
+      if (d.notes.some(n => n.k === "sp")) dots.append(el("i", { class: "sp" }));
+      const label = `${fmtDayY(i)}. ${d.inRange ? "With " + NAME[d.night] + " overnight" : "Outside calendar range"}${d.trans.length ? ", " + d.trans.length + " changeover" + (d.trans.length > 1 ? "s" : "") : ""}`;
+      const cell = el("button", {
+        class: `cell ${cls(d)}${mm !== m ? " out" : ""}${i === state.sel ? " sel" : ""}${i === TODAY ? " today" : ""}`,
+        "aria-label": label, "aria-pressed": i === state.sel ? "true" : "false",
+        onclick: () => { state.sel = i; render(); }
+      },
+        el("div", { class: "num" + (dow(i) === 0 || dow(i) === 6 ? " we" : "") }, el("b", { text: dd }), el("span", { class: "tag", text: d.hol ? "Hols" : (wk ? wk.text : "") })),
+        lines, d.inRange ? el("div", { class: "night " + d.night, text: "Overnight: " + NAME[d.night] }) : null, dots, strip);
+      grid.append(cell);
+    }
+    const dows = el("div", { class: "dows", "aria-hidden": "true" }, ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(t => el("div", { text: t })));
+    $("#cal").replaceChildren(dows, grid);
+    $("#label").textContent = `${MON[m - 1]} ${y}`;
+  }
+
+  /* ---------- year ---------- */
+  function renderYear() {
+    const [y] = ymd(state.sel);
+    const wrap = el("div", { class: "year" });
+    for (let m = 1; m <= 12; m++) {
+      const first = di(y, m, 1), lead = (dow(first) + 6) % 7, len = (m === 12 ? di(y + 1, 1, 1) : di(y, m + 1, 1)) - first;
+      const g = el("div", { class: "g" });
+      ["M", "T", "W", "T", "F", "S", "S"].forEach(t => g.append(el("span", { text: t, style: "color:var(--muted);aspect-ratio:auto" })));
+      for (let k = 0; k < lead; k++) g.append(el("span"));
+      for (let k = 0; k < len; k++) {
+        const i = first + k, d = dayInfo(i);
+        g.append(el("button", { class: `${cls(d)}${d.notes.some(n => n.k === "sp") ? " spd" : d.notes.some(n => n.k === "red") ? " mk" : ""}${i === TODAY ? " today" : ""}`, "aria-label": `${fmtDayY(i)}, with ${NAME[d.night]}`, text: k + 1, onclick: () => { state.sel = i; state.view = "month"; render(); } }));
+      }
+      wrap.append(el("div", { class: "mini" }, el("h4", { text: MON[m - 1] }), g));
+    }
+    $("#cal").replaceChildren(wrap);
+    $("#label").textContent = String(y);
+  }
+
+  /* ---------- detail ---------- */
+  function renderDetail() {
+    const i = state.sel, d = dayInfo(i);
+    const box = $("#detail"); box.replaceChildren();
+    box.append(el("div", {}, el("h3", { text: fmtDayY(i) }),
+      d.inRange ? el("div", { style: "display:flex;gap:6px;flex-wrap:wrap;margin-top:6px" },
+        el("span", { class: "pill " + cls(d), text: `With ${NAME[d.night]} overnight` }),
+        d.hol ? el("span", { class: "pill", style: "border:1px solid var(--line)", text: `Term ${d.hol.n} school holidays` }) : null) : el("p", { class: "empty", text: "Outside the calendar range (Jan 2026 to Dec 2028)." })));
+    if (!d.inRange) return;
+    const bar = el("div", { class: "bar" });
+    d.segs.forEach(s => bar.append(el("i", { class: s.who, title: `${NAME[s.who]} ${fmtTime(s.s % DAY)} to ${s.e % DAY ? fmtTime(s.e % DAY) : "midnight"}`, style: `width:${((s.e - s.s) / DAY) * 100}%` })));
+    box.append(el("div", { class: "tl" }, bar, el("div", { class: "ticks" }, ["12am", "6am", "12pm", "6pm", "12am"].map(t => el("span", { text: t })))));
+    const co = el("ul");
+    d.trans.forEach(t => co.append(el("li", {}, el("span", { class: "t", text: fmtTime(t.t % DAY) }), el("span", { text: `${changeoverText(t)}. ${NAME[t.from]} to ${NAME[t.to]}.` }))));
+    if (d.mumPickup) co.append(el("li", { class: "red" }, el("span", { class: "t", text: "3:00pm" }), el("span", { text: "Mum picks Cooper up from school (after Dad's overnight)." })));
+    box.append(el("div", { class: "sect" }, el("h4", { text: "Changeovers" }), d.trans.length ? co : el("p", { class: "empty", text: `No changeover. Cooper is with ${NAME[d.segs[0].who]} all day.` })));
+    if (d.run) {
+      const r = d.run;
+      const txt = r.am === r.pm ? `${NAME[r.am]} does the school drop-off and pick-up.` : `${NAME[r.am]} does the school drop-off; ${NAME[r.pm]} has him after school.`;
+      box.append(el("div", { class: "sect" }, el("h4", { text: "School day" }), el("p", { style: "margin:0", text: txt })));
+    } else if (!d.hol && dow(i) > 0 && dow(i) < 6) {
+      box.append(el("div", { class: "sect" }, el("h4", { text: "School" }), el("p", { class: "empty", style: "margin:0", text: "No school today." })));
+    }
+    const nl = el("ul");
+    d.notes.filter(n => n.k !== "week").forEach(n => nl.append(el("li", { class: n.k === "red" ? "red" : "", text: n.text })));
+    if (d.ph) nl.append(el("li", { text: `Public holiday: ${d.ph}` }));
+    const wk = d.notes.find(n => n.k === "week"); if (wk && !d.hol) nl.append(el("li", { text: `${wk.text} of the term cycle starts` }));
+    CHANGES.filter(c => c.s < T(i + 1, 0) && c.e > T(i, 0)).forEach(c => nl.append(el("li", { style: "color:var(--accent);font-weight:700", text: `${c.agreed ? "Agreed arrangement" : "Agreed change"}: ${NAME[c.who]} from ${fmtDay(Math.floor(c.s / DAY))} ${fmtTime(c.s % DAY)} to ${fmtDay(Math.floor(c.e / DAY))} ${fmtTime(c.e % DAY)}${c.why ? ". " + c.why : ""}` })));
+    box.append(el("div", { class: "sect" }, el("h4", { text: "Notes" }), nl.children.length ? nl : el("p", { class: "empty", style: "margin:0", text: "Nothing special on this day." })));
+    box.append(renderMine(i));
+  }
+
+  let formTab = "note";
+  function renderMine(i) {
+    const s = el("div", { class: "sect" }, el("h4", { text: "Notes and one-off changes" }));
+    if (dbState === "off") { s.append(el("p", { class: "empty", text: "Open this from Family Hub (📅 → Custody) to see and add notes and one-off changes." })); return s; }
+    const dayIso = iso(i);
+    userNotes.filter(n => n.date === dayIso).forEach(n => s.append(el("div", { class: "unote" }, el("p", { text: n.text }), canEdit ? el("button", { class: "linkbtn", text: "Delete", onclick: () => del("notes", n.id) }) : null)));
+    userChanges.filter(c => c.startDate <= dayIso && c.endDate >= dayIso).forEach(c => s.append(el("div", { class: "unote" }, el("p", { text: `${NAME[c.who]} has Cooper ${c.startDate} ${c.startTime} to ${c.endDate} ${c.endTime}${c.place ? " · changeover at " + c.place : ""}${c.note ? "\n" + c.note : ""}` }), canEdit ? el("button", { class: "linkbtn", text: "Remove", onclick: () => del("changes", c.id) }) : null)));
+    if (!canEdit) { if (!s.querySelector(".unote")) s.append(el("p", { class: "empty", text: "No notes for this day." })); return s; }
+    const tabs = el("div", { class: "tabs", role: "tablist" },
+      el("button", { role: "tab", "aria-selected": formTab === "note" ? "true" : "false", text: "Add note", onclick: () => { formTab = "note"; renderDetail(); } }),
+      el("button", { role: "tab", "aria-selected": formTab === "change" ? "true" : "false", text: "Add one-off change", onclick: () => { formTab = "change"; renderDetail(); } }));
+    s.append(tabs);
+    const msg = el("div", { class: "msg", id: "formMsg" });
+    if (formTab === "note") {
+      const f = el("form", {}, el("label", {}, "Note for " + fmtDay(i), el("textarea", { id: "noteText", required: "", placeholder: "e.g. Basketball grading 10am, Dad taking him" })), el("button", { class: "btn primary", type: "submit", text: "Save note" }), msg);
+      f.addEventListener("submit", ev => { ev.preventDefault(); const text = f.querySelector("#noteText").value.trim(); if (!text) return; save("notes", { date: dayIso, text, created: Date.now() }, msg); });
+      s.append(f);
+    } else {
+      const f = el("form", {},
+        el("div", { class: "row" }, el("label", {}, "From date", el("input", { id: "cStartD", type: "date", value: dayIso, required: "" })), el("label", {}, "Time", el("input", { id: "cStartT", type: "time", value: "09:00", required: "" }))),
+        el("div", { class: "row" }, el("label", {}, "To date", el("input", { id: "cEndD", type: "date", value: dayIso, required: "" })), el("label", {}, "Time", el("input", { id: "cEndT", type: "time", value: "17:00", required: "" }))),
+        el("div", { class: "row" },
+          el("label", {}, "Cooper is with", el("select", { id: "cWho" }, el("option", { value: "dad", text: "Dad (Paul)" }), el("option", { value: "mum", text: "Mum (Becc)" }))),
+          el("label", {}, "Changeover at", el("select", { id: "cPlace" }, el("option", { value: "", text: "Work it out" }), el("option", { value: "Mum's home", text: "Mum's home" }), el("option", { value: "School", text: "School" }), el("option", { value: "Dad's home", text: "Dad's home" })))),
+        el("label", {}, "Note", el("input", { id: "cNote", type: "text", placeholder: "e.g. Swapped weekend for Paul's work trip" })),
+        el("button", { class: "btn primary", type: "submit", text: "Save change" }), msg);
+      f.addEventListener("submit", ev => {
+        ev.preventDefault();
+        const c = { startDate: f.querySelector("#cStartD").value, startTime: f.querySelector("#cStartT").value, endDate: f.querySelector("#cEndD").value, endTime: f.querySelector("#cEndT").value, who: f.querySelector("#cWho").value, place: f.querySelector("#cPlace").value, note: f.querySelector("#cNote").value.trim(), created: Date.now() };
+        if (`${c.endDate}T${c.endTime}` <= `${c.startDate}T${c.startTime}`) { msg.textContent = "The end needs to be after the start."; return; }
+        save("changes", c, msg);
+      });
+      s.append(f);
+    }
+    return s;
+  }
+  function save(col, data, msg) {
+    msg.textContent = "Enter the parent PIN to save…";
+    P.add(col, data, ok => { const m = document.getElementById("formMsg"); if (m) m.textContent = ok ? "Saved. Shared with every Family Hub device." : "Not saved."; });
+  }
+  function del(col, id) { P.del(col, id); }
+
+  /* ---------- now + upcoming ---------- */
+  function nextTransitions(fromT, n) {
+    const out = [];
+    for (let i = Math.floor(fromT / DAY); i <= RANGE_END + 40 && out.length < n; i++) {
+      const d = dayInfo(i); d.trans.forEach(t => { if (t.t > fromT && out.length < n) out.push({ ...t, day: i }); });
+    }
+    return out;
+  }
+  function renderNow() {
+    const card = $("#nowCard");
+    if (TODAY < RANGE_START || TODAY > RANGE_END) { card.replaceChildren(el("div", {}, el("b", { text: "Outside calendar range" }))); return; }
+    const who = carer(NOW_T), nx = nextTransitions(NOW_T, 1)[0], hol = holidayOf(TODAY);
+    card.replaceChildren(el("span", { class: "sw", style: `background:var(--${who}${hol ? "-hol" : ""})` }),
+      el("div", {}, el("small", { text: "Right now" }), el("b", { text: `Cooper is with ${NAME[who]}` }), nx ? el("small", { text: `Until ${fmtDay(nx.day)}, ${fmtTime(nx.t % DAY)}: ${changeoverText(nx)}` }) : null));
+  }
+  function renderUpcoming() {
+    const from = Math.max(NOW_T, RANGE_START * DAY);
+    const list = nextTransitions(from, 8);
+    $("#upcoming").replaceChildren(...list.map(t => el("button", { onclick: () => { state.sel = t.day; state.view = "month"; render(); } },
+      el("span", { class: "d", text: `${fmtDay(t.day)} · ${fmtTime(t.t % DAY)}` }),
+      el("span", { text: `${NAME[t.from]} to ${NAME[t.to]}` }),
+      el("span", { class: "w", text: changeoverText(t) }))));
+  }
+  function renderTerms() {
+    const tb = $("#termTable");
+    tb.replaceChildren(el("thead", {}, el("tr", {}, ["Year", "Term", "Students start", "Last day", "Holidays end (5pm)"].map(t => el("th", { text: t })))),
+      el("tbody", {}, TERMS.map((t, j) => el("tr", {}, el("td", { text: t.y }), el("td", { text: t.n }), el("td", { text: fmtDay(t.S) + (t.prov ? " *" : "") }), el("td", { text: fmtDay(t.L) + (t.prov ? " *" : "") }), el("td", { text: fmtDayY(HOLS[j].endDay) + (HOLS[j].prov ? " *" : "") })))));
+    const al = $("#agreedList");
+    al.replaceChildren(...(AGREED.length ? AGREED.map(a => el("li", { text: `${NAME[a.who]}: ${a.startDate} ${a.startTime} to ${a.endDate} ${a.endTime}${a.place ? " (changeover at " + a.place + ")" : ""}${a.note ? ". " + a.note : ""}` })) : [el("li", { text: "None yet. Ask Claude to add one to custody.js." })]));
+  }
+
+  function render() {
+    const [y, m] = ymd(state.sel);
+    $("#jumpMonth").value = m - 1; $("#jumpYear").value = y;
+    $("#vMonth").setAttribute("aria-pressed", state.view === "month"); $("#vYear").setAttribute("aria-pressed", state.view === "year");
+    $("#jumpMonth").hidden = state.view === "year";
+    state.view === "year" ? renderYear() : renderMonth();
+    renderDetail(); renderNow(); renderUpcoming();
+  }
+
+  /* ---------- notes & one-off changes from Family Hub ---------- */
+  function loadShared() {
+    if (!P) { rebuild([]); return; }
+    try {
+      const d = P.data();
+      userNotes = (d.notes || []).slice().sort((a, b) => (a.created || 0) - (b.created || 0));
+      userChanges = (d.changes || []).slice();
+      canEdit = true; dbState = "on";
+    } catch (e) { dbState = "off"; }
+    rebuild(userChanges);
+  }
+  window.fhRefresh = () => { loadShared(); render(); }; // Family Hub calls this when shared data changes
+  loadShared(); renderTerms(); render();
+})();
+</script>
+</body>
+</html>

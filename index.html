@@ -33,6 +33,27 @@ button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit
 #tabs{flex:1;display:flex;justify-content:center}
 #tabs button{font-family:var(--fun);font-size:20px;font-weight:500;padding:12px 26px;border-radius:40px;margin:0 6px;color:#cdd5ee}
 #tabs button.on{background:#fff;color:var(--navy)}
+.cbar{position:absolute;left:6px;right:6px;bottom:4px;height:6px;border-radius:3px;display:flex;overflow:hidden;background:#ece9e2}
+.cbar i{display:block;height:100%}
+.cbar .mum{background:#6dbb69} .cbar .dad{background:#efc12b}
+.mcell{padding-bottom:13px}
+.whead{position:relative;padding-bottom:14px!important}
+.whead .cbar{left:10px;right:10px;bottom:3px}
+.ccard{background:#f6f7f3;border:1px solid #dfe4db;border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:14px}
+.ccard .ch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:15px}
+.ccard .ch b{font-family:var(--fun);font-weight:600;font-size:17px}
+.ccard .sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.ccard .sw.mum{background:#6dbb69} .ccard .sw.dad{background:#efc12b}
+.ccard .tlb{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:8px 0 2px;background:#ece9e2}
+.ccard .tlb i{display:block;height:100%} .ccard .tlb .mum{background:#6dbb69} .ccard .tlb .dad{background:#efc12b}
+.ccard .tk{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.ccard ul{margin:8px 0 0;padding:0;list-style:none}
+.ccard li{margin:3px 0} .ccard li .t{font-weight:800;display:inline-block;min-width:62px}
+.ccard li.red{color:#b8322a;font-weight:700} .ccard li.sp{color:#2d6a4f;font-weight:700}
+.ccard .open{margin-top:8px;font-size:14px;padding:6px 12px}
+.ctog{margin-left:10px!important;background:#fff;border:1px solid var(--line)}
+.ctog .sw{width:10px;height:10px;border-radius:2px;display:inline-block;vertical-align:middle;margin-left:2px}
+#cframe{flex:1;width:100%;height:100%;border:0;border-radius:18px;background:#f6f7f3}
 .gstat{font-size:22px;width:44px;height:44px;border-radius:50%;background:transparent;margin-right:6px}
 .gstat.bad{background:#fee2e2}
 .gbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
@@ -267,6 +288,7 @@ button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit
 <canvas id="fx"></canvas>
 <div id="toast"></div>
 
+<script src="custody/custody.js"></script>
 <script>
 /* QR code generator — QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT licence (http://www.d-project.com/). Bundled for Family Hub. */
 var QRLib=(function(){ var M={}; function req(n){ return M[n.replace('./','')]; }
@@ -1647,7 +1669,7 @@ function defaults(){
       {id:uid(),name:'Special day out',icon:'🎟️',cost:300,kidId:null}
     ],
     log:[],
-    settings:{pin:'1234',weekStart:1,bonus:2,sound:true,home:'cal',idleMin:3,family:'Family Hub'}
+    settings:{pin:'1234',weekStart:1,bonus:2,sound:true,home:'cal',idleMin:3,family:'Family Hub',custodyBar:true,custody:[],custodyNotes:[]}
   };
 }
 var S=load();
@@ -1697,7 +1719,7 @@ function evTime(e){ return e.bday?'Birthday':e.allDay?'All day':fmtTime(e.start)
    Talks to the Family Hub helper script in the family Google account.
    The link + key are kept on each device only (never in the GitHub files). */
 var GKEY=KEY+'.google', GCAL=KEY+'.gcal', GBASE=KEY+'.base';
-var SH_KEYS=['pin','bonus','weekStart','family']; // settings shared between devices
+var SH_KEYS=['pin','bonus','weekStart','family','custody','custodyNotes']; // settings shared between devices
 function lsGet(k){ try{ var r=localStorage.getItem(k); return r?JSON.parse(r):null; }catch(e){ return null; } }
 function lsSet(k,v){ try{ if(v==null) localStorage.removeItem(k); else localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 var G={cfg:lsGet(GKEY)||{}, events:[], base:lsGet(GBASE), syncing:false, again:false, lastCal:0, err:'', st:'', t:null};
@@ -1770,14 +1792,14 @@ function syncNow(quiet,forced){
 function applyRemote(d,L){
   var N=snap(), changed=false;
   ['members','chores','rewards'].forEach(function(t){ if(N[t]===L[t]&&JSON.stringify(d[t])!==N[t]){ S[t]=d[t]; changed=true; } });
-  if(N.settings===L.settings) SH_KEYS.forEach(function(k){ if(d.settings[k]!==undefined&&d.settings[k]!==S.settings[k]){ S.settings[k]=d.settings[k]; changed=true; } });
+  if(N.settings===L.settings) SH_KEYS.forEach(function(k){ if(d.settings[k]!==undefined&&JSON.stringify(d.settings[k])!==JSON.stringify(S.settings[k])){ S.settings[k]=d.settings[k]; changed=true; } });
   var ls=idSet(L.log), ns=idSet(N.log), rs=idSet(d.log.map(function(l){return l.id;}));
   var added=S.log.filter(function(l){ return !ls[l.id]&&!rs[l.id]; }), gone=idSet(L.log.filter(function(id){ return !ns[id]; }));
   var log=d.log.filter(function(l){ return !gone[l.id]; }).concat(added);
   if(JSON.stringify(log.map(function(l){return l.id;}))!==JSON.stringify(N.log)) changed=true;
   S.log=log;
   G.base=baseFrom(d); lsSet(GBASE,G.base); G.cfg.rev=d.rev; lsSet(GKEY,G.cfg); saveLocal();
-  if(changed) safeRender();
+  if(changed){ custodyChanged(); safeRender(); }
   if(dirty()) scheduleSync();
 }
 function dirty(){ var s=snap(),b=G.base; if(!b) return true; return s.members!==b.members||s.chores!==b.chores||s.rewards!==b.rewards||s.settings!==b.settings||s.log.join()!==b.log.join(); }
@@ -1841,6 +1863,38 @@ function moveLocalEvents(){
   toast('Moving '+list.length+' events…'); return next();
 }
 
+/* =================== Cooper's custody (rules in custody.js) =================== */
+var CU=(typeof Custody!=='undefined')?Custody:null, CUK=null;
+function cu(){ if(!CU) return null; var k=JSON.stringify(S.settings.custody||[]); if(k!==CUK){ CU.rebuild(S.settings.custody||[]); CUK=k; } return CU; }
+function cuDay(d){ var c=cu(); if(!c||S.settings.custodyBar===false) return null; var x=c.dayInfo(c.di(d.getFullYear(),d.getMonth()+1,d.getDate())); return x.inRange?x:null; }
+function cuSegs(x,a,b){ var h=''; x.segs.forEach(function(s){ var s0=Math.max(s.s,a),s1=Math.min(s.e,b); if(s1>s0) h+='<i class="'+s.who+'" style="width:'+((s1-s0)/(b-a)*100)+'%"></i>'; }); return h; }
+function cuBar(d){ var x=cuDay(d); if(!x) return ''; var a=x.i*1440;
+  return '<div class="cbar" title="Cooper: '+CU.NAME[x.night]+' overnight'+(x.trans.length?', changeover today':'')+'">'+cuSegs(x,a+360,a+1320)+'</div>'; }
+function cuCard(d){
+  var x=cuDay(d); if(!x) return ''; var a=x.i*1440, N=CU.NAME, li='';
+  x.trans.forEach(function(t){ li+='<li><span class="t">'+CU.fmtTime(t.t%1440)+'</span>'+esc(CU.changeoverText(t))+'</li>'; });
+  if(x.mumPickup) li+='<li class="red"><span class="t">3:00pm</span>Mum picks Cooper up from school</li>';
+  x.notes.forEach(function(n){ if(n.k==='red'||n.k==='sp') li+='<li class="'+n.k+'">'+esc(n.text)+'</li>'; });
+  var dIso=CU.iso(x.i), changes=(S.settings.custody||[]).filter(function(c){return c.startDate<=dIso&&c.endDate>=dIso;});
+  changes.forEach(function(c){ var f=function(dd,tt){ var m=tt.split(':'); return CU.fmtDay(CU.fromIso(dd))+' '+CU.fmtTime((+m[0])*60+(+m[1]||0)); }; li+='<li class="sp">One-off change: '+N[c.who]+' '+esc(f(c.startDate,c.startTime)+' – '+f(c.endDate,c.endTime))+(c.note?' · '+esc(c.note):'')+'</li>'; });
+  (S.settings.custodyNotes||[]).forEach(function(n){ if(n.date===dIso) li+='<li>📝 '+esc(n.text)+'</li>'; });
+  var run='';
+  if(x.run) run=x.run.am===x.run.pm?N[x.run.am]+' does the school drop-off and pick-up.':N[x.run.am]+' does the school drop-off; '+N[x.run.pm]+' has him after school.';
+  return '<div class="ccard"><div class="ch"><span class="sw '+x.night+'"></span><b>Cooper</b> with '+N[x.night]+' overnight'+(x.hol?' · Term '+x.hol.n+' holidays':'')+'</div>'+
+    '<div class="tlb">'+cuSegs(x,a,a+1440)+'</div><div class="tk"><span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>12am</span></div>'+
+    (li?'<ul>'+li+'</ul>':'<div style="margin-top:6px;color:var(--muted)">No changeover. With '+N[x.segs[0].who]+' all day.</div>')+
+    (run?'<div style="margin-top:6px">🎒 '+run+'</div>':'')+
+    '<button class="btn sm open" data-act="cview" data-d="'+ds(d)+'">Open custody calendar ›</button></div>';
+}
+function custodyChanged(){ CUK=null; var f=$('cframe'); try{ if(f&&f.contentWindow&&f.contentWindow.fhRefresh) f.contentWindow.fhRefresh(); }catch(e){} }
+/* custody.html (inside Family Hub) reads and saves notes / one-off changes through this */
+window.FHCustody={
+  data:function(){ return {changes:S.settings.custody||[], notes:S.settings.custodyNotes||[]}; },
+  selected:function(){ return ds(M.sel||today()); },
+  add:function(kind,obj,cb){ requirePin(function(){ obj.id=uid(); var k=kind==='notes'?'custodyNotes':'custody'; S.settings[k]=(S.settings[k]||[]).concat([obj]); save(); custodyChanged(); toast('✅ Saved for Cooper'); cb&&cb(true); }); },
+  del:function(kind,id){ requirePin(function(){ var k=kind==='notes'?'custodyNotes':'custody'; S.settings[k]=(S.settings[k]||[]).filter(function(x){return x.id!==id;}); save(); custodyChanged(); toast('🗑️ Removed'); }); }
+};
+
 /* =================== Chores logic =================== */
 function weekKey(d){ return 'W'+ds(startOfWeek(d)); }
 function isDone(choreId,key){ for(var i=0;i<S.log.length;i++){ var l=S.log[i]; if(l.choreId===choreId&&l.key===key) return true; } return false; }
@@ -1853,6 +1907,7 @@ function weeklyFor(kidId){ return S.chores.filter(function(c){return c.kidId===k
 function render(){
   var tb=document.querySelectorAll('#tabs button');
   for(var i=0;i<tb.length;i++) tb[i].className=tb[i].getAttribute('data-tab')===M.tab?'on':'';
+  if(M.tab==='cal'&&M.cview&&$('cframe')){ custodyChanged(); return; } // custody view already open: just refresh it
   var h='';
   if(M.tab==='cal') h=renderCal();
   else if(M.tab==='chores') h=renderChores();
@@ -1872,6 +1927,8 @@ function ecardHTML(e,d){
     '<div class="who">'+(e.bday?'Birthday'+(e.byear?' · born '+esc(e.byear):''):esc(evWho(e))+(e.repeat&&e.repeat!=='none'?' · 🔁 '+REPEAT[e.repeat]:e.rid?' · 🔁 Repeats':''))+'</div></div></button>';
 }
 function renderCal(){
+  if(M.cview&&CU) return '<div class="cal"><div class="toolbar"><button class="btn dark" data-act="cview">📅 Back to family calendar</button><div class="calTitle">Cooper’s custody</div></div>'+
+    '<div class="calBody"><iframe id="cframe" src="custody.html" title="Cooper’s custody calendar"></iframe></div></div>';
   var v=M.view,c=M.cur,title='';
   if(v==='month') title=MONTHS[c.getMonth()]+' '+c.getFullYear();
   else if(v==='week'){ var s=startOfWeek(c),e=addDays(s,6); title=s.getDate()+' '+MSH[s.getMonth()]+' – '+e.getDate()+' '+MSH[e.getMonth()]+' '+e.getFullYear(); }
@@ -1881,7 +1938,7 @@ function renderCal(){
   if(v!=='list') h+='<button class="navbtn" data-act="prev">‹</button><button class="btn" data-act="today">Today</button><button class="navbtn" data-act="next">›</button>';
   h+='<div class="calTitle">'+title+'</div><div class="seg">';
   [['day','Day'],['week','Week'],['month','Month'],['list','Upcoming']].forEach(function(x){ h+='<button data-act="view" data-v="'+x[0]+'" class="'+(v===x[0]?'on':'')+'">'+x[1]+'</button>'; });
-  h+='</div><button class="btn pri" data-act="addev">+ Add</button></div><div class="calBody">';
+  h+='</div>'+(CU?'<button class="btn ctog" data-act="cview" title="Cooper’s custody calendar">👦 Custody <span class="sw" style="background:#6dbb69"></span><span class="sw" style="background:#efc12b"></span></button>':'')+'<button class="btn pri" data-act="addev">+ Add</button></div><div class="calBody">';
   if(v==='month') h+=monthHTML(); else if(v==='week') h+=weekHTML(); else if(v==='day') h+=dayHTML(); else h+=listHTML();
   return h+'</div></div>';
 }
@@ -1897,11 +1954,11 @@ function monthHTML(){
     h+='<div class="'+cls+'" data-act="pickday" data-d="'+x+'">'+(hb?'<span class="cake">🎂</span>':'')+'<span class="n">'+d.getDate()+'</span>';
     for(var j=0;j<evs.length&&j<2;j++){ var e=evs[j]; h+='<div class="chip'+(e.bday?' bday':'')+'" style="border-left-color:'+evColor(e)+'">'+(e.allDay?'':'<b>'+fmtTime(e.start)+'</b>')+(e.bday?'🎂 '+esc(e.title):esc(e.title))+'</div>'; }
     if(evs.length>2) h+='<div class="more">+'+(evs.length-2)+' more</div>';
-    h+='</div>';
+    h+=cuBar(d)+'</div>';
   }
   h+='</div></div>';
   var sel=M.sel, se=eventsOn(sel);
-  h+='<div class="side"><h3>'+(ds(sel)===td?'Today':DAYS[sel.getDay()])+'</h3><div class="sub">'+sel.getDate()+' '+MONTHS[sel.getMonth()]+' '+sel.getFullYear()+'</div><div class="list">'+bdayBanner(sel);
+  h+='<div class="side"><h3>'+(ds(sel)===td?'Today':DAYS[sel.getDay()])+'</h3><div class="sub">'+sel.getDate()+' '+MONTHS[sel.getMonth()]+' '+sel.getFullYear()+'</div><div class="list">'+bdayBanner(sel)+cuCard(sel);
   if(!se.length) h+='<div class="empty"><span class="big">🌤️</span>Nothing planned</div>';
   se.forEach(function(e){ h+=ecardHTML(e,sel); });
   h+='</div><button class="btn dark" style="margin-top:10px" data-act="addev" data-d="'+ds(sel)+'">+ Add to this day</button></div>';
@@ -1911,14 +1968,14 @@ function weekHTML(){
   var s=startOfWeek(M.cur), td=ds(today()), h='<div class="week">';
   for(var i=0;i<7;i++){
     var d=addDays(s,i), evs=eventsOn(d);
-    h+='<div class="wcol'+(ds(d)===td?' today':'')+'"><button class="whead" data-act="gotoday" data-d="'+ds(d)+'"><div class="d">'+DSH[d.getDay()]+'</div><div class="n">'+d.getDate()+(evs.some(function(e){return e.bday;})?' 🎂':'')+'</div></button><div class="list">';
+    h+='<div class="wcol'+(ds(d)===td?' today':'')+'"><button class="whead" data-act="gotoday" data-d="'+ds(d)+'"><div class="d">'+DSH[d.getDay()]+'</div><div class="n">'+d.getDate()+(evs.some(function(e){return e.bday;})?' 🎂':'')+'</div>'+cuBar(d)+'</button><div class="list">';
     evs.forEach(function(e){ h+=chipHTML(e,d,true); });
     h+='<button class="wadd" data-act="addev" data-d="'+ds(d)+'">+</button></div></div>';
   }
   return h+'</div>';
 }
 function dayHTML(){
-  var d=M.cur, evs=eventsOn(d), h='<div class="dayv">'+bdayBanner(d);
+  var d=M.cur, evs=eventsOn(d), h='<div class="dayv">'+bdayBanner(d)+cuCard(d);
   if(!evs.length) h+='<div class="empty"><span class="big">🌤️</span>Nothing planned for '+fmtLong(d)+'</div>';
   evs.forEach(function(e){ h+=ecardHTML(e,d); });
   h+='<button class="btn dark" style="margin-top:6px" data-act="addev" data-d="'+ds(d)+'">+ Add to this day</button>';
@@ -2074,6 +2131,7 @@ function renderParents(){
       '<div class="fld"><label>Home screen</label><select id="s_home"><option value="cal"'+(st.home==='cal'?' selected':'')+'>Calendar</option><option value="chores"'+(st.home==='chores'?' selected':'')+'>Chores</option></select></div></div>'+
       '<div class="two"><div class="fld"><label>Go back to home screen after (minutes idle)</label><input type="number" min="0" max="60" id="s_idle" value="'+st.idleMin+'"></div>'+
       '<div class="fld"><label>Sounds</label><label class="chk"><input type="checkbox" id="s_sound"'+(st.sound?' checked':'')+'> Play happy sounds</label></div></div>'+
+      (CU?'<div class="two"><div class="fld"><label>Cooper’s custody (this device)</label><label class="chk"><input type="checkbox" id="s_cbar"'+(st.custodyBar!==false?' checked':'')+'> Show the custody bar and details</label></div><div class="fld"><label>&nbsp;</label><span class="hint">Rules live in custody/custody.js — ask Claude to change them. One-off swaps: 👦 Custody → pick a day.</span></div></div>':'')+
       '<button class="btn pri" data-act="savesettings">Save settings</button>'+
       googleSettingsHTML()+
       '<div class="pgroup" style="margin-top:28px"><h3>Backup</h3><p class="hint">Everything is saved on this tablet. Download a backup now and then, just in case.</p>'+
@@ -2286,7 +2344,8 @@ function tick(){
 
 /* =================== Actions =================== */
 var A={
-  tab:function(el){ M.tab=el.getAttribute('data-tab'); render(); },
+  tab:function(el){ M.tab=el.getAttribute('data-tab'); if(M.tab!=='cal') M.cview=false; render(); },
+  cview:function(el){ var d=el.getAttribute('data-d'); if(d){ M.sel=pd(d); M.cur=pd(d); } M.cview=!M.cview; M.tab='cal'; closeModal(); $('main').innerHTML=''; render(); },
   parents:function(){ requirePin(function(){ M.tab='parents'; render(); }); },
   lock:function(){ M.unlockUntil=0; M.tab=S.settings.home; render(); },
   ptab:function(el){ M.ptab=el.getAttribute('data-p'); render(); },
@@ -2390,7 +2449,7 @@ var A={
   savesettings:function(){
     var p=$('s_pin').value.trim(); if(!/^\d{4}$/.test(p)){ toast('PIN must be 4 digits'); return; }
     var st=S.settings; st.pin=p; st.bonus=Math.max(0,parseInt($('s_bonus').value,10)||0); st.weekStart=+$('s_week').value; st.home=$('s_home').value;
-    st.idleMin=Math.max(0,parseInt($('s_idle').value,10)||0); st.sound=$('s_sound').checked; save(); render(); toast('✅ Settings saved'); },
+    st.idleMin=Math.max(0,parseInt($('s_idle').value,10)||0); st.sound=$('s_sound').checked; if($('s_cbar')) st.custodyBar=$('s_cbar').checked; save(); render(); toast('✅ Settings saved'); },
   export:function(){
     try{ var b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}), a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='family-hub-backup-'+ds(today())+'.json';
       document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.parentNode.removeChild(a); },500); toast('⬇️ Backup downloaded'); }
@@ -2437,7 +2496,7 @@ function tickClock(){
 var idleT=null;
 function resetIdle(){
   clearTimeout(idleT); var mins=+S.settings.idleMin; if(!mins) return;
-  idleT=setTimeout(function(){ closeModal(); M.unlockUntil=0; M.tab=S.settings.home; M.view='month'; M.cur=today(); M.sel=today(); render(); },mins*60000);
+  idleT=setTimeout(function(){ closeModal(); M.unlockUntil=0; M.cview=false; M.tab=S.settings.home; M.view='month'; M.cur=today(); M.sel=today(); render(); },mins*60000);
 }
 ['pointerdown','touchstart','keydown'].forEach(function(e){ document.addEventListener(e,resetIdle,{passive:true}); });
 
