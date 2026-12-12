@@ -11,94 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Who is the little tree in this book?",
-     "type": "find",
+     "q": "Peter is thrilled to meet his father, Ego. Why might readers feel uneasy?",
+     "type": "infer",
      "o": [
-      "Baby Groot",
-      "Big Groot",
-      "Treebeard",
-      "Rocket"
+      "Ego seems too perfect and keeps secrets",
+      "Ego is rude",
+      "Ego is small",
+      "Peter is sad"
      ],
      "a": 0,
-     "why": "He grew back from a twig!"
+     "why": "Something's off."
     },
     {
-     "q": "Who turns out to be Peter's father?",
-     "type": "find",
+     "q": "Gamora and Nebula fight constantly. What's really behind their anger?",
+     "type": "analyse",
      "o": [
-      "Ego, a living planet",
-      "Yondu",
-      "Thanos",
-      "Drax"
+      "Years of being forced to compete by Thanos",
+      "They hate each other for no reason",
+      "They're jealous of Peter",
+      "They're bored"
      ],
      "a": 0,
-     "why": "He's a celestial being."
+     "why": "Pain from their past.",
+     "y6": true
     },
     {
-     "q": "Who is Mantis?",
-     "type": "find",
+     "q": "Mantis is an 'empath'. What does that mean?",
+     "type": "word",
      "o": [
-      "Ego's helper who can feel others' emotions",
-      "A villain",
-      "Gamora's sister",
-      "A robot"
+      "Someone who can feel others' emotions",
+      "A healer",
+      "A fighter",
+      "A pilot"
      ],
      "a": 0,
-     "why": "She becomes friends with Drax."
+     "why": "She feels what others feel."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Is Ego a good dad?",
+    "o": [
+     "Something seems wrong",
+     "Yes, perfect",
+     "He's a villain from the start",
+     "He's a robot"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What is Ego's real plan?",
-     "type": "find",
+     "q": "Yondu says, 'He may have been your father, but he wasn't your daddy.' What does he mean?",
+     "type": "infer",
      "o": [
-      "To take over every planet in the galaxy",
-      "To be a good dad",
-      "To retire",
-      "To build a farm"
+      "Raising someone matters more than being related",
+      "Ego wasn't Peter's dad",
+      "Yondu is Peter's real dad",
+      "Peter should leave"
      ],
      "a": 0,
-     "why": "Peter finds out he's evil."
+     "why": "Love makes a parent."
     },
     {
-     "q": "Who is Nebula?",
-     "type": "find",
+     "q": "The story is full of family fights and make-ups. Which statement sums it up best?",
+     "type": "analyse",
      "o": [
-      "Gamora's sister",
-      "Peter's mum",
-      "Rocket's friend",
-      "A planet"
-     ],
-     "a": 0,
-     "why": "The sisters finally make up."
-    },
-    {
-     "q": "Who saves Peter at the end?",
-     "type": "find",
-     "o": [
-      "Yondu",
-      "Ego",
-      "Drax",
-      "Thanos"
-     ],
-     "a": 0,
-     "why": "'He may have been your father, but he wasn't your daddy.'"
-    },
-    {
-     "q": "What does Peter learn about family?",
-     "type": "purpose",
-     "o": [
-      "Family is who loves and looks after you",
-      "Family is only blood",
-      "Dads are always good",
+      "Family can be messy, but it's who stands by you",
+      "Family is perfect",
+      "Blood family always wins",
       "Family doesn't matter"
      ],
      "a": 0,
-     "why": "Yondu was the real father figure."
+     "why": "The theme of the whole film.",
+     "y6": true
     }
    ]
   }
@@ -113,31 +100,19 @@
     "Ego's plan is revealed",
     "Yondu saves Peter"
    ],
-   "why": "Ego, powers, plan, Yondu."
+   "why": "Meeting, powers, plan, rescue."
   },
   {
-   "q": "Which word describes Yondu at the end?",
+   "q": "How has Rocket changed by the end?",
    "type": "infer",
    "o": [
-    "Loving",
-    "Selfish",
-    "Scary",
-    "Lazy"
+    "He realises he pushes people away and starts to open up",
+    "He's meaner",
+    "He leaves the team",
+    "He doesn't change"
    ],
    "a": 0,
-   "why": "He gives his life for Peter."
-  },
-  {
-   "q": "What is the book mostly about?",
-   "type": "purpose",
-   "o": [
-    "Family",
-    "Sport",
-    "School",
-    "Money"
-   ],
-   "a": 0,
-   "why": "Every Guardian deals with family."
+   "why": "Growth for Rocket."
   }
  ]
 }

@@ -11,94 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Who does Steve work for at the start?",
-     "type": "find",
+     "q": "Steve feels uneasy about S.H.I.E.L.D.'s secret missions. Why?",
+     "type": "infer",
      "o": [
-      "S.H.I.E.L.D.",
-      "HYDRA",
-      "Stark Industries",
-      "The army in WWII"
+      "He values honesty and freedom, not control",
+      "He's lazy",
+      "He wants to quit fighting",
+      "He dislikes Natasha"
      ],
      "a": 0,
-     "why": "He goes on missions with Black Widow."
+     "why": "He doesn't like secrets."
     },
     {
-     "q": "What secret does Steve discover inside S.H.I.E.L.D.?",
-     "type": "find",
+     "q": "HYDRA has been hiding inside S.H.I.E.L.D. What makes this twist so powerful?",
+     "type": "analyse",
      "o": [
-      "HYDRA has been hiding inside it",
-      "Fury is an alien",
-      "Thor is a spy",
-      "There is no secret"
+      "The enemy was among the people Steve trusted",
+      "HYDRA is weak",
+      "It's not surprising",
+      "S.H.I.E.L.D. knew"
      ],
      "a": 0,
-     "why": "The enemy was inside all along."
+     "why": "Betrayal from within.",
+     "y6": true
     },
     {
-     "q": "Who becomes Steve's new friend with wings?",
-     "type": "find",
+     "q": "Project Insight would stop threats 'before they happen'. Why is this frightening?",
+     "type": "word",
      "o": [
-      "Sam Wilson, the Falcon",
-      "Bucky",
-      "Rhodey",
-      "Hawkeye"
+      "It means punishing people for what they MIGHT do",
+      "It's very fast",
+      "It's very kind",
+      "It's a game"
      ],
      "a": 0,
-     "why": "They meet while jogging."
-    },
-    {
-     "q": "Who is the Winter Soldier?",
-     "type": "find",
-     "o": [
-      "Bucky Barnes, Steve's old friend",
-      "Red Skull",
-      "Nick Fury",
-      "Tony Stark"
-     ],
-     "a": 0,
-     "why": "HYDRA brainwashed him."
+     "why": "Loss of freedom."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Who do you think Steve can trust?",
+    "o": [
+     "Only a few friends",
+     "Everyone at S.H.I.E.L.D.",
+     "Nobody at all",
+     "The Winter Soldier"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What are HYDRA's helicarriers planned to do?",
-     "type": "find",
-     "o": [
-      "Target and destroy millions of people",
-      "Deliver food",
-      "Rescue people",
-      "Fly to space"
-     ],
-     "a": 0,
-     "why": "Project Insight."
-    },
-    {
-     "q": "Why won't Steve fight Bucky at the end?",
+     "q": "Steve refuses to fight Bucky at the end. Why?",
      "type": "infer",
      "o": [
-      "Bucky is still his friend inside",
-      "Steve is too tired",
-      "Steve wants to lose",
+      "He believes his friend is still inside",
+      "He's injured",
+      "He wants to lose",
       "He forgot how"
      ],
      "a": 0,
-     "why": "'I'm with you 'til the end of the line.'"
+     "why": "'I'm with you to the end of the line.'"
     },
     {
-     "q": "What happens to S.H.I.E.L.D. at the end?",
-     "type": "find",
+     "q": "Bucky saves Steve from the river. What does this hint?",
+     "type": "analyse",
      "o": [
-      "It falls apart",
-      "It gets bigger",
-      "It moves to Asgard",
-      "Nothing"
+      "Bucky's real self is starting to return",
+      "Bucky is still evil",
+      "It's an accident",
+      "Someone else did it"
      ],
      "a": 0,
-     "why": "Black Widow puts its secrets online."
+     "why": "Hope for their friendship.",
+     "y6": true
     }
    ]
   }
@@ -109,35 +96,23 @@
    "type": "order",
    "items": [
     "Steve works for S.H.I.E.L.D.",
-    "He finds HYDRA inside it",
+    "He discovers HYDRA inside",
     "He fights the Winter Soldier",
     "The helicarriers are destroyed"
    ],
    "why": "S.H.I.E.L.D., HYDRA, Winter Soldier, helicarriers."
   },
   {
-   "q": "What is this story mainly about?",
+   "q": "What is the main theme?",
    "type": "purpose",
    "o": [
-    "Trust and friendship",
+    "Trust and freedom",
+    "Speed",
     "Cooking",
-    "Space travel",
-    "Magic"
+    "Science"
    ],
    "a": 0,
-   "why": "Who can Steve trust?"
-  },
-  {
-   "q": "Who saves Steve from the river at the end?",
-   "type": "find",
-   "o": [
-    "Bucky",
-    "Sam",
-    "Natasha",
-    "Fury"
-   ],
-   "a": 0,
-   "why": "He remembers something!"
+   "why": "Who can you trust?"
   }
  ]
 }

@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What is Steve Rogers like before he becomes Captain America?",
-     "type": "find",
+     "q": "Steve keeps trying to join the army despite being rejected. What does this show?",
+     "type": "infer",
      "o": [
-      "Small and weak but very brave",
-      "Huge and strong",
-      "Rich",
-      "A scientist"
+      "He's determined to do his part",
+      "He wants fame",
+      "He's foolish",
+      "He's bored"
      ],
      "a": 0,
-     "why": "He keeps trying to join the army."
+     "why": "Small body, big heart."
     },
     {
-     "q": "Who chooses Steve for the super-soldier experiment?",
-     "type": "find",
+     "q": "Dr Erskine chooses Steve because 'a weak man knows the value of strength'. What does this mean?",
+     "type": "analyse",
      "o": [
-      "Dr Erskine",
-      "Tony Stark",
-      "Nick Fury",
-      "Red Skull"
+      "Someone who's been weak will use power kindly",
+      "Weak people are better",
+      "Strength doesn't matter",
+      "Erskine wanted a weak soldier"
      ],
      "a": 0,
-     "why": "He sees Steve has a good heart."
+     "why": "Character matters more than muscles.",
+     "y6": true
     },
     {
-     "q": "What does the serum do?",
-     "type": "find",
+     "q": "Steve says 'I don't like bullies.' What does this reveal about why he fights?",
+     "type": "word",
      "o": [
-      "Makes Steve big, strong and fast",
-      "Makes him invisible",
-      "Lets him fly",
-      "Makes him a giant"
+      "He wants to protect people, not to be powerful",
+      "He wants revenge",
+      "He loves fighting",
+      "He's angry"
      ],
      "a": 0,
-     "why": "He becomes a super-soldier."
-    },
-    {
-     "q": "Which war is this story set in?",
-     "type": "find",
-     "o": [
-      "World War II",
-      "World War I",
-      "A space war",
-      "The Civil War"
-     ],
-     "a": 0,
-     "why": "It's the 1940s."
+     "why": "His motive is good."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Steve has the serum. What do you think will happen?",
+    "o": [
+     "He'll become a hero in the war",
+     "He'll stay in a lab",
+     "He'll go home",
+     "He'll become a villain"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who is the villain?",
-     "type": "find",
+     "q": "Bucky falls from the train. How does this affect Steve?",
+     "type": "infer",
      "o": [
-      "Red Skull",
-      "Loki",
-      "Ultron",
-      "Thanos"
+      "He's grief-stricken and more determined to stop HYDRA",
+      "He doesn't notice",
+      "He gives up",
+      "He's relieved"
      ],
      "a": 0,
-     "why": "He leads HYDRA."
+     "why": "Loss drives him on."
     },
     {
-     "q": "Who is Steve's best friend?",
-     "type": "find",
+     "q": "Steve crashes the plane into the ice. Why is this a sacrifice?",
+     "type": "analyse",
      "o": [
-      "Bucky Barnes",
-      "Tony Stark",
-      "Thor",
-      "Sam Wilson"
+      "He gives up his future with Peggy to save millions",
+      "He wanted to sleep",
+      "He couldn't fly",
+      "He was tricked"
      ],
      "a": 0,
-     "why": "Bucky falls from a train."
-    },
-    {
-     "q": "How does Steve stop Red Skull's plane?",
-     "type": "find",
-     "o": [
-      "He crashes it into the ice",
-      "He flies it home",
-      "He shoots it down",
-      "He jumps out"
-     ],
-     "a": 0,
-     "why": "He's frozen for 70 years!"
-    },
-    {
-     "q": "Who is Peggy Carter?",
-     "type": "find",
-     "o": [
-      "A brave agent Steve loves",
-      "His mum",
-      "A nurse",
-      "HYDRA's spy"
-     ],
-     "a": 0,
-     "why": "They plan a dance that never happens."
+     "why": "The ultimate selfless act.",
+     "y6": true
     }
    ]
   }
@@ -120,36 +95,24 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Steve is too small for the army",
+    "Steve is rejected by the army",
     "He gets the serum",
     "Bucky falls",
-    "Steve crashes the plane into the ice"
+    "Steve crashes into the ice"
    ],
-   "why": "Too small, serum, Bucky, ice."
+   "why": "Rejected, serum, loss, sacrifice."
   },
   {
-   "q": "Why was Steve chosen over stronger men?",
-   "type": "infer",
+   "q": "Why is the ending bittersweet?",
+   "type": "purpose",
    "o": [
-    "He's kind and brave, not a bully",
-    "He was the tallest",
-    "He was rich",
-    "By accident"
+    "Steve saves the world but loses his time and Peggy",
+    "Everyone is happy",
+    "The villain wins",
+    "It's sad only"
    ],
    "a": 0,
-   "why": "'A weak man knows the value of strength.'"
-  },
-  {
-   "q": "Where does Steve wake up at the end?",
-   "type": "find",
-   "o": [
-    "In modern-day New York",
-    "In 1945",
-    "In Asgard",
-    "On the moon"
-   ],
-   "a": 0,
-   "why": "70 years later!"
+   "why": "Happy and sad together."
   }
  ]
 }

@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What is Stephen Strange's job at the start?",
-     "type": "find",
+     "q": "Strange chooses only easy, impressive surgeries at the start. What does this show?",
+     "type": "infer",
      "o": [
-      "A brilliant surgeon",
-      "A teacher",
-      "A pilot",
-      "A wizard"
+      "He cares about his reputation more than his patients",
+      "He's kind",
+      "He's lazy",
+      "He's new"
      ],
      "a": 0,
-     "why": "He's very proud."
+     "why": "Pride!"
     },
     {
-     "q": "What happens to his hands?",
-     "type": "find",
+     "q": "The Ancient One says Strange must surrender control. Why is this hard for him?",
+     "type": "analyse",
      "o": [
-      "They're badly hurt in a car crash",
-      "They're turned to stone",
-      "He loses them in a fight",
-      "Nothing"
+      "He's always relied on his own brilliance",
+      "He's scared of magic",
+      "He doesn't like her",
+      "He's tired"
      ],
      "a": 0,
-     "why": "He can't do surgery any more."
+     "why": "Humility is his challenge.",
+     "y6": true
     },
     {
-     "q": "Where does Strange go to find a cure?",
-     "type": "find",
+     "q": "The Ancient One says 'It's not about you.' What does she mean?",
+     "type": "word",
      "o": [
-      "Kamar-Taj in Nepal",
-      "Wakanda",
-      "Asgard",
-      "New York"
+      "He must think beyond himself",
+      "He's not important at all",
+      "She's talking to Wong",
+      "She's angry"
      ],
      "a": 0,
-     "why": "He finds magic instead."
-    },
-    {
-     "q": "Who is his teacher?",
-     "type": "find",
-     "o": [
-      "The Ancient One",
-      "Wong",
-      "Tony Stark",
-      "Odin"
-     ],
-     "a": 0,
-     "why": "She shows him the mystic arts."
+     "why": "The theme of the story."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Will Strange learn magic?",
+    "o": [
+     "Yes, but he must change first",
+     "No, never",
+     "Straight away",
+     "Only with a book"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What powerful object does Strange wear?",
-     "type": "find",
+     "q": "Strange beats Dormammu by trapping them in a time loop. Why does this work?",
+     "type": "infer",
      "o": [
-      "The Eye of Agamotto, holding the Time Stone",
-      "Mjolnir",
-      "A ring of power",
-      "The Tesseract"
-     ],
-     "a": 0,
-     "why": "It can control time."
-    },
-    {
-     "q": "Who is the evil being from the Dark Dimension?",
-     "type": "find",
-     "o": [
-      "Dormammu",
-      "Thanos",
-      "Loki",
-      "Ultron"
-     ],
-     "a": 0,
-     "why": "Kaecilius serves him."
-    },
-    {
-     "q": "How does Strange beat Dormammu?",
-     "type": "find",
-     "o": [
-      "He traps them both in a time loop",
-      "He fights him with a sword",
-      "He runs away",
-      "He asks nicely"
+      "Dormammu can't escape and gives up rather than be stuck forever",
+      "Dormammu loves loops",
+      "Strange is stronger",
+      "Wong helps"
      ],
      "a": 0,
      "why": "'Dormammu, I've come to bargain!'"
     },
     {
-     "q": "What does Strange learn?",
-     "type": "purpose",
+     "q": "Strange beats the villain by being killed over and over. What does this show about how he's changed?",
+     "type": "analyse",
      "o": [
-      "It's not about him, it's about helping others",
-      "Being a surgeon is best",
-      "Magic is easy",
-      "Never trust teachers"
+      "He's willing to suffer to protect others",
+      "He's reckless",
+      "He likes pain",
+      "He's tricked"
      ],
      "a": 0,
-     "why": "He becomes less selfish."
+     "why": "From selfish to selfless.",
+     "y6": true
     }
    ]
   }
@@ -123,33 +98,21 @@
     "Strange hurts his hands",
     "He goes to Kamar-Taj",
     "He learns magic",
-    "He beats Dormammu with a time loop"
+    "He beats Dormammu"
    ],
-   "why": "Crash, Kamar-Taj, magic, time loop."
+   "why": "Accident, Kamar-Taj, magic, victory."
   },
   {
-   "q": "Which word best describes Strange at the start?",
-   "type": "infer",
+   "q": "What is the main theme?",
+   "type": "purpose",
    "o": [
-    "Arrogant",
-    "Humble",
-    "Kind",
-    "Shy"
+    "Humility and selflessness",
+    "Surgery",
+    "Time travel",
+    "Cars"
    ],
    "a": 0,
-   "why": "He thinks he's the best."
-  },
-  {
-   "q": "Who is Wong?",
-   "type": "find",
-   "o": [
-    "The librarian at Kamar-Taj",
-    "The villain",
-    "Strange's brother",
-    "A surgeon"
-   ],
-   "a": 0,
-   "why": "He guards the books."
+   "why": "It's not about you."
   }
  ]
 }

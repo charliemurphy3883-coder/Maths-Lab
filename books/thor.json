@@ -11,94 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Where does Thor come from?",
-     "type": "find",
+     "q": "Thor attacks the Frost Giants against Odin's wishes. What does this show?",
+     "type": "infer",
      "o": [
-      "Asgard",
-      "Earth",
-      "Wakanda",
-      "Titan"
+      "He's arrogant and reckless",
+      "He's very wise",
+      "He's shy",
+      "He's obedient"
      ],
      "a": 0,
-     "why": "He's a prince of Asgard."
+     "why": "Pride before a fall."
     },
     {
-     "q": "Why does Odin banish Thor to Earth?",
-     "type": "find",
+     "q": "Odin banishes Thor and strips his powers. Is this fair?",
+     "type": "analyse",
      "o": [
-      "He's arrogant and starts a fight with the Frost Giants",
-      "He stole the hammer",
-      "He wanted a holiday",
-      "Loki asked"
+      "Yes: it's a harsh lesson Thor needs to become worthy",
+      "No, it's cruel",
+      "It's a mistake",
+      "Odin is jealous"
      ],
      "a": 0,
-     "why": "Odin takes away his powers."
+     "why": "Tough love.",
+     "y6": true
     },
     {
-     "q": "What is Thor's hammer called?",
-     "type": "find",
+     "q": "Only someone 'worthy' can lift Mjolnir. What does worthy mean here?",
+     "type": "word",
      "o": [
-      "Mjolnir",
-      "Stormbreaker",
-      "Excalibur",
-      "Gungnir"
+      "Good enough in character to deserve it",
+      "Strong enough",
+      "Rich enough",
+      "Old enough"
      ],
      "a": 0,
-     "why": "Only someone worthy can lift it."
-    },
-    {
-     "q": "Who does Thor meet on Earth?",
-     "type": "find",
-     "o": [
-      "Jane Foster, a scientist",
-      "Pepper Potts",
-      "Peter Parker",
-      "Betty Ross"
-     ],
-     "a": 0,
-     "why": "Her van hits him!"
+     "why": "It's about who you are."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Without his hammer, what do you think Thor will learn?",
+    "o": [
+     "To be humble",
+     "To be a better fighter",
+     "To lie",
+     "Nothing"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What does Loki discover about himself?",
-     "type": "find",
-     "o": [
-      "He's really a Frost Giant who was adopted",
-      "He's the oldest son",
-      "He's human",
-      "He's Odin's brother"
-     ],
-     "a": 0,
-     "why": "It makes him angry and jealous."
-    },
-    {
-     "q": "How does Thor get his powers back?",
+     "q": "Loki learns he's a Frost Giant who was adopted. How does this change him?",
      "type": "infer",
      "o": [
-      "He sacrifices himself to protect others and becomes worthy",
-      "He steals them",
-      "Loki gives them back",
-      "He finds a new hammer"
+      "He feels betrayed and becomes jealous and dangerous",
+      "He becomes kind",
+      "He leaves happily",
+      "Nothing changes"
      ],
      "a": 0,
-     "why": "Being humble makes him worthy."
+     "why": "The root of his villainy."
     },
     {
-     "q": "What does Thor destroy to stop Loki?",
-     "type": "find",
+     "q": "Thor gets Mjolnir back after offering his life for others. What is the message?",
+     "type": "analyse",
      "o": [
-      "The Bifrost bridge",
-      "Mjolnir",
-      "Asgard",
-      "A spaceship"
+      "Being selfless makes you truly strong",
+      "Hammers are magic",
+      "Fighting wins",
+      "Never trust brothers"
      ],
      "a": 0,
-     "why": "It means he can't get back to Jane."
+     "why": "Worthiness comes from sacrifice.",
+     "y6": true
     }
    ]
   }
@@ -108,36 +95,24 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Thor starts a fight with the Frost Giants",
-    "Odin banishes him to Earth",
-    "Thor proves he is worthy",
+    "Thor attacks the Frost Giants",
+    "Odin banishes him",
+    "Thor proves he's worthy",
     "Thor stops Loki"
    ],
-   "why": "Fight, banished, worthy, stops Loki."
+   "why": "Attack, banished, worthy, victory."
   },
   {
-   "q": "How does Thor change?",
-   "type": "infer",
+   "q": "Compare Thor and Loki by the end. Which is best?",
+   "type": "analyse",
    "o": [
-    "From arrogant to humble",
-    "From kind to mean",
-    "From weak to lazy",
-    "He doesn't"
+    "Thor grows humbler while Loki grows bitter",
+    "Both become heroes",
+    "Both become villains",
+    "Neither changes"
    ],
    "a": 0,
-   "why": "He learns to put others first."
-  },
-  {
-   "q": "Who is Loki?",
-   "type": "find",
-   "o": [
-    "Thor's tricky adopted brother",
-    "Thor's dad",
-    "A Frost Giant king",
-    "Thor's friend Heimdall"
-   ],
-   "a": 0,
-   "why": "The god of mischief."
+   "why": "Brothers going opposite ways."
   }
  ]
 }

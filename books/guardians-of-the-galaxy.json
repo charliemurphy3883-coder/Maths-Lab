@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Where is Peter Quill from?",
-     "type": "find",
+     "q": "Peter keeps his mother's mixtape close. What does it mean to him?",
+     "type": "infer",
      "o": [
-      "Earth",
-      "Xandar",
-      "Asgard",
-      "Titan"
+      "It's his last link to his mum and Earth",
+      "It has secret codes",
+      "It's worth money",
+      "It's for dancing only"
      ],
      "a": 0,
-     "why": "He was taken into space as a boy."
+     "why": "Emotional treasure."
     },
     {
-     "q": "What is Peter's outlaw name?",
-     "type": "find",
+     "q": "The Guardians start as thieves and loners. Why might the author build a team from misfits?",
+     "type": "analyse",
      "o": [
-      "Star-Lord",
-      "Star-Man",
-      "Space King",
-      "Captain Quill"
+      "To show anyone can become a hero and a family",
+      "To show criminals are good",
+      "It's random",
+      "To confuse readers"
      ],
      "a": 0,
-     "why": "Nobody seems to know it!"
+     "why": "Unlikely heroes.",
+     "y6": true
     },
     {
-     "q": "What does Peter treasure from his mum?",
-     "type": "find",
+     "q": "Drax takes everything 'literally'. What does that mean?",
+     "type": "word",
      "o": [
-      "A cassette tape: Awesome Mix Vol. 1",
-      "A necklace",
-      "A photo",
-      "A toy spaceship"
+      "He understands words exactly, not jokes or metaphors",
+      "He reads a lot",
+      "He's very strong",
+      "He's always angry"
      ],
      "a": 0,
-     "why": "He plays it on his Walkman."
-    },
-    {
-     "q": "Where do the Guardians first meet?",
-     "type": "find",
-     "o": [
-      "In a space prison",
-      "At a party",
-      "On Earth",
-      "In a spaceship"
-     ],
-     "a": 0,
-     "why": "They break out together."
+     "why": "'Nothing goes over my head!'"
     }
-   ]
+   ],
+   "predict": {
+    "q": "Will these criminals become a team?",
+    "o": [
+     "Yes, they'll learn to care for each other",
+     "No, they'll betray each other",
+     "Only two of them",
+     "They'll all quit"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who are the five Guardians?",
-     "type": "find",
+     "q": "Groot wraps the team in branches as the ship crashes. Why does he say 'We are Groot'?",
+     "type": "infer",
      "o": [
-      "Peter, Gamora, Drax, Rocket and Groot",
-      "Peter, Thor, Hulk, Rocket and Groot",
-      "Gamora, Nebula, Thanos, Drax and Peter",
-      "Iron Man, Groot, Drax, Rocket and Peter"
+      "He's showing they're now one family",
+      "He's confused",
+      "He wants to be leader",
+      "It's a mistake"
      ],
      "a": 0,
-     "why": "An odd team of misfits."
+     "why": "A beautiful change."
     },
     {
-     "q": "What does Groot always say?",
-     "type": "find",
+     "q": "They hold the Power Stone together. What does this symbolise?",
+     "type": "analyse",
      "o": [
-      "\"I am Groot.\"",
-      "\"Hulk smash!\"",
-      "\"I am Iron Man.\"",
-      "\"Wakanda forever!\""
+      "Their strength comes from being united",
+      "Stones are light",
+      "Peter is the strongest",
+      "It's luck"
      ],
      "a": 0,
-     "why": "It means lots of different things."
-    },
-    {
-     "q": "How does Groot protect the team?",
-     "type": "find",
-     "o": [
-      "He wraps them in his branches as the ship crashes",
-      "He shoots lasers",
-      "He flies",
-      "He builds a shield"
-     ],
-     "a": 0,
-     "why": "'We are Groot.'"
-    },
-    {
-     "q": "How do they hold the Infinity Stone without being destroyed?",
-     "type": "find",
-     "o": [
-      "They all hold hands and share the power",
-      "Peter wears gloves",
-      "Groot eats it",
-      "They put it in a box"
-     ],
-     "a": 0,
-     "why": "Teamwork!"
+     "why": "Teamwork as a symbol.",
+     "y6": true
     }
    ]
   }
@@ -128,28 +103,16 @@
    "why": "Orb, prison, crash, Ronan."
   },
   {
-   "q": "Which word best describes the team?",
-   "type": "infer",
+   "q": "What is the main theme?",
+   "type": "purpose",
    "o": [
-    "Misfits who become family",
-    "Serious soldiers",
-    "Royal guards",
-    "Villains"
+    "Found family",
+    "Money",
+    "Space travel",
+    "Music"
    ],
    "a": 0,
-   "why": "They're unusual but loyal."
-  },
-  {
-   "q": "Who is the villain?",
-   "type": "find",
-   "o": [
-    "Ronan the Accuser",
-    "Loki",
-    "Ultron",
-    "Red Skull"
-   ],
-   "a": 0,
-   "why": "He wants the Power Stone."
+   "why": "Misfits become family."
   }
  ]
 }

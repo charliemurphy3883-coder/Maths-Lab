@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "How long after the snap does the story jump?",
-     "type": "find",
+     "q": "Five years after the snap, the heroes are struggling. How has loss changed them?",
+     "type": "infer",
      "o": [
-      "Five years",
-      "One day",
-      "100 years",
-      "One month"
+      "Some have given up, and some can't move on",
+      "They're all fine",
+      "They're happier",
+      "Nothing changed"
      ],
      "a": 0,
-     "why": "The world is still sad."
+     "why": "Grief affects everyone differently."
     },
     {
-     "q": "Who comes back from the Quantum Realm with an idea?",
-     "type": "find",
+     "q": "Black Widow sacrifices herself for the Soul Stone. Why is this so powerful?",
+     "type": "analyse",
      "o": [
-      "Ant-Man (Scott Lang)",
-      "Thor",
-      "Hulk",
-      "Thanos"
+      "She gives her life so her friends and the world can be saved",
+      "She wanted to",
+      "It was forced",
+      "It was an accident"
      ],
      "a": 0,
-     "why": "Time travel!"
+     "why": "The ultimate sacrifice.",
+     "y6": true
     },
     {
-     "q": "What is the 'time heist'?",
-     "type": "find",
+     "q": "The plan is called a 'time heist'. What is a heist?",
+     "type": "word",
      "o": [
-      "Going back in time to collect the Stones",
-      "Robbing a bank",
-      "Stealing Thanos's ship",
-      "Fixing a clock"
+      "A clever robbery",
+      "A race",
+      "A game",
+      "A party"
      ],
      "a": 0,
-     "why": "They visit past battles."
-    },
-    {
-     "q": "Who gives their life for the Soul Stone?",
-     "type": "find",
-     "o": [
-      "Black Widow",
-      "Hawkeye",
-      "Thor",
-      "Rocket"
-     ],
-     "a": 0,
-     "why": "She saves Clint."
+     "why": "Stealing the Stones from the past!"
     }
-   ]
+   ],
+   "predict": {
+    "q": "Can they undo the snap?",
+    "o": [
+     "Maybe, with time travel",
+     "No, never",
+     "Easily",
+     "Only Thor can"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who brings everyone back with the gauntlet?",
-     "type": "find",
+     "q": "Captain America lifts Thor's hammer. Why does this thrill fans?",
+     "type": "infer",
      "o": [
-      "Hulk",
-      "Thor",
-      "Tony",
-      "Captain Marvel"
+      "It proves Steve is truly worthy",
+      "Thor gave it to him",
+      "It's easy to lift",
+      "It's a different hammer"
      ],
      "a": 0,
-     "why": "He's the strongest to survive it."
+     "why": "A long-awaited moment."
     },
     {
-     "q": "Who lifts Thor's hammer in the final battle?",
-     "type": "find",
+     "q": "Tony's snap echoes his first film's line 'I am Iron Man'. Why is this ending so meaningful?",
+     "type": "analyse",
      "o": [
-      "Captain America",
-      "Thanos",
-      "Hulk",
-      "Spider-Man"
+      "His story comes full circle as he gives everything to save others",
+      "It's a joke",
+      "It's random",
+      "He's showing off"
      ],
      "a": 0,
-     "why": "He was always worthy!"
-    },
-    {
-     "q": "How does Tony defeat Thanos?",
-     "type": "find",
-     "o": [
-      "He takes the Stones and snaps",
-      "He traps him in ice",
-      "He talks him out of it",
-      "Thor does it"
-     ],
-     "a": 0,
-     "why": "'I am Iron Man.'"
-    },
-    {
-     "q": "What does Steve do at the very end?",
-     "type": "find",
-     "o": [
-      "Goes back in time to live with Peggy",
-      "Becomes king",
-      "Goes to space",
-      "Joins Thanos"
-     ],
-     "a": 0,
-     "why": "He hands his shield to Sam."
+     "why": "From selfish to selfless.",
+     "y6": true
     }
    ]
   }
@@ -120,36 +95,24 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "The world 5 years after the snap",
+    "The world five years after the snap",
     "The time heist",
     "Everyone comes back",
-    "Tony snaps and saves the universe"
+    "Tony snaps to save the universe"
    ],
-   "why": "Five years, heist, return, Tony's snap."
+   "why": "After, heist, return, sacrifice."
   },
   {
-   "q": "What is the story about at heart?",
+   "q": "What is the main theme?",
    "type": "purpose",
    "o": [
     "Sacrifice and never giving up",
-    "Shopping",
-    "Sport",
-    "Cooking"
+    "Time travel is easy",
+    "Winning is everything",
+    "Villains always lose"
    ],
    "a": 0,
    "why": "Heroes give everything."
-  },
-  {
-   "q": "What does 'Avengers assemble!' mean?",
-   "type": "word",
-   "o": [
-    "Everyone come together to fight",
-    "Go home",
-    "Build a robot",
-    "Take a break"
-   ],
-   "a": 0,
-   "why": "The whole team gathers!"
   }
  ]
 }

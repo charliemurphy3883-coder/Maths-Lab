@@ -11,106 +11,93 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Who is Tony Stark at the start?",
-     "type": "find",
+     "q": "At the start Tony jokes and parties while selling weapons. What does this suggest?",
+     "type": "infer",
      "o": [
-      "A rich genius who builds weapons",
-      "A soldier",
-      "A doctor",
-      "A scientist in space"
+      "He doesn't think about the harm his weapons cause",
+      "He's a very serious man",
+      "He hates his job",
+      "He's shy"
      ],
      "a": 0,
-     "why": "He runs Stark Industries."
+     "why": "He's careless at first."
     },
     {
-     "q": "Where is Tony captured?",
-     "type": "find",
+     "q": "Being captured is the turning point for Tony. Why?",
+     "type": "analyse",
      "o": [
-      "In Afghanistan, by a gang called the Ten Rings",
-      "In New York",
-      "In space",
-      "In Asgard"
+      "He sees his own weapons used by bad people and realises he's responsible",
+      "He meets Pepper",
+      "He loses his money",
+      "He learns to fly"
      ],
      "a": 0,
-     "why": "They want him to build a missile."
+     "why": "A wake-up call.",
+     "y6": true
     },
     {
-     "q": "What does Tony build instead of a missile?",
-     "type": "find",
+     "q": "Yinsen tells Tony not to 'waste' his life. What does he mean?",
+     "type": "word",
      "o": [
-      "A metal suit to escape",
-      "A car",
-      "A robot dog",
-      "A plane"
+      "Use your gifts to do good",
+      "Don't waste food",
+      "Stop sleeping",
+      "Work harder at weapons"
      ],
      "a": 0,
-     "why": "The Mark I suit."
-    },
-    {
-     "q": "What keeps Tony's heart safe?",
-     "type": "find",
-     "o": [
-      "An arc reactor in his chest",
-      "A magic stone",
-      "Medicine",
-      "A heart transplant"
-     ],
-     "a": 0,
-     "why": "It stops shrapnel reaching his heart."
+     "why": "Tony takes this to heart."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Tony has escaped. What do you think he'll do next?",
+    "o": [
+     "Build a better suit and change his company",
+     "Go back to making weapons",
+     "Retire",
+     "Hide forever"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Why does Tony stop making weapons?",
+     "q": "Obadiah Stane turns out to be the villain. Why is this a shock?",
      "type": "infer",
      "o": [
-      "He sees his weapons hurting innocent people",
-      "He runs out of money",
-      "Pepper tells him to",
-      "He gets bored"
+      "He was Tony's trusted business partner",
+      "He's a stranger",
+      "He's Tony's dad",
+      "He's a robot"
      ],
      "a": 0,
-     "why": "Being captured changed him."
+     "why": "Betrayal from inside."
     },
     {
-     "q": "Who turns out to be the villain?",
-     "type": "find",
+     "q": "Tony announces 'I am Iron Man' instead of keeping it secret. What does this tell us about him?",
+     "type": "analyse",
      "o": [
-      "Obadiah Stane",
-      "Rhodey",
-      "Happy Hogan",
-      "Nick Fury"
+      "He's honest and bold, and likes the spotlight",
+      "He's shy",
+      "He's tricked into it",
+      "He doesn't care"
      ],
      "a": 0,
-     "why": "Tony's own business partner!"
+     "why": "Unlike most heroes, he doesn't hide.",
+     "y6": true
     },
     {
-     "q": "What does Tony say at the very end?",
+     "q": "What keeps shrapnel away from Tony's heart?",
      "type": "find",
      "o": [
-      "\"I am Iron Man.\"",
-      "\"Avengers assemble!\"",
-      "\"I can do this all day.\"",
-      "\"Hulk smash!\""
+      "An arc reactor",
+      "A magic stone",
+      "Medicine",
+      "A shield"
      ],
      "a": 0,
-     "why": "He tells the world his secret."
-    },
-    {
-     "q": "Who is Pepper Potts?",
-     "type": "find",
-     "o": [
-      "Tony's assistant and friend",
-      "His mum",
-      "A spy",
-      "A villain"
-     ],
-     "a": 0,
-     "why": "She's loyal and very organised."
+     "why": "It also powers the suit."
     }
    ]
   }
@@ -122,34 +109,22 @@
    "items": [
     "Tony is captured",
     "He builds the first suit",
-    "He makes a better suit at home",
+    "He builds a better suit at home",
     "He fights Obadiah Stane"
    ],
    "why": "Captured, Mark I, new suit, Stane."
   },
   {
-   "q": "Which word best describes Tony?",
-   "type": "infer",
-   "o": [
-    "Clever but cocky",
-    "Shy",
-    "Lazy",
-    "Cruel"
-   ],
-   "a": 0,
-   "why": "Brilliant and a bit of a show-off."
-  },
-  {
    "q": "How does Tony change in the story?",
-   "type": "infer",
+   "type": "analyse",
    "o": [
-    "From selfish weapon maker to hero",
-    "From hero to villain",
-    "He doesn't change",
-    "From good to lazy"
+    "From a careless weapon maker to a hero who takes responsibility",
+    "From good to bad",
+    "From strong to weak",
+    "He doesn't change"
    ],
    "a": 0,
-   "why": "He decides to protect people."
+   "why": "A classic character arc."
   }
  ]
 }

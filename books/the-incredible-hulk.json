@@ -11,94 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What makes Bruce Banner turn into the Hulk?",
-     "type": "find",
-     "o": [
-      "Getting angry or his heart rate rising",
-      "Eating spinach",
-      "Full moons",
-      "A magic word"
-     ],
-     "a": 0,
-     "why": "He must stay calm."
-    },
-    {
-     "q": "Why is Bruce hiding?",
+     "q": "Bruce wears a heart-rate monitor. Why?",
      "type": "infer",
      "o": [
-      "The army wants to capture him",
-      "He's shy",
-      "He robbed a bank",
-      "He's on holiday"
+      "If his heart rate gets too high, he'll turn into the Hulk",
+      "He's sick",
+      "He's training for a race",
+      "The army tracks him"
      ],
      "a": 0,
-     "why": "General Ross wants the Hulk as a weapon."
+     "why": "Staying calm keeps Hulk away."
     },
     {
-     "q": "Who is Betty Ross?",
-     "type": "find",
+     "q": "Is the Hulk a hero or a monster?",
+     "type": "analyse",
      "o": [
-      "Bruce's girlfriend and a scientist",
-      "A soldier",
-      "Bruce's sister",
-      "A villain"
+      "Both: he's dangerous, but he protects people when it matters",
+      "Only a monster",
+      "Only a hero",
+      "Neither"
      ],
      "a": 0,
-     "why": "Her dad is General Ross."
+     "why": "A complex character.",
+     "y6": true
     },
     {
-     "q": "What did the experiment that made the Hulk use?",
-     "type": "find",
+     "q": "General Ross wants to use the Hulk as a 'weapon'. What does that show about Ross?",
+     "type": "word",
      "o": [
-      "Gamma radiation",
-      "Spider venom",
-      "Super-soldier serum only",
-      "Magic"
+      "He sees Bruce as a tool, not a person",
+      "He cares about Bruce",
+      "He's kind",
+      "He's scared of guns"
      ],
      "a": 0,
-     "why": "A gamma experiment went wrong."
+     "why": "Cold and controlling."
     }
-   ]
+   ],
+   "predict": {
+    "q": "How do you think Bruce will deal with the army?",
+    "o": [
+     "Keep running and hiding",
+     "Join the army",
+     "Fight them straight away",
+     "Give up"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who becomes the Abomination?",
-     "type": "find",
-     "o": [
-      "Emil Blonsky",
-      "General Ross",
-      "Tony Stark",
-      "Bruce Banner"
-     ],
-     "a": 0,
-     "why": "A soldier who wants to be as strong as the Hulk."
-    },
-    {
-     "q": "Why does Bruce choose to become the Hulk at the end?",
+     "q": "Blonsky wants to be stronger than the Hulk. What drives him?",
      "type": "infer",
      "o": [
-      "Only the Hulk can stop the Abomination",
-      "He wants to be famous",
-      "He's angry at Betty",
+      "Pride and a love of fighting",
+      "Love for Betty",
+      "Fear",
+      "Kindness"
+     ],
+     "a": 0,
+     "why": "He becomes the Abomination."
+    },
+    {
+     "q": "Bruce chooses to become the Hulk to save the city. Why is this important?",
+     "type": "analyse",
+     "o": [
+      "He finally uses his power on purpose to protect others",
+      "He loses control",
+      "He's forced",
       "By accident"
      ],
      "a": 0,
-     "why": "He jumps from a helicopter to save the city."
-    },
-    {
-     "q": "Who visits General Ross at the end?",
-     "type": "find",
-     "o": [
-      "Tony Stark",
-      "Thor",
-      "Captain America",
-      "Black Widow"
-     ],
-     "a": 0,
-     "why": "Tony talks about putting a team together..."
+     "why": "Choice turns curse into gift.",
+     "y6": true
     }
    ]
   }
@@ -113,31 +100,19 @@
     "Blonsky becomes the Abomination",
     "The Hulk saves New York"
    ],
-   "why": "Hiding, found, Abomination, saves the city."
+   "why": "Hiding, found, Abomination, saves."
   },
   {
-   "q": "What is Bruce's biggest struggle?",
-   "type": "infer",
+   "q": "What is the main conflict?",
+   "type": "purpose",
    "o": [
-    "Controlling his anger",
-    "Learning to fly",
-    "Finding money",
-    "Making friends"
+    "Bruce struggling to control his anger and power",
+    "Bruce vs Betty",
+    "Bruce vs Tony",
+    "The army vs aliens"
    ],
    "a": 0,
-   "why": "Hulk is his angry side."
-  },
-  {
-   "q": "Which word best describes the Hulk?",
-   "type": "infer",
-   "o": [
-    "Powerful",
-    "Tiny",
-    "Quiet",
-    "Gentle all the time"
-   ],
-   "a": 0,
-   "why": "The strongest one there is!"
+   "why": "Inner conflict."
   }
  ]
 }

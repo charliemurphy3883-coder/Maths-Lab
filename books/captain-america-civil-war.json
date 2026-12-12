@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What are the Sokovia Accords?",
-     "type": "find",
+     "q": "Tony supports the Sokovia Accords. Why?",
+     "type": "infer",
      "o": [
-      "Rules that put the Avengers under government control",
-      "A peace treaty with aliens",
-      "A new team",
-      "A party"
+      "He feels guilty about the damage the Avengers have caused",
+      "He wants to control Steve",
+      "He's paid",
+      "He's scared of Steve"
      ],
      "a": 0,
-     "why": "After lots of damage in battles."
+     "why": "Guilt drives him."
     },
     {
-     "q": "Which side is Tony on?",
-     "type": "find",
+     "q": "Steve refuses to sign. Why?",
+     "type": "infer",
      "o": [
-      "For the Accords",
-      "Against the Accords",
-      "No side",
-      "With HYDRA"
+      "He doesn't trust governments to always make the right call",
+      "He's lazy",
+      "He hates Tony",
+      "He wants to retire"
      ],
      "a": 0,
-     "why": "He feels guilty about Sokovia."
+     "why": "He values freedom to choose."
     },
     {
-     "q": "Which side is Steve on?",
-     "type": "find",
+     "q": "Which statement best describes the conflict?",
+     "type": "analyse",
      "o": [
-      "Against the Accords",
-      "For the Accords",
-      "No side",
-      "With Thanos"
+      "Both heroes have good reasons, which makes it hard to choose a side",
+      "Tony is clearly the villain",
+      "Steve is clearly the villain",
+      "It's a misunderstanding only"
      ],
      "a": 0,
-     "why": "He wants heroes to choose for themselves."
-    },
-    {
-     "q": "Who is blamed for a bombing at the Accords meeting?",
-     "type": "find",
-     "o": [
-      "Bucky",
-      "Steve",
-      "Tony",
-      "Black Panther"
-     ],
-     "a": 0,
-     "why": "But he was framed!"
+     "why": "A real moral dilemma.",
+     "y6": true
     }
-   ]
+   ],
+   "predict": {
+    "q": "Who do you think is right, Tony or Steve?",
+    "o": [
+     "Both have good reasons",
+     "Only Tony",
+     "Only Steve",
+     "Neither"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which new young hero does Tony recruit?",
-     "type": "find",
+     "q": "Zemo's plan works without him fighting anyone. Why is that clever?",
+     "type": "infer",
      "o": [
-      "Spider-Man",
-      "Ant-Man",
-      "Vision",
-      "Falcon"
+      "He makes the Avengers destroy each other",
+      "He's lazy",
+      "He's weak",
+      "He's hiding"
      ],
      "a": 0,
-     "why": "Peter Parker from Queens!"
+     "why": "Divide and conquer."
     },
     {
-     "q": "Who is T'Challa?",
-     "type": "find",
+     "q": "T'Challa chooses not to kill Zemo. What does this show?",
+     "type": "analyse",
      "o": [
-      "Black Panther, the king of Wakanda",
-      "A villain",
-      "Tony's assistant",
-      "A S.H.I.E.L.D. agent"
+      "He chooses justice over revenge",
+      "He's scared",
+      "He forgot",
+      "He agrees with Zemo"
      ],
      "a": 0,
-     "why": "He thinks Bucky killed his father."
-    },
-    {
-     "q": "Who is the real villain who tricked everyone?",
-     "type": "find",
-     "o": [
-      "Zemo",
-      "Ultron",
-      "Thanos",
-      "Loki"
-     ],
-     "a": 0,
-     "why": "He wanted the Avengers to destroy each other."
-    },
-    {
-     "q": "Why does Tony get so angry at the end?",
-     "type": "find",
-     "o": [
-      "He learns Bucky killed his parents while brainwashed",
-      "Steve broke his suit",
-      "He lost the fight",
-      "Spider-Man left"
-     ],
-     "a": 0,
-     "why": "It's a hard truth."
+     "why": "A wise king.",
+     "y6": true
     }
    ]
   }
@@ -128,28 +103,16 @@
    "why": "Accords, bombing, airport, Siberia."
   },
   {
-   "q": "Why is the story called Civil War?",
+   "q": "Why is it called 'Civil War'?",
    "type": "word",
    "o": [
-    "The heroes fight each other",
+    "The heroes fight among themselves",
     "It's about the American Civil War",
     "It's about soldiers",
     "It's about a city"
    ],
    "a": 0,
-   "why": "A war inside the same team."
-  },
-  {
-   "q": "Who was right, Tony or Steve?",
-   "type": "infer",
-   "o": [
-    "Both had good reasons, which made it so hard",
-    "Only Tony",
-    "Only Steve",
-    "Neither cared"
-   ],
-   "a": 0,
-   "why": "That's why it's such a big fight."
+   "why": "A war inside one team."
   }
  ]
 }

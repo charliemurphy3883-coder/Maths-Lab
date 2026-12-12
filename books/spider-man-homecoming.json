@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Where does Peter Parker live?",
-     "type": "find",
-     "o": [
-      "Queens, New York, with Aunt May",
-      "Asgard",
-      "Wakanda",
-      "Brooklyn with Tony"
-     ],
-     "a": 0,
-     "why": "He's a high-school student."
-    },
-    {
-     "q": "Who made Peter's high-tech suit?",
-     "type": "find",
-     "o": [
-      "Tony Stark",
-      "Hank Pym",
-      "Peter himself",
-      "Aunt May"
-     ],
-     "a": 0,
-     "why": "With an AI named Karen."
-    },
-    {
-     "q": "Who is Peter's best friend?",
-     "type": "find",
-     "o": [
-      "Ned",
-      "Flash",
-      "Happy",
-      "Toomes"
-     ],
-     "a": 0,
-     "why": "Ned finds out Peter's secret."
-    },
-    {
-     "q": "What does Peter want most?",
+     "q": "Peter keeps phoning Happy to report tiny crimes. What does this show?",
      "type": "infer",
      "o": [
-      "To prove himself and join the Avengers",
-      "To quit being Spider-Man",
-      "To be rich",
-      "To move away"
+      "He's eager to prove himself to Tony",
+      "He's bored",
+      "He doesn't like Happy",
+      "He's lazy"
      ],
      "a": 0,
-     "why": "He's eager to impress Tony."
+     "why": "Desperate to impress."
+    },
+    {
+     "q": "Peter struggles to balance school and being Spider-Man. Why is this relatable?",
+     "type": "analyse",
+     "o": [
+      "Many kids juggle school with things they love",
+      "Everyone is a superhero",
+      "School is easy",
+      "It's not relatable"
+     ],
+     "a": 0,
+     "why": "Real teen life in a superhero story.",
+     "y6": true
+    },
+    {
+     "q": "Tony says Peter needs to 'earn' the suit. What does earn mean here?",
+     "type": "word",
+     "o": [
+      "Prove he deserves it through his actions",
+      "Pay for it",
+      "Win it in a game",
+      "Steal it"
+     ],
+     "a": 0,
+     "why": "Character over gadgets."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Is Peter ready for the Avengers?",
+    "o": [
+     "Not yet, he's still learning",
+     "Yes, totally",
+     "He'll never be",
+     "He doesn't want to"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who is the Vulture?",
-     "type": "find",
-     "o": [
-      "Adrian Toomes, who sells alien weapons",
-      "Flash",
-      "Tony Stark",
-      "Ned's uncle"
-     ],
-     "a": 0,
-     "why": "He's angry at rich people like Tony."
-    },
-    {
-     "q": "What surprising thing do we learn about the Vulture?",
-     "type": "find",
-     "o": [
-      "He's the father of Liz, Peter's crush",
-      "He's Peter's uncle",
-      "He's Ned's dad",
-      "He's from Asgard"
-     ],
-     "a": 0,
-     "why": "Awkward homecoming dance!"
-    },
-    {
-     "q": "Why does Tony take away Peter's suit?",
+     "q": "Toomes guesses Peter is Spider-Man in the car. What makes the scene tense?",
      "type": "infer",
      "o": [
-      "Peter acted recklessly and people almost got hurt",
-      "Tony needed it",
-      "Peter broke it",
-      "Aunt May asked"
+      "Peter's secret and his date's dad are in danger together",
+      "The car is broken",
+      "They're late",
+      "Liz is angry"
      ],
      "a": 0,
-     "why": "The ferry nearly sank."
+     "why": "Very awkward!"
     },
     {
-     "q": "What does Peter turn down at the end?",
-     "type": "find",
+     "q": "Peter wins in his homemade suit. What does this show?",
+     "type": "analyse",
      "o": [
-      "Joining the Avengers for now",
-      "A new school",
-      "A car",
-      "Being Spider-Man"
+      "His heroism comes from himself, not technology",
+      "Homemade suits are better",
+      "Tony was wrong",
+      "He got lucky"
      ],
      "a": 0,
-     "why": "He stays a 'friendly neighbourhood Spider-Man'."
+     "why": "'If you're nothing without the suit, you shouldn't have it.'",
+     "y6": true
     }
    ]
   }
@@ -125,31 +100,19 @@
     "Tony takes the suit",
     "Peter beats the Vulture without it"
    ],
-   "why": "Suit, Vulture, suit taken, victory."
+   "why": "Suit, chase, suit taken, victory."
   },
   {
-   "q": "What did Tony mean by 'If you're nothing without the suit, you shouldn't have it'?",
+   "q": "Why does Peter turn down joining the Avengers?",
    "type": "infer",
    "o": [
-    "Being a hero is about who you are, not your gear",
-    "Suits are bad",
-    "Peter is nothing",
-    "Buy a better suit"
+    "He wants to stay a 'friendly neighbourhood Spider-Man' for now",
+    "He's scared",
+    "Tony was rude",
+    "He's quitting"
    ],
    "a": 0,
-   "why": "Peter proves himself in his homemade suit."
-  },
-  {
-   "q": "Which word best describes Peter?",
-   "type": "infer",
-   "o": [
-    "Eager",
-    "Lazy",
-    "Cruel",
-    "Bored"
-   ],
-   "a": 0,
-   "why": "He badly wants to help."
+   "why": "He's grown up a bit."
   }
  ]
 }

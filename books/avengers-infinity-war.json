@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What does Thanos want?",
-     "type": "find",
-     "o": [
-      "All six Infinity Stones",
-      "Tony's suit",
-      "Thor's hammer",
-      "Earth's gold"
-     ],
-     "a": 0,
-     "why": "To wipe out half of all life."
-    },
-    {
-     "q": "Why does Thanos think wiping out half of life is good?",
+     "q": "Thanos believes wiping out half of all life will save the universe. What is wrong with his thinking?",
      "type": "infer",
      "o": [
-      "He wrongly thinks there aren't enough resources for everyone",
-      "He's bored",
-      "He's hungry",
-      "He wants a party"
+      "He decides for everyone and causes huge suffering",
+      "He's right",
+      "He's too kind",
+      "He's not serious"
      ],
      "a": 0,
-     "why": "He thinks he's saving the universe."
+     "why": "A villain who thinks he's a hero."
     },
     {
-     "q": "Which new weapon does Thor make?",
-     "type": "find",
+     "q": "Thanos sacrifices Gamora, whom he loves. What does this show?",
+     "type": "analyse",
      "o": [
-      "Stormbreaker",
-      "Mjolnir",
-      "A shield",
-      "A bow"
+      "He'll give up anything for his goal, which makes him terrifying",
+      "He doesn't love her",
+      "It's an accident",
+      "He's tricked"
      ],
      "a": 0,
-     "why": "Made in a dying star's forge."
+     "why": "Ruthless commitment.",
+     "y6": true
     },
     {
-     "q": "Where is the Mind Stone?",
-     "type": "find",
+     "q": "The heroes are 'divided' across space. How does this affect the story?",
+     "type": "word",
      "o": [
-      "In Vision's forehead",
-      "In Thor's eye",
-      "In Wakanda's vault",
-      "On Titan"
+      "It weakens them and makes Thanos harder to stop",
+      "It makes them stronger",
+      "It's not important",
+      "It makes it boring"
      ],
      "a": 0,
-     "why": "Thanos needs it."
+     "why": "United they stand..."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Can the heroes stop Thanos?",
+    "o": [
+     "It'll be very hard",
+     "Easily",
+     "Thor alone can",
+     "Not at all"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Where is the big battle on Earth?",
-     "type": "find",
-     "o": [
-      "Wakanda",
-      "New York",
-      "London",
-      "Sydney"
-     ],
-     "a": 0,
-     "why": "Black Panther's country."
-    },
-    {
-     "q": "Which stone does Thanos get by sacrificing Gamora?",
-     "type": "find",
-     "o": [
-      "The Soul Stone",
-      "The Space Stone",
-      "The Time Stone",
-      "The Power Stone"
-     ],
-     "a": 0,
-     "why": "A terrible price."
-    },
-    {
-     "q": "Why does Doctor Strange give up the Time Stone?",
+     "q": "Doctor Strange gives up the Time Stone. Why might he do this?",
      "type": "infer",
      "o": [
-      "He saw the one future where they win",
-      "He was scared",
-      "Thanos tricked him",
+      "He saw the only future where they win",
+      "He's scared",
+      "He's tricked",
       "He forgot"
      ],
      "a": 0,
-     "why": "He looked at 14,000,605 futures."
+     "why": "A hidden plan."
     },
     {
-     "q": "What happens when Thanos snaps his fingers?",
-     "type": "find",
+     "q": "The film ends with the villain winning. What effect does this have?",
+     "type": "analyse",
      "o": [
-      "Half of all life turns to dust",
-      "Everyone wins",
-      "Thor turns to dust only",
-      "Nothing"
+      "It shocks the audience and creates a cliffhanger",
+      "It makes it happy",
+      "It's boring",
+      "It's a mistake"
      ],
      "a": 0,
-     "why": "The heroes lose... for now."
+     "why": "Very unusual for a superhero story.",
+     "y6": true
     }
    ]
   }
@@ -128,25 +103,13 @@
    "why": "Ship, split, Wakanda, snap."
   },
   {
-   "q": "What's unusual about the ending?",
-   "type": "structure",
-   "o": [
-    "The villain wins",
-    "Everyone is happy",
-    "It has no ending",
-    "It's a wedding"
-   ],
-   "a": 0,
-   "why": "It's a cliffhanger!"
-  },
-  {
-   "q": "Which word describes Thanos?",
-   "type": "infer",
+   "q": "Which word best describes Thanos?",
+   "type": "purpose",
    "o": [
     "Determined",
     "Silly",
     "Weak",
-    "Shy"
+    "Kind"
    ],
    "a": 0,
    "why": "He'll do anything to win."

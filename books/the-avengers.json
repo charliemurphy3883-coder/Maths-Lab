@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "What does Loki steal at the start?",
-     "type": "find",
-     "o": [
-      "The Tesseract",
-      "Mjolnir",
-      "The Infinity Gauntlet",
-      "Captain America's shield"
-     ],
-     "a": 0,
-     "why": "It's a powerful blue cube."
-    },
-    {
-     "q": "Who brings the Avengers together?",
-     "type": "find",
-     "o": [
-      "Nick Fury",
-      "Tony Stark",
-      "Thor",
-      "Odin"
-     ],
-     "a": 0,
-     "why": "He runs S.H.I.E.L.D."
-    },
-    {
-     "q": "Why do the heroes fight each other at first?",
+     "q": "The heroes argue on the helicarrier. What causes most of it?",
      "type": "infer",
      "o": [
-      "They don't trust each other and Loki's sceptre makes things worse",
-      "They are villains",
-      "They are bored",
-      "Fury tells them to"
+      "Big egos and lack of trust",
+      "They're hungry",
+      "Loki tells them to",
+      "They're tired"
      ],
      "a": 0,
-     "why": "They're not a team yet."
+     "why": "Plus Loki's sceptre stirs them up."
     },
     {
-     "q": "Which hero does Loki control with his sceptre?",
-     "type": "find",
+     "q": "Nick Fury uses Coulson's death to unite the team. Was that right?",
+     "type": "analyse",
      "o": [
-      "Hawkeye",
-      "Thor",
-      "Hulk",
-      "Black Widow"
+      "It worked, but it raises questions about honesty",
+      "Yes, always",
+      "No, he was wrong to care",
+      "He didn't mean to"
      ],
      "a": 0,
-     "why": "Black Widow helps get him back."
+     "why": "Leaders sometimes make tricky choices.",
+     "y6": true
+    },
+    {
+     "q": "Loki calls the Avengers a 'band of misfits'. What does he mean?",
+     "type": "word",
+     "o": [
+      "People who don't seem to belong together",
+      "A music group",
+      "Very strong people",
+      "Old friends"
+     ],
+     "a": 0,
+     "why": "He doubts they can work as a team."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Can the heroes work together?",
+    "o": [
+     "Yes, after a lot of arguing",
+     "No, never",
+     "Yes, straight away",
+     "Only Thor and Hulk"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which army comes through the portal?",
-     "type": "find",
+     "q": "Tony flies the missile through the portal. What does this show?",
+     "type": "infer",
      "o": [
-      "The Chitauri",
-      "Frost Giants",
-      "Ultron's robots",
-      "Dark Elves"
+      "He's willing to sacrifice himself",
+      "He likes flying",
+      "He wants attention",
+      "He's following orders only"
      ],
      "a": 0,
-     "why": "Aliens attack New York."
+     "why": "From 'not a team player' to hero."
     },
     {
-     "q": "What does Tony do to save New York?",
-     "type": "find",
+     "q": "The Hulk finally works with the team. Why is this important?",
+     "type": "analyse",
      "o": [
-      "Flies a nuke through the portal",
-      "Calls the army",
-      "Closes the portal with a key",
-      "Hides"
+      "It shows even the hardest-to-control member can find a place",
+      "The Hulk is calm now",
+      "It's random",
+      "He's forced"
      ],
      "a": 0,
-     "why": "He almost doesn't come back."
-    },
-    {
-     "q": "What does the Hulk do to Loki?",
-     "type": "find",
-     "o": [
-      "Smashes him into the floor",
-      "Hugs him",
-      "Ignores him",
-      "Throws him into space"
-     ],
-     "a": 0,
-     "why": "'Puny god!'"
-    },
-    {
-     "q": "What does the team learn?",
-     "type": "purpose",
-     "o": [
-      "They're stronger working together",
-      "Heroes should work alone",
-      "Fighting is fun",
-      "Never trust Thor"
-     ],
-     "a": 0,
-     "why": "Avengers assemble!"
+     "why": "Teamwork includes everyone.",
+     "y6": true
     }
    ]
   }
@@ -121,35 +96,23 @@
    "type": "order",
    "items": [
     "Loki steals the Tesseract",
-    "Fury assembles the team",
+    "Fury gathers the team",
     "The heroes argue",
     "They defend New York together"
    ],
-   "why": "Tesseract, team, argue, New York."
+   "why": "Steal, gather, argue, unite."
   },
   {
-   "q": "Who closes the portal?",
-   "type": "find",
+   "q": "What is the main theme?",
+   "type": "purpose",
    "o": [
-    "Black Widow",
-    "Hawkeye",
-    "Captain America",
-    "Hulk"
+    "Working together despite differences",
+    "Aliens are bad",
+    "Gods are strong",
+    "Spies win"
    ],
    "a": 0,
-   "why": "She uses Loki's sceptre."
-  },
-  {
-   "q": "Which word best describes the team at the end?",
-   "type": "infer",
-   "o": [
-    "United",
-    "Broken",
-    "Scared",
-    "Lazy"
-   ],
-   "a": 0,
-   "why": "They finally work as one."
+   "why": "Avengers assemble!"
   }
  ]
 }

@@ -11,106 +11,81 @@
    "upTo": "about halfway through the story",
    "qs": [
     {
-     "q": "Who is Scott Lang at the start?",
-     "type": "find",
-     "o": [
-      "A thief just out of prison",
-      "A soldier",
-      "A scientist",
-      "A cop"
-     ],
-     "a": 0,
-     "why": "He wants to be a good dad."
-    },
-    {
-     "q": "Who gives Scott the Ant-Man suit?",
-     "type": "find",
-     "o": [
-      "Hank Pym",
-      "Tony Stark",
-      "Darren Cross",
-      "Nick Fury"
-     ],
-     "a": 0,
-     "why": "Hank invented the shrinking suit."
-    },
-    {
-     "q": "What can the suit do?",
-     "type": "find",
-     "o": [
-      "Shrink Scott to ant size but make him strong",
-      "Make him fly",
-      "Make him invisible",
-      "Make him a giant only"
-     ],
-     "a": 0,
-     "why": "Tiny but super strong."
-    },
-    {
-     "q": "Why does Scott want to do the right thing?",
+     "q": "Scott just wants to be a good dad. How does this shape his choices?",
      "type": "infer",
      "o": [
-      "He wants to be a hero for his daughter Cassie",
-      "He wants money",
+      "He takes the hero job to become someone Cassie can be proud of",
+      "He wants money only",
       "He's bored",
-      "Hank pays him"
+      "Hank forces him"
      ],
      "a": 0,
-     "why": "He loves Cassie."
+     "why": "Motivation from love."
+    },
+    {
+     "q": "Hank chooses a thief, not a soldier. Why?",
+     "type": "analyse",
+     "o": [
+      "Scott has skills and a good heart and needs a second chance",
+      "Soldiers were busy",
+      "By accident",
+      "Scott is his son"
+     ],
+     "a": 0,
+     "why": "Second chances.",
+     "y6": true
+    },
+    {
+     "q": "Scott calls himself a 'cat burglar'. What does that mean?",
+     "type": "word",
+     "o": [
+      "A sneaky, skilled thief",
+      "A thief who steals cats",
+      "A pet shop owner",
+      "A clumsy robber"
+     ],
+     "a": 0,
+     "why": "Light-footed!"
     }
-   ]
+   ],
+   "predict": {
+    "q": "Can Scott become a real hero?",
+    "o": [
+     "Yes, with training",
+     "No, he's just a thief",
+     "Only with Tony's help",
+     "He'll give up"
+    ]
+   }
   },
   {
    "label": "Part 2",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who is the villain?",
-     "type": "find",
+     "q": "Scott goes subatomic into the Quantum Realm. Why is this so risky?",
+     "type": "infer",
      "o": [
-      "Darren Cross / Yellowjacket",
-      "Ultron",
-      "Red Skull",
-      "Loki"
+      "He might never come back",
+      "It's boring",
+      "It's cold",
+      "It's too big"
      ],
      "a": 0,
-     "why": "He made his own suit."
+     "why": "Lost forever."
     },
     {
-     "q": "How does Scott control the ants?",
-     "type": "find",
+     "q": "The big final fight is on a toy train set. Why is this funny?",
+     "type": "analyse",
      "o": [
-      "With a special earpiece",
-      "With a whistle",
-      "With food",
-      "By talking to them"
+      "Huge stakes look tiny from the outside",
+      "Trains are funny",
+      "It's realistic",
+      "It's a mistake"
      ],
      "a": 0,
-     "why": "He even rides one named Antony."
-    },
-    {
-     "q": "Where does Scott go when he shrinks too small?",
-     "type": "find",
-     "o": [
-      "The Quantum Realm",
-      "Asgard",
-      "Space",
-      "The ocean"
-     ],
-     "a": 0,
-     "why": "He nearly gets lost forever!"
-    },
-    {
-     "q": "Which Avenger does Scott fight on his first mission?",
-     "type": "find",
-     "o": [
-      "Falcon",
-      "Thor",
-      "Hulk",
-      "Black Widow"
-     ],
-     "a": 0,
-     "why": "He breaks in to steal a device."
+     "why": "Size plays with perspective.",
+     "y6": true
     }
    ]
   }
@@ -125,31 +100,19 @@
     "He learns to control ants",
     "He defeats Yellowjacket"
    ],
-   "why": "Prison, suit, ants, Yellowjacket."
+   "why": "Prison, suit, ants, victory."
   },
   {
-   "q": "Which word best describes Scott?",
-   "type": "infer",
-   "o": [
-    "Funny and caring",
-    "Cruel",
-    "Serious",
-    "Lazy"
-   ],
-   "a": 0,
-   "why": "He makes jokes but loves his daughter."
-  },
-  {
-   "q": "What's surprising about small things in this story?",
+   "q": "What is the main message?",
    "type": "purpose",
    "o": [
-    "Small can be mighty",
-    "Big always wins",
-    "Ants are useless",
-    "Shrinking is boring"
+    "Anyone can earn a second chance",
+    "Ants are dangerous",
+    "Thieves always win",
+    "Bigger is better"
    ],
    "a": 0,
-   "why": "Tiny hero, huge heart!"
+   "why": "Redemption again."
   }
  ]
 }
