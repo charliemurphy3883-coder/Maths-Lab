@@ -1,0 +1,167 @@
+{
+ "id": "esio-trot",
+ "title": "Esio Trot",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#2a8fa8",
+ "icon": "🐢",
+ "sections": [
+  {
+   "label": "Part 1: Mr Hoppy's plan",
+   "upTo": "the part where Mr Hoppy starts swapping tortoises",
+   "qs": [
+    {
+     "q": "Who does Mr Hoppy love?",
+     "type": "find",
+     "o": [
+      "Mrs Silver, who lives below him",
+      "His sister",
+      "The shop lady",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "He's too shy to tell her."
+    },
+    {
+     "q": "Who does Mrs Silver love most?",
+     "type": "find",
+     "o": [
+      "Her tortoise, Alfie",
+      "Mr Hoppy",
+      "Her cat",
+      "Her son"
+     ],
+     "a": 0,
+     "why": "She wishes Alfie would grow bigger."
+    },
+    {
+     "q": "What is 'Esio Trot'?",
+     "type": "word",
+     "o": [
+      "'Tortoise' spelt backwards",
+      "A magic word from Italy",
+      "Mr Hoppy's name",
+      "A town"
+     ],
+     "a": 0,
+     "why": "Mr Hoppy says it's a magic tortoise language."
+    },
+    {
+     "q": "Why does Mr Hoppy buy lots of tortoises?",
+     "type": "infer",
+     "o": [
+      "To swap them for bigger ones so Alfie seems to grow",
+      "To open a shop",
+      "To eat them",
+      "For a race"
+     ],
+     "a": 0,
+     "why": "He secretly swaps in slightly bigger tortoises."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: The trick works",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "How does Mr Hoppy swap the tortoises?",
+     "type": "find",
+     "o": [
+      "With a long grabbing pole from his balcony",
+      "He sneaks into her flat",
+      "He asks her",
+      "With a net"
+     ],
+     "a": 0,
+     "why": "He lowers a special hook to her balcony."
+    },
+    {
+     "q": "What happens when Alfie gets 'too big'?",
+     "type": "find",
+     "o": [
+      "He can't fit through the door, so they shrink him a little",
+      "He runs away",
+      "He gets sick",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "Mr Hoppy has to swap in a slightly smaller one."
+    },
+    {
+     "q": "How does the story end for Mr Hoppy?",
+     "type": "find",
+     "o": [
+      "He and Mrs Silver get married",
+      "He moves away",
+      "She finds out and is angry",
+      "He becomes a vet"
+     ],
+     "a": 0,
+     "why": "She's so grateful she says yes."
+    },
+    {
+     "q": "What happens to the real Alfie?",
+     "type": "find",
+     "o": [
+      "A girl named Roberta buys him, and he grows big over many years",
+      "He's lost forever",
+      "Mrs Silver keeps him",
+      "He's set free"
+     ],
+     "a": 0,
+     "why": "Roberta Squibb owns him, and he slowly grows."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Mr Hoppy loves Mrs Silver",
+    "He teaches her the magic words",
+    "He swaps the tortoises",
+    "They get married"
+   ],
+   "why": "Love, magic words, swapping, marriage."
+  },
+  {
+   "q": "Is Mr Hoppy's trick honest?",
+   "type": "infer",
+   "o": [
+    "No, but it's kind-hearted",
+    "Yes, totally",
+    "It's real magic",
+    "He tells her the truth"
+   ],
+   "a": 0,
+   "why": "It's a sneaky trick, but done out of love."
+  },
+  {
+   "q": "Which word best describes Mr Hoppy?",
+   "type": "infer",
+   "o": [
+    "Shy",
+    "Loud",
+    "Mean",
+    "Lazy"
+   ],
+   "a": 0,
+   "why": "He's too shy to say how he feels."
+  },
+  {
+   "q": "Why does the author use 'tortoise' backwards?",
+   "type": "purpose",
+   "o": [
+    "To make it sound like a magic spell",
+    "To confuse the reader",
+    "It's a mistake",
+    "To rhyme"
+   ],
+   "a": 0,
+   "why": "Backwards words sound mysterious."
+  }
+ ]
+}

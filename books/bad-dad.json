@@ -1,0 +1,233 @@
+{
+ "id": "bad-dad",
+ "title": "Bad Dad",
+ "author": "David Walliams",
+ "series": "David Walliams",
+ "color": "#5cb82e",
+ "icon": "🚗",
+ "sections": [
+  {
+   "label": "Part 1: Gilbert the Great",
+   "upTo": "the part where Dad starts working for Mr Big",
+   "qs": [
+    {
+     "q": "Who is Frank's dad?",
+     "type": "find",
+     "o": [
+      "Gilbert, a champion racing driver",
+      "A policeman",
+      "A bank robber",
+      "A vicar"
+     ],
+     "a": 0,
+     "why": "He's 'Gilbert the Great', a hot-rod racer."
+    },
+    {
+     "q": "What is the name of Dad's car?",
+     "type": "find",
+     "o": [
+      "Queenie",
+      "Bluebird",
+      "Flash",
+      "Rocket"
+     ],
+     "a": 0,
+     "why": "Queenie is an old Mini."
+    },
+    {
+     "q": "What happens at the big race?",
+     "type": "find",
+     "o": [
+      "Dad crashes and loses his leg",
+      "Dad wins",
+      "Frank drives",
+      "It's cancelled"
+     ],
+     "a": 0,
+     "why": "After a terrible crash he has to have a wooden leg."
+    },
+    {
+     "q": "Why does Dad agree to work for Mr Big?",
+     "type": "infer",
+     "o": [
+      "They're poor and he wants to give Frank a good Christmas",
+      "He wants to be bad",
+      "Frank asks him to",
+      "He's tricked by Rita"
+     ],
+     "a": 0,
+     "why": "They've lost everything, and Dad wants presents for Frank."
+    }
+   ],
+   "predict": {
+    "q": "Dad is working for a crime boss. What do you think will happen?",
+    "o": [
+     "He'll get into big trouble",
+     "He'll get rich and happy",
+     "Mr Big will be kind",
+     "Nothing"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Mr Big",
+   "upTo": "the part where Dad goes to prison",
+   "qs": [
+    {
+     "q": "What is funny about Mr Big?",
+     "type": "find",
+     "o": [
+      "He is surprisingly small",
+      "He is a giant",
+      "He's always laughing",
+      "He's a dog"
+     ],
+     "a": 0,
+     "why": "He's a tiny crime boss in silk pyjamas."
+    },
+    {
+     "q": "What are Mr Big's henchmen called?",
+     "type": "find",
+     "o": [
+      "Fingers and Thumbs",
+      "Bones and Beef",
+      "Will and Bear",
+      "Scoff and Swivel"
+     ],
+     "a": 0,
+     "why": "Fingers picks pockets; Thumbs has huge thumbs.",
+     "trap": {
+      "2": "Will and Bear are Thumbs's nephews."
+     }
+    },
+    {
+     "q": "Why does Dad go to prison?",
+     "type": "find",
+     "o": [
+      "He drove the getaway car for a bank robbery",
+      "He crashed Queenie",
+      "He stole a race trophy",
+      "He lied in court"
+     ],
+     "a": 0,
+     "why": "He's caught driving for Mr Big's gang."
+    },
+    {
+     "q": "How does Frank feel about his dad?",
+     "type": "infer",
+     "o": [
+      "He still believes Dad is good inside",
+      "He hates him",
+      "He doesn't care",
+      "He's scared of him"
+     ],
+     "a": 0,
+     "why": "Frank knows his dad isn't truly bad."
+    }
+   ]
+  },
+  {
+   "label": "Part 3: Frank's plan",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who helps Frank with his plan?",
+     "type": "find",
+     "o": [
+      "Auntie Flip, Dad's aunt",
+      "Mr Big",
+      "Rita",
+      "Fingers"
+     ],
+     "a": 0,
+     "why": "Auntie Flip is brave and up for anything."
+    },
+    {
+     "q": "What does Frank need to do?",
+     "type": "find",
+     "o": [
+      "Break Dad out and put the stolen money back",
+      "Win a race",
+      "Find a new job",
+      "Move to Spain"
+     ],
+     "a": 0,
+     "why": "He wants to make things right."
+    },
+    {
+     "q": "Who is Sergeant Scoff?",
+     "type": "find",
+     "o": [
+      "The local policeman",
+      "A prison guard",
+      "Mr Big's butler",
+      "A judge"
+     ],
+     "a": 0,
+     "why": "Mr Swivel is the one-eyed prison guard; Chang is the butler."
+    },
+    {
+     "q": "What does Frank learn about bad dads?",
+     "type": "purpose",
+     "o": [
+      "People who do bad things can still be good and change",
+      "All dads are bad",
+      "Crime pays",
+      "Never trust anyone"
+     ],
+     "a": 0,
+     "why": "Gilbert makes mistakes but loves Frank."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Gilbert crashes Queenie",
+    "Dad works for Mr Big",
+    "Dad goes to prison",
+    "Frank makes a plan to fix things"
+   ],
+   "why": "Crash, Mr Big, prison, plan."
+  },
+  {
+   "q": "Which word best describes Frank?",
+   "type": "infer",
+   "o": [
+    "Loyal",
+    "Lazy",
+    "Mean",
+    "Greedy"
+   ],
+   "a": 0,
+   "why": "He never gives up on his dad."
+  },
+  {
+   "q": "Who is the real villain?",
+   "type": "infer",
+   "o": [
+    "Mr Big",
+    "Gilbert",
+    "Frank",
+    "Auntie Flip"
+   ],
+   "a": 0,
+   "why": "Mr Big uses Gilbert."
+  },
+  {
+   "q": "What is the book mainly about?",
+   "type": "purpose",
+   "o": [
+    "A father and son's love",
+    "Car engines",
+    "Banks",
+    "Prisons"
+   ],
+   "a": 0,
+   "why": "The heart of the story is Frank and Gilbert."
+  }
+ ]
+}

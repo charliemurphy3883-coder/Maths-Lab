@@ -1,0 +1,176 @@
+{
+ "id": "the-giraffe-and-the-pelly-and-me",
+ "title": "The Giraffe and the Pelly and Me",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#3d5aa8",
+ "icon": "🦒",
+ "sections": [
+  {
+   "label": "Part 1: The window cleaners",
+   "upTo": "the part where they arrive at the Duke's house",
+   "qs": [
+    {
+     "q": "What does Billy dream of owning?",
+     "type": "find",
+     "o": [
+      "A sweet shop",
+      "A zoo",
+      "A car",
+      "A castle"
+     ],
+     "a": 0,
+     "why": "He wants to turn the old Grubber building into a sweet shop."
+    },
+    {
+     "q": "Who are the Ladderless Window-Cleaners?",
+     "type": "find",
+     "o": [
+      "A Giraffe, a Pelican and a Monkey",
+      "Three brothers",
+      "Some robots",
+      "Billy's family"
+     ],
+     "a": 0,
+     "why": "The Giraffe's neck is the ladder, the Pelly's beak is the bucket and the Monkey cleans."
+    },
+    {
+     "q": "Why don't they need a ladder?",
+     "type": "infer",
+     "o": [
+      "The Giraffe's long neck reaches the windows",
+      "They can fly",
+      "They clean from inside",
+      "The windows are low"
+     ],
+     "a": 0,
+     "why": "She can stretch her neck up high."
+    },
+    {
+     "q": "Who wants their windows cleaned?",
+     "type": "find",
+     "o": [
+      "The Duke of Hampshire",
+      "The Queen",
+      "Billy's mum",
+      "A farmer"
+     ],
+     "a": 0,
+     "why": "His house has 677 windows!"
+    }
+   ],
+   "predict": {
+    "q": "They're cleaning a huge house at night. What might they see?",
+    "o": [
+     "A burglar",
+     "A ghost",
+     "A party",
+     "Nothing"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The burglar",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What do they see through a window?",
+     "type": "find",
+     "o": [
+      "A burglar stealing the Duchess's jewels",
+      "A ghost",
+      "A party",
+      "A tiger"
+     ],
+     "a": 0,
+     "why": "A thief, the Cobra, is stealing jewels."
+    },
+    {
+     "q": "How do they catch the burglar?",
+     "type": "find",
+     "o": [
+      "The Pelly scoops him into his beak",
+      "They tie him up",
+      "They chase him",
+      "They call the police and wait"
+     ],
+     "a": 0,
+     "why": "Pelly snaps him up in his huge beak."
+    },
+    {
+     "q": "What reward do the animals get?",
+     "type": "find",
+     "o": [
+      "A home and job at the Duke's house, with food",
+      "Lots of jewels",
+      "A car",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "The Duke gives them work and the Pelly gets fish forever."
+    },
+    {
+     "q": "What does Billy get?",
+     "type": "find",
+     "o": [
+      "The sweet shop he dreamed of",
+      "A new bike",
+      "A medal",
+      "A pet monkey"
+     ],
+     "a": 0,
+     "why": "The Duke buys the Grubber for Billy."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Billy dreams of a sweet shop",
+    "He meets the window cleaners",
+    "They catch a burglar",
+    "Billy gets the sweet shop"
+   ],
+   "why": "Dream, meeting, burglar, reward."
+  },
+  {
+   "q": "What makes each animal useful?",
+   "type": "infer",
+   "o": [
+    "Each has a special body part that helps the team",
+    "They can all fly",
+    "They can talk to people",
+    "They are strong"
+   ],
+   "a": 0,
+   "why": "Neck, beak and quick hands."
+  },
+  {
+   "q": "Who tells the story?",
+   "type": "structure",
+   "o": [
+    "Billy",
+    "The Duke",
+    "The Giraffe",
+    "The Pelly"
+   ],
+   "a": 0,
+   "why": "Billy is the 'me' in the title!"
+  },
+  {
+   "q": "What is the book's message?",
+   "type": "purpose",
+   "o": [
+    "Teamwork and kindness are rewarded",
+    "Burglars always win",
+    "Dreams never come true",
+    "Animals can't work"
+   ],
+   "a": 0,
+   "why": "The friends help each other and get rewarded."
+  }
+ ]
+}

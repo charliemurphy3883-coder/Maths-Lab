@@ -1,0 +1,233 @@
+{
+ "id": "the-witches",
+ "title": "The Witches",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#5b2a86",
+ "icon": "🧙",
+ "sections": [
+  {
+   "label": "Part 1: How to spot a witch",
+   "upTo": "the part where they arrive at the hotel",
+   "qs": [
+    {
+     "q": "Who looks after the boy after his parents die?",
+     "type": "find",
+     "o": [
+      "His Norwegian grandmother",
+      "His uncle",
+      "An orphanage",
+      "His teacher"
+     ],
+     "a": 0,
+     "why": "His grandmamma is a former witch-hunter."
+    },
+    {
+     "q": "Which of these is a sign of a witch?",
+     "type": "find",
+     "o": [
+      "She wears gloves to hide claws",
+      "She has blonde hair",
+      "She has a black cat",
+      "She wears a pointy hat"
+     ],
+     "a": 0,
+     "why": "Real witches look like ordinary women but wear gloves and wigs and have square feet with no toes.",
+     "trap": {
+      "2": "That's a story-book witch. Grandma says real ones look ordinary."
+     }
+    },
+    {
+     "q": "Why are witches so dangerous?",
+     "type": "infer",
+     "o": [
+      "They look just like normal women",
+      "They fly fast",
+      "They are huge",
+      "They shout"
+     ],
+     "a": 0,
+     "why": "You can't easily tell who is a witch."
+    },
+    {
+     "q": "Where do the boy and his grandmother go on holiday?",
+     "type": "find",
+     "o": [
+      "A hotel in Bournemouth, England",
+      "Norway",
+      "Paris",
+      "A camping ground"
+     ],
+     "a": 0,
+     "why": "They stay at the Hotel Magnificent."
+    }
+   ],
+   "predict": {
+    "q": "The boy hides in a meeting room at the hotel. Who might come in?",
+    "o": [
+     "Witches",
+     "Teachers",
+     "The police",
+     "Nobody"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The Grand High Witch",
+   "upTo": "the part where the boy becomes a mouse",
+   "qs": [
+    {
+     "q": "What is the witches' plan?",
+     "type": "find",
+     "o": [
+      "Turn all children in England into mice",
+      "Steal all the sweets",
+      "Fly to the moon",
+      "Take over the hotel"
+     ],
+     "a": 0,
+     "why": "Formula 86 will turn children into mice."
+    },
+    {
+     "q": "What is Formula 86?",
+     "type": "word",
+     "o": [
+      "A delayed-action mouse-maker potion",
+      "A car",
+      "A kind of sweet",
+      "A spell book"
+     ],
+     "a": 0,
+     "why": "It makes children turn into mice a little later."
+    },
+    {
+     "q": "Which boy is turned into a mouse first in front of the witches?",
+     "type": "find",
+     "o": [
+      "Bruno Jenkins",
+      "The narrator",
+      "Billy",
+      "Charlie"
+     ],
+     "a": 0,
+     "why": "Greedy Bruno is used to show it works."
+    },
+    {
+     "q": "How do the witches find the boy?",
+     "type": "find",
+     "o": [
+      "They smell him",
+      "He sneezes",
+      "He waves",
+      "Bruno tells them"
+     ],
+     "a": 0,
+     "why": "Witches can smell children, who smell like 'dogs' droppings' to them."
+    }
+   ]
+  },
+  {
+   "label": "Part 3: The mouse plan",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "How does the mouse-boy defeat the witches?",
+     "type": "find",
+     "o": [
+      "He puts Formula 86 in their soup",
+      "He bites them all",
+      "He calls the police",
+      "He floods the room"
+     ],
+     "a": 0,
+     "why": "He sneaks into the kitchen and pours it into their dinner."
+    },
+    {
+     "q": "What happens to the witches?",
+     "type": "find",
+     "o": [
+      "They all turn into mice",
+      "They fly away",
+      "They go to jail",
+      "They melt"
+     ],
+     "a": 0,
+     "why": "In the dining room, they all become mice and are chased away."
+    },
+    {
+     "q": "What is the boy's next plan with Grandma?",
+     "type": "find",
+     "o": [
+      "Go to the Grand High Witch's castle in Norway to destroy all witches",
+      "Turn back into a boy",
+      "Open a pet shop",
+      "Stay at the hotel"
+     ],
+     "a": 0,
+     "why": "They'll use the formula on all the witches there."
+    },
+    {
+     "q": "How does the boy feel about staying a mouse?",
+     "type": "infer",
+     "o": [
+      "Happy, because he and Grandma will live about as long as each other",
+      "Very sad",
+      "Angry at Grandma",
+      "He wants to be a cat"
+     ],
+     "a": 0,
+     "why": "A mouse-person lives about nine years, so he won't have to be without her."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The boy learns how to spot witches",
+    "He hides in the meeting",
+    "He's turned into a mouse",
+    "The witches eat the soup"
+   ],
+   "why": "Learning, hiding, mouse, soup."
+  },
+  {
+   "q": "Which word best describes the Grand High Witch?",
+   "type": "infer",
+   "o": [
+    "Terrifying",
+    "Friendly",
+    "Clumsy",
+    "Shy"
+   ],
+   "a": 0,
+   "why": "She is the most powerful and cruel witch."
+  },
+  {
+   "q": "What makes this ending surprising?",
+   "type": "structure",
+   "o": [
+    "The boy stays a mouse and is happy about it",
+    "He becomes a boy again",
+    "Everyone is turned back",
+    "The witches win"
+   ],
+   "a": 0,
+   "why": "Most stories would turn him back, but this one doesn't."
+  },
+  {
+   "q": "Who tells the story?",
+   "type": "structure",
+   "o": [
+    "The boy, as 'I'",
+    "Grandma",
+    "The Grand High Witch",
+    "Bruno"
+   ],
+   "a": 0,
+   "why": "It's told in first person by the boy."
+  }
+ ]
+}

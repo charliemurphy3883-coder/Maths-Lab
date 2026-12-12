@@ -1,0 +1,176 @@
+{
+ "id": "georges-marvellous-medicine",
+ "title": "George's Marvellous Medicine",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#1f9d8f",
+ "icon": "🧪",
+ "sections": [
+  {
+   "label": "Part 1: Grandma",
+   "upTo": "the part where Grandma drinks the medicine",
+   "qs": [
+    {
+     "q": "What is Grandma like?",
+     "type": "infer",
+     "o": [
+      "Grumpy and mean",
+      "Kind and fun",
+      "Quiet and shy",
+      "Very young"
+     ],
+     "a": 0,
+     "why": "She bosses George and tells him scary things."
+    },
+    {
+     "q": "Why does George make a new medicine?",
+     "type": "infer",
+     "o": [
+      "To change Grandma, because she is so nasty",
+      "Because she is sick",
+      "For a school project",
+      "To sell it"
+     ],
+     "a": 0,
+     "why": "He decides to make a magic medicine to fix her."
+    },
+    {
+     "q": "What kind of things go into the medicine?",
+     "type": "find",
+     "o": [
+      "Everything he can find: shampoo, paint, animal pills and more",
+      "Only fruit",
+      "Only herbs",
+      "Chocolate"
+     ],
+     "a": 0,
+     "why": "He pours in all sorts from the bathroom, kitchen, shed and laundry."
+    },
+    {
+     "q": "What happens when Grandma drinks it?",
+     "type": "find",
+     "o": [
+      "She grows taller and taller, through the roof",
+      "She turns into a frog",
+      "She falls asleep",
+      "She becomes kind"
+     ],
+     "a": 0,
+     "why": "She shoots up through the roof of the farmhouse!"
+    }
+   ],
+   "predict": {
+    "q": "George's dad sees the giant Grandma. What do you think he'll want?",
+    "o": [
+     "More medicine for the farm animals",
+     "To call the doctor",
+     "To punish George",
+     "To move house"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: More medicine",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What does George's father want to do?",
+     "type": "find",
+     "o": [
+      "Make more to grow giant farm animals",
+      "Throw it away",
+      "Sell Grandma",
+      "Call the police"
+     ],
+     "a": 0,
+     "why": "Mr Kranky dreams of feeding the world with giant animals."
+    },
+    {
+     "q": "Why can't George make the same medicine again?",
+     "type": "infer",
+     "o": [
+      "He can't remember exactly what went in",
+      "The shops are shut",
+      "Grandma drank it all",
+      "His mum stops him"
+     ],
+     "a": 0,
+     "why": "Medicines No. 2 and 3 do odd things."
+    },
+    {
+     "q": "What does Medicine Number Four do?",
+     "type": "find",
+     "o": [
+      "Makes things shrink",
+      "Makes things grow",
+      "Makes things fly",
+      "Makes things talk"
+     ],
+     "a": 0,
+     "why": "It shrinks things instead."
+    },
+    {
+     "q": "What happens to Grandma at the end?",
+     "type": "find",
+     "o": [
+      "She shrinks away to nothing",
+      "She becomes a baby",
+      "She goes on holiday",
+      "She becomes kind"
+     ],
+     "a": 0,
+     "why": "She drinks No. 4 and disappears."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Grandma is horrible to George",
+    "George makes the medicine",
+    "Grandma grows through the roof",
+    "Grandma shrinks away"
+   ],
+   "why": "Mean Grandma, medicine, growing, shrinking."
+  },
+  {
+   "q": "How does George feel at the end?",
+   "type": "infer",
+   "o": [
+    "A bit shaken, like he touched something magic",
+    "Very sad",
+    "Bored",
+    "Angry"
+   ],
+   "a": 0,
+   "why": "He's amazed at what happened."
+  },
+  {
+   "q": "Why shouldn't you copy George?",
+   "type": "purpose",
+   "o": [
+    "Mixing household things is really dangerous",
+    "It's too expensive",
+    "It's boring",
+    "It doesn't work"
+   ],
+   "a": 0,
+   "why": "The book even warns readers not to try it."
+  },
+  {
+   "q": "Which word best describes Mr Kranky's idea?",
+   "type": "infer",
+   "o": [
+    "Excited",
+    "Scared",
+    "Bored",
+    "Sad"
+   ],
+   "a": 0,
+   "why": "He gets carried away with giant chickens!"
+  }
+ ]
+}

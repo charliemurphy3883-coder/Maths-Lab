@@ -1,0 +1,218 @@
+{
+ "id": "charlie-and-the-great-glass-elevator",
+ "title": "Charlie and the Great Glass Elevator",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#1f8a8a",
+ "icon": "🛗",
+ "sections": [
+  {
+   "label": "Part 1: Into space",
+   "upTo": "the part where they reach the Space Hotel",
+   "qs": [
+    {
+     "q": "Where does the Great Glass Elevator go at the start?",
+     "type": "find",
+     "o": [
+      "Up into space",
+      "Under the sea",
+      "To Loompaland",
+      "Back to Charlie's house"
+     ],
+     "a": 0,
+     "why": "It shoots so high it goes into orbit around the Earth."
+    },
+    {
+     "q": "Who is with Wonka in the elevator?",
+     "type": "find",
+     "o": [
+      "Charlie and his whole family, including the grandparents in bed",
+      "Only Charlie",
+      "The Oompa-Loompas",
+      "The other ticket winners"
+     ],
+     "a": 0,
+     "why": "Wonka brings the whole family, bed and all."
+    },
+    {
+     "q": "What is the Space Hotel?",
+     "type": "find",
+     "o": [
+      "A new American hotel in space",
+      "Wonka's secret base",
+      "A planet",
+      "A spaceship of aliens"
+     ],
+     "a": 0,
+     "why": "America has just built the Space Hotel USA."
+    },
+    {
+     "q": "Who thinks the elevator is from enemies?",
+     "type": "find",
+     "o": [
+      "The American President and astronauts",
+      "The Oompa-Loompas",
+      "Grandpa Joe",
+      "The Knids"
+     ],
+     "a": 0,
+     "why": "The Americans think Wonka's group are spies."
+    }
+   ],
+   "predict": {
+    "q": "Something strange is hiding in the Space Hotel. What could it be?",
+    "o": [
+     "Monsters",
+     "Treasure",
+     "Lost astronauts",
+     "Nothing"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The Vermicious Knids",
+   "upTo": "the part where they get back to the factory",
+   "qs": [
+    {
+     "q": "What are Vermicious Knids?",
+     "type": "find",
+     "o": [
+      "Shape-changing monsters from space",
+      "Tiny sweets",
+      "Friendly aliens",
+      "Astronauts"
+     ],
+     "a": 0,
+     "why": "They're slimy egg-shaped monsters that can change shape."
+    },
+    {
+     "q": "How does the elevator help the Americans?",
+     "type": "find",
+     "o": [
+      "It tows the astronauts' capsule away from the Knids",
+      "It feeds them",
+      "It fights with lasers",
+      "It phones the President"
+     ],
+     "a": 0,
+     "why": "They hook on and pull it to safety, though the Knids chase them."
+    },
+    {
+     "q": "What does 'vermicious' sound like it means?",
+     "type": "word",
+     "o": [
+      "Nasty and dangerous",
+      "Kind and gentle",
+      "Small and cute",
+      "Fast and shiny"
+     ],
+     "a": 0,
+     "why": "It sounds like 'vermin' and 'vicious'. Wonka made the word up!"
+    }
+   ]
+  },
+  {
+   "label": "Part 3: Wonka-Vite",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What does Wonka-Vite do?",
+     "type": "find",
+     "o": [
+      "Makes you younger",
+      "Makes you taller",
+      "Makes you fly",
+      "Makes you invisible"
+     ],
+     "a": 0,
+     "why": "Each pill takes away 20 years."
+    },
+    {
+     "q": "Why do the grandparents get into trouble?",
+     "type": "infer",
+     "o": [
+      "They take too many pills because they're greedy",
+      "Wonka tricks them",
+      "Charlie pushes them",
+      "The Knids attack them"
+     ],
+     "a": 0,
+     "why": "They grab the bottle and take far too many."
+    },
+    {
+     "q": "What happens to Grandma Georgina?",
+     "type": "find",
+     "o": [
+      "She becomes 'Minus Two' and disappears",
+      "She becomes a baby",
+      "She turns into a Knid",
+      "She flies away"
+     ],
+     "a": 0,
+     "why": "She takes so many she goes below zero years old!"
+    },
+    {
+     "q": "How do they bring Grandma Georgina back?",
+     "type": "find",
+     "o": [
+      "Vita-Wonk, which makes you older",
+      "A magic spell",
+      "They wait a year",
+      "They phone the President"
+     ],
+     "a": 0,
+     "why": "Wonka and Charlie travel to Minusland with Vita-Wonk."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The elevator flies into space",
+    "They meet the Vermicious Knids",
+    "They get back to the factory",
+    "The grandparents take Wonka-Vite"
+   ],
+   "why": "Space, Knids, factory, Wonka-Vite."
+  },
+  {
+   "q": "Which is the opposite of Wonka-Vite?",
+   "type": "find",
+   "o": [
+    "Vita-Wonk",
+    "Fizzy Lifting Drink",
+    "Knid juice",
+    "Everlasting Gobstopper"
+   ],
+   "a": 0,
+   "why": "Wonka-Vite makes you younger; Vita-Wonk makes you older."
+  },
+  {
+   "q": "Is this book the first or second about Charlie?",
+   "type": "structure",
+   "o": [
+    "Second",
+    "First",
+    "Third",
+    "It's a stand-alone"
+   ],
+   "a": 0,
+   "why": "It carries on from Charlie and the Chocolate Factory."
+  },
+  {
+   "q": "What lesson do the grandparents learn?",
+   "type": "purpose",
+   "o": [
+    "Being greedy can go badly wrong",
+    "Space is boring",
+    "Always trust aliens",
+    "Never eat sweets"
+   ],
+   "a": 0,
+   "why": "Taking too much Wonka-Vite causes chaos."
+  }
+ ]
+}

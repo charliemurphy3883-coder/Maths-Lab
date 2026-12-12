@@ -1,0 +1,167 @@
+{
+ "id": "boy-tales-of-childhood",
+ "title": "Boy: Tales of Childhood",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#5aa6d6",
+ "icon": "🧒",
+ "sections": [
+  {
+   "label": "Part 1: Early days",
+   "upTo": "the part about the sweet shop and Mrs Pratchett",
+   "qs": [
+    {
+     "q": "What kind of book is Boy?",
+     "type": "structure",
+     "o": [
+      "Roald Dahl's true story of his childhood",
+      "A made-up fairy tale",
+      "A comic",
+      "A poem"
+     ],
+     "a": 0,
+     "why": "It's an autobiography: Dahl tells his own story."
+    },
+    {
+     "q": "What trick did Roald and his friends play on Mrs Pratchett?",
+     "type": "find",
+     "o": [
+      "Put a dead mouse in a jar of sweets",
+      "Stole her money",
+      "Locked her shop",
+      "Painted her door"
+     ],
+     "a": 0,
+     "why": "The 'Great Mouse Plot'."
+    },
+    {
+     "q": "What was Mrs Pratchett like?",
+     "type": "infer",
+     "o": [
+      "Dirty and nasty to children",
+      "Kind and clean",
+      "Funny",
+      "Young"
+     ],
+     "a": 0,
+     "why": "She had filthy hands and was mean to the boys."
+    },
+    {
+     "q": "Where did the family go for summer holidays?",
+     "type": "find",
+     "o": [
+      "Norway",
+      "Spain",
+      "Australia",
+      "Scotland"
+     ],
+     "a": 0,
+     "why": "Dahl's parents were Norwegian."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Boarding school",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What punishment was common at his schools?",
+     "type": "find",
+     "o": [
+      "Being caned (hit with a stick)",
+      "Detention only",
+      "Extra homework",
+      "No punishment"
+     ],
+     "a": 0,
+     "why": "Schools used canes then, which Dahl hated."
+    },
+    {
+     "q": "Which chocolate company sent new bars for boys at Repton to test?",
+     "type": "find",
+     "o": [
+      "Cadbury",
+      "Wonka",
+      "Nestlé",
+      "Mars"
+     ],
+     "a": 0,
+     "why": "This gave him the idea of an inventing room, like Wonka's!"
+    },
+    {
+     "q": "Why might the chocolate testing be important to his later books?",
+     "type": "infer",
+     "o": [
+      "It inspired Charlie and the Chocolate Factory",
+      "It made him a chef",
+      "He opened a shop",
+      "It made him sick"
+     ],
+     "a": 0,
+     "why": "He dreamed of working in a chocolate inventing room."
+    },
+    {
+     "q": "What job did he take after school?",
+     "type": "find",
+     "o": [
+      "Working for the Shell oil company",
+      "Teacher",
+      "Chocolate maker",
+      "Pilot straight away"
+     ],
+     "a": 0,
+     "why": "He wanted to travel to faraway places."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The Great Mouse Plot",
+    "Holidays in Norway",
+    "Testing Cadbury chocolate at Repton",
+    "Starting work at Shell"
+   ],
+   "why": "Mouse plot, Norway, chocolate, Shell."
+  },
+  {
+   "q": "How is this different from Dahl's other books?",
+   "type": "structure",
+   "o": [
+    "It's true, not made up",
+    "It has no pictures",
+    "It's about animals",
+    "It's very short"
+   ],
+   "a": 0,
+   "why": "It's his real memories."
+  },
+  {
+   "q": "Which word best describes young Roald?",
+   "type": "infer",
+   "o": [
+    "Cheeky",
+    "Shy",
+    "Lazy",
+    "Mean"
+   ],
+   "a": 0,
+   "why": "He loved jokes and mischief."
+  },
+  {
+   "q": "Why do you think Dahl wrote about mean grown-ups in his stories?",
+   "type": "infer",
+   "o": [
+    "He met some cruel grown-ups as a child",
+    "He didn't know any adults",
+    "His parents were mean",
+    "He wanted to scare kids"
+   ],
+   "a": 0,
+   "why": "Cruel teachers and shopkeepers stayed in his memory."
+  }
+ ]
+}

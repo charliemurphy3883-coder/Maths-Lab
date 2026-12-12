@@ -1,0 +1,200 @@
+{
+ "id": "the-midnight-gang",
+ "title": "The Midnight Gang",
+ "author": "David Walliams",
+ "series": "David Walliams",
+ "color": "#1d2a6b",
+ "icon": "🌙",
+ "sections": [
+  {
+   "label": "Part 1: Lord Funt Hospital",
+   "upTo": "the part where Tom learns about the Midnight Gang",
+   "qs": [
+    {
+     "q": "Why does Tom end up in hospital?",
+     "type": "find",
+     "o": [
+      "He's hit on the head by a cricket ball",
+      "He breaks his leg",
+      "He eats bad food",
+      "He falls off a bike"
+     ],
+     "a": 0,
+     "why": "It happens at his posh boarding school."
+    },
+    {
+     "q": "What is the hospital called?",
+     "type": "find",
+     "o": [
+      "Lord Funt Hospital",
+      "Twilight Towers",
+      "St Saviour's",
+      "Hospital Magnificent"
+     ],
+     "a": 0,
+     "why": "It's old, falling apart and in London."
+    },
+    {
+     "q": "Who wheels Tom in and scares him?",
+     "type": "find",
+     "o": [
+      "Porter",
+      "Matron",
+      "Dr Luppers",
+      "Sir Quentin"
+     ],
+     "a": 0,
+     "why": "Porter looks frightening but is actually very kind."
+    },
+    {
+     "q": "How does Tom feel about his school?",
+     "type": "infer",
+     "o": [
+      "He's unhappy there",
+      "He loves it",
+      "He's the most popular boy",
+      "He's the head boy"
+     ],
+     "a": 0,
+     "why": "The posh boys are unkind and he's lonely."
+    },
+    {
+     "q": "What is the Midnight Gang?",
+     "type": "find",
+     "o": [
+      "Hospital kids who sneak out at midnight to make dreams come true",
+      "A band",
+      "Robbers",
+      "Doctors"
+     ],
+     "a": 0,
+     "why": "Amber, George and Robin are in it."
+    }
+   ],
+   "predict": {
+    "q": "Tom wants to join the gang. What do you think they'll ask him to do?",
+    "o": [
+     "Help make someone's dream come true",
+     "Rob a bank",
+     "Go home",
+     "Fight Matron"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Dreams come true",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is the strict boss of the children's ward?",
+     "type": "find",
+     "o": [
+      "Matron",
+      "Porter",
+      "Mr Cod",
+      "Nurse Meese"
+     ],
+     "a": 0,
+     "why": "Matron is mean and hates noise."
+    },
+    {
+     "q": "What surprising thing do we learn about Porter?",
+     "type": "find",
+     "o": [
+      "He was left at the hospital as a baby and has lived there ever since",
+      "He is Tom's dad",
+      "He is a robot",
+      "He is royalty"
+     ],
+     "a": 0,
+     "why": "He grew up in the wards and started the gang long ago."
+    },
+    {
+     "q": "Why is Porter important to the gang?",
+     "type": "infer",
+     "o": [
+      "He secretly helps make the dreams happen",
+      "He tells on them",
+      "He's their teacher",
+      "He's the cook"
+     ],
+     "a": 0,
+     "why": "He quietly makes each dream possible."
+    },
+    {
+     "q": "How do the gang members feel about each other by the end?",
+     "type": "infer",
+     "o": [
+      "Like a family",
+      "Enemies",
+      "Strangers",
+      "Bored"
+     ],
+     "a": 0,
+     "why": "Their adventures bring them close."
+    },
+    {
+     "q": "What is the book's message?",
+     "type": "purpose",
+     "o": [
+      "Kindness and friendship can make hard times better",
+      "Hospitals are scary",
+      "Rules must never be broken",
+      "Cricket is dangerous"
+     ],
+     "a": 0,
+     "why": "The gang helps sick kids feel happy."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Tom is hit by a cricket ball",
+    "He meets Porter",
+    "He finds out about the Midnight Gang",
+    "The gang makes dreams come true"
+   ],
+   "why": "Ball, Porter, gang, dreams."
+  },
+  {
+   "q": "Why does Porter look scary but turn out kind?",
+   "type": "purpose",
+   "o": [
+    "To show you shouldn't judge people by how they look",
+    "Because he's in disguise",
+    "It's a mistake",
+    "He's two people"
+   ],
+   "a": 0,
+   "why": "Don't judge a book by its cover!"
+  },
+  {
+   "q": "Which word best describes Matron?",
+   "type": "infer",
+   "o": [
+    "Bossy",
+    "Generous",
+    "Silly",
+    "Shy"
+   ],
+   "a": 0,
+   "why": "She's strict and unkind."
+  },
+  {
+   "q": "Who are three of the gang members?",
+   "type": "find",
+   "o": [
+    "Amber, George and Robin",
+    "Frank, Raj and Gabz",
+    "Jack, Alfie and Billy",
+    "Fingers, Thumbs and Bear"
+   ],
+   "a": 0,
+   "why": "They share the ward with Tom."
+  }
+ ]
+}

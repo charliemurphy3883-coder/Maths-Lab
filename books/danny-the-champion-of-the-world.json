@@ -1,0 +1,188 @@
+{
+ "id": "danny-the-champion-of-the-world",
+ "title": "Danny the Champion of the World",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#e5b318",
+ "icon": "🐦",
+ "sections": [
+  {
+   "label": "Part 1: Danny and his dad",
+   "upTo": "the part where Danny finds his dad in the pit",
+   "qs": [
+    {
+     "q": "Where do Danny and his dad live?",
+     "type": "find",
+     "o": [
+      "In a gypsy caravan behind a filling station",
+      "In a castle",
+      "In a flat",
+      "On a boat"
+     ],
+     "a": 0,
+     "why": "They live in an old caravan next to their filling station and workshop."
+    },
+    {
+     "q": "What is his father's 'deep dark secret'?",
+     "type": "find",
+     "o": [
+      "He poaches pheasants",
+      "He's a spy",
+      "He's rich",
+      "He can fly"
+     ],
+     "a": 0,
+     "why": "He sneaks into Mr Hazell's wood at night to catch pheasants."
+    },
+    {
+     "q": "Why doesn't his father come home one night?",
+     "type": "find",
+     "o": [
+      "He fell into a pit and broke his ankle",
+      "He got lost",
+      "He went to the pub",
+      "He was arrested"
+     ],
+     "a": 0,
+     "why": "A gamekeeper's trap pit catches him."
+    },
+    {
+     "q": "How does Danny get to the wood to find him?",
+     "type": "find",
+     "o": [
+      "He drives the Baby Austin car by himself at night",
+      "He walks",
+      "He rides a horse",
+      "He takes a bus"
+     ],
+     "a": 0,
+     "why": "He's only nine but drives the little car very carefully."
+    }
+   ],
+   "predict": {
+    "q": "Danny's dad has a plan to catch lots of pheasants. What might it be?",
+    "o": [
+     "Something sneaky with food",
+     "A giant net",
+     "Buying them",
+     "Shooting them"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The Sleeping Beauty",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is Mr Victor Hazell?",
+     "type": "find",
+     "o": [
+      "A rich, rude man who owns the wood",
+      "Danny's teacher",
+      "The doctor",
+      "A policeman"
+     ],
+     "a": 0,
+     "why": "He's snobby and was rude to Danny's dad."
+    },
+    {
+     "q": "What is Danny's 'Sleeping Beauty' plan?",
+     "type": "find",
+     "o": [
+      "Putting sleeping pills inside raisins for the pheasants",
+      "Singing to the birds",
+      "Hiding in a tree",
+      "Using a magic potion"
+     ],
+     "a": 0,
+     "why": "The pheasants eat the raisins and fall asleep."
+    },
+    {
+     "q": "Who helps hide the pheasants in her pram?",
+     "type": "find",
+     "o": [
+      "Mrs Clipstone, the vicar's wife",
+      "Danny's mum",
+      "Mr Hazell's maid",
+      "A policewoman"
+     ],
+     "a": 0,
+     "why": "She wheels them through the village."
+    },
+    {
+     "q": "What goes wrong in the village?",
+     "type": "find",
+     "o": [
+      "The pheasants wake up and fly out",
+      "The police find them",
+      "The pram breaks",
+      "It rains"
+     ],
+     "a": 0,
+     "why": "They wake and land all over Mr Hazell's fancy car!"
+    },
+    {
+     "q": "Why is Danny called 'the champion of the world'?",
+     "type": "infer",
+     "o": [
+      "His plan catches more pheasants than anyone ever",
+      "He wins a race",
+      "He's the fastest driver",
+      "He wins a prize at school"
+     ],
+     "a": 0,
+     "why": "His dad says it's the greatest poaching idea ever."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Danny lives in a caravan with his dad",
+    "Dad falls in a pit",
+    "Danny invents the Sleeping Beauty",
+    "The pheasants wake up in the village"
+   ],
+   "why": "Caravan, pit, plan, wake-up."
+  },
+  {
+   "q": "Which word best describes Danny's dad?",
+   "type": "infer",
+   "o": [
+    "Loving and fun",
+    "Strict and cold",
+    "Lazy",
+    "Mean"
+   ],
+   "a": 0,
+   "why": "Danny calls him 'the most marvellous and exciting father any boy ever had'."
+  },
+  {
+   "q": "Why do people in the village help Danny and his dad?",
+   "type": "infer",
+   "o": [
+    "They don't like Mr Hazell either",
+    "They're paid",
+    "They're scared",
+    "They're related"
+   ],
+   "a": 0,
+   "why": "Hazell is rude to everyone."
+  },
+  {
+   "q": "Who tells the story?",
+   "type": "structure",
+   "o": [
+    "Danny",
+    "His dad",
+    "Mr Hazell",
+    "A pheasant"
+   ],
+   "a": 0,
+   "why": "Danny tells it in first person."
+  }
+ ]
+}

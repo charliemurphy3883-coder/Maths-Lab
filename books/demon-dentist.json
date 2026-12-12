@@ -1,0 +1,200 @@
+{
+ "id": "demon-dentist",
+ "title": "Demon Dentist",
+ "author": "David Walliams",
+ "series": "David Walliams",
+ "color": "#1f5fbf",
+ "icon": "🦷",
+ "sections": [
+  {
+   "label": "Part 1: A new dentist",
+   "upTo": "the part where Alfie wakes up after visiting Miss Root",
+   "qs": [
+    {
+     "q": "Why is Alfie scared of dentists?",
+     "type": "find",
+     "o": [
+      "A dentist once pulled the wrong tooth",
+      "He's never been",
+      "His dad is a dentist",
+      "He had a dream"
+     ],
+     "a": 0,
+     "why": "A terrible early visit put him off forever."
+    },
+    {
+     "q": "Who is Miss Root?",
+     "type": "find",
+     "o": [
+      "The creepy new dentist in town",
+      "Alfie's teacher",
+      "The social worker",
+      "A shopkeeper"
+     ],
+     "a": 0,
+     "why": "She takes over from the old dentist and visits Alfie's school."
+    },
+    {
+     "q": "What is strange about children's tooth fairy gifts?",
+     "type": "find",
+     "o": [
+      "They find horrible things like slugs and spiders under their pillows",
+      "They find gold",
+      "They find nothing",
+      "They find letters"
+     ],
+     "a": 0,
+     "why": "Something is very wrong!"
+    },
+    {
+     "q": "Who is Winnie?",
+     "type": "find",
+     "o": [
+      "A social worker who helps Alfie and his dad",
+      "Alfie's sister",
+      "The dentist's cat",
+      "The headteacher"
+     ],
+     "a": 0,
+     "why": "She's loud, bubbly and rides a moped."
+    },
+    {
+     "q": "What is Miss Root's cat called?",
+     "type": "find",
+     "o": [
+      "Fang",
+      "Whiskers",
+      "Tom",
+      "Shadow"
+     ],
+     "a": 0,
+     "why": "Fang hisses at everyone."
+    }
+   ],
+   "predict": {
+    "q": "Alfie thinks Miss Root is up to something. What do you think she is?",
+    "o": [
+     "A witch",
+     "A spy",
+     "A robot",
+     "Just a normal dentist"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The Tooth Witch",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What happens after Winnie takes Alfie to the dentist?",
+     "type": "find",
+     "o": [
+      "He wakes up with no teeth",
+      "He gets a gold tooth",
+      "He escapes",
+      "He becomes friends with Miss Root"
+     ],
+     "a": 0,
+     "why": "Miss Root took every single tooth!"
+    },
+    {
+     "q": "What is Miss Root really?",
+     "type": "find",
+     "o": [
+      "A witch",
+      "An alien",
+      "A ghost",
+      "A vampire"
+     ],
+     "a": 0,
+     "why": "She's the Tooth Witch."
+    },
+    {
+     "q": "Who is Alfie's school friend who helps him?",
+     "type": "find",
+     "o": [
+      "Gabz",
+      "Winnie",
+      "Raj",
+      "Fang"
+     ],
+     "a": 0,
+     "why": "Gabz is quiet but brave."
+    },
+    {
+     "q": "How does Winnie change during the story?",
+     "type": "infer",
+     "o": [
+      "She stops trusting Miss Root and helps Alfie",
+      "She becomes a witch",
+      "She leaves town",
+      "She never changes"
+     ],
+     "a": 0,
+     "why": "Once she sees Alfie's toothless mouth, she joins him."
+    },
+    {
+     "q": "Who is the friendly newsagent?",
+     "type": "find",
+     "o": [
+      "Raj",
+      "Mr Grey",
+      "Mr Erstwhile",
+      "Mr Griffith"
+     ],
+     "a": 0,
+     "why": "Raj appears in many Walliams books."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Miss Root visits Alfie's school",
+    "Kids find horrible things under pillows",
+    "Alfie loses all his teeth",
+    "Alfie faces the Tooth Witch"
+   ],
+   "why": "School visit, pillow horrors, toothless, showdown."
+  },
+  {
+   "q": "Which word describes this book's mood?",
+   "type": "infer",
+   "o": [
+    "Spooky but funny",
+    "Calm",
+    "Sad all the way",
+    "Boring"
+   ],
+   "a": 0,
+   "why": "It's a scary story with lots of jokes."
+  },
+  {
+   "q": "Why does nobody believe Alfie at first?",
+   "type": "infer",
+   "o": [
+    "Miss Root seems so sweet to grown-ups",
+    "He's always lying",
+    "He's too young to talk",
+    "He has no friends"
+   ],
+   "a": 0,
+   "why": "She charms adults with treats."
+  },
+  {
+   "q": "How does Alfie change?",
+   "type": "infer",
+   "o": [
+    "He becomes brave",
+    "He becomes mean",
+    "He stops caring",
+    "He becomes a dentist"
+   ],
+   "a": 0,
+   "why": "He faces his biggest fear."
+  }
+ ]
+}

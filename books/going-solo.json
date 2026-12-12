@@ -1,0 +1,167 @@
+{
+ "id": "going-solo",
+ "title": "Going Solo",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#d9b23a",
+ "icon": "✈️",
+ "sections": [
+  {
+   "label": "Part 1: Africa",
+   "upTo": "the part where the war begins",
+   "qs": [
+    {
+     "q": "Where did Dahl go to work for Shell?",
+     "type": "find",
+     "o": [
+      "East Africa (Tanganyika)",
+      "America",
+      "Norway",
+      "India"
+     ],
+     "a": 0,
+     "why": "He lived in Dar es Salaam."
+    },
+    {
+     "q": "Which dangerous animal did he meet in Africa?",
+     "type": "find",
+     "o": [
+      "A deadly mamba snake",
+      "A shark",
+      "A bear",
+      "A crocodile in his bath"
+     ],
+     "a": 0,
+     "why": "Green and black mambas were feared."
+    },
+    {
+     "q": "What happened with the lion?",
+     "type": "find",
+     "o": [
+      "It carried off the cook's wife but dropped her unhurt",
+      "It ate Dahl's dog",
+      "It chased Dahl's car",
+      "It was a pet"
+     ],
+     "a": 0,
+     "why": "A shot scared the lion and it dropped her."
+    },
+    {
+     "q": "Is this book true or made up?",
+     "type": "structure",
+     "o": [
+      "True, it's about Dahl's life",
+      "Made up",
+      "Half fairy tale",
+      "A poem"
+     ],
+     "a": 0,
+     "why": "It's the second part of his autobiography, after Boy."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Flying in the war",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What did Dahl join when the war started?",
+     "type": "find",
+     "o": [
+      "The RAF, to be a fighter pilot",
+      "The navy",
+      "The army as a cook",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "He trained as a pilot in Kenya."
+    },
+    {
+     "q": "What happened on his first flight to his squadron?",
+     "type": "find",
+     "o": [
+      "He crashed in the desert and was badly hurt",
+      "He shot down five planes",
+      "He got lost in the sea",
+      "He landed safely"
+     ],
+     "a": 0,
+     "why": "His Gladiator ran out of fuel and he crashed in Libya."
+    },
+    {
+     "q": "Where did he fly Hurricanes against huge enemy forces?",
+     "type": "find",
+     "o": [
+      "Greece",
+      "England",
+      "Australia",
+      "Norway"
+     ],
+     "a": 0,
+     "why": "He fought in Greece with very few planes."
+    },
+    {
+     "q": "Why was he sent home?",
+     "type": "find",
+     "o": [
+      "Bad headaches from his crash injuries",
+      "He wanted a holiday",
+      "He was in trouble",
+      "The war ended"
+     ],
+     "a": 0,
+     "why": "He went home to his mother in England."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Working for Shell in Africa",
+    "Joining the RAF",
+    "Crashing in the desert",
+    "Flying Hurricanes in Greece"
+   ],
+   "why": "Africa, RAF, crash, Greece."
+  },
+  {
+   "q": "Which word best describes Dahl in this book?",
+   "type": "infer",
+   "o": [
+    "Brave",
+    "Lazy",
+    "Scared of everything",
+    "Bored"
+   ],
+   "a": 0,
+   "why": "He faced snakes, lions and battles."
+  },
+  {
+   "q": "Why do you think the book is called Going Solo?",
+   "type": "infer",
+   "o": [
+    "He was out on his own, flying alone and far from home",
+    "He sang solo",
+    "He played tennis",
+    "He travelled with friends"
+   ],
+   "a": 0,
+   "why": "A pilot flying alone goes 'solo'."
+  },
+  {
+   "q": "Who did he write letters to the whole time?",
+   "type": "find",
+   "o": [
+    "His mother",
+    "His teacher",
+    "The King",
+    "His sister only"
+   ],
+   "a": 0,
+   "why": "He wrote to his mother almost every week."
+  }
+ ]
+}

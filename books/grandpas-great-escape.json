@@ -1,0 +1,200 @@
+{
+ "id": "grandpas-great-escape",
+ "title": "Grandpa's Great Escape",
+ "author": "David Walliams",
+ "series": "David Walliams",
+ "color": "#4fb3d9",
+ "icon": "🛩️",
+ "sections": [
+  {
+   "label": "Part 1: Grandpa",
+   "upTo": "the part where Grandpa goes to Twilight Towers",
+   "qs": [
+    {
+     "q": "What did Grandpa do in World War II?",
+     "type": "find",
+     "o": [
+      "He was a Spitfire pilot",
+      "He was a cook",
+      "He was a sailor",
+      "He was a spy"
+     ],
+     "a": 0,
+     "why": "He was a decorated RAF flying ace."
+    },
+    {
+     "q": "What is confusing Grandpa now?",
+     "type": "find",
+     "o": [
+      "He thinks it's still the war",
+      "He thinks he's a child",
+      "He can't see",
+      "He's forgotten Jack"
+     ],
+     "a": 0,
+     "why": "He believes it's 1940 and he's still a pilot."
+    },
+    {
+     "q": "How does Jack talk to Grandpa so he understands?",
+     "type": "infer",
+     "o": [
+      "He joins in with Grandpa's war talk",
+      "He shouts",
+      "He writes letters",
+      "He ignores him"
+     ],
+     "a": 0,
+     "why": "You had to enter Grandpa's world to get through to him."
+    },
+    {
+     "q": "Where is Grandpa found that worries the family?",
+     "type": "find",
+     "o": [
+      "In a Spitfire at a museum",
+      "On the moon",
+      "In a lake",
+      "At school"
+     ],
+     "a": 0,
+     "why": "He's found in the Spitfire at the Imperial War Museum (and up a church steeple too)."
+    },
+    {
+     "q": "Where is Grandpa sent?",
+     "type": "find",
+     "o": [
+      "Twilight Towers, an old folk's home",
+      "Hospital",
+      "Jack's school",
+      "A farm"
+     ],
+     "a": 0,
+     "why": "The vicar suggests it."
+    }
+   ],
+   "predict": {
+    "q": "Twilight Towers looks scary. What do you think Jack will do?",
+    "o": [
+     "Plan an escape",
+     "Leave Grandpa there",
+     "Move in himself",
+     "Call the army"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The escape",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who runs Twilight Towers?",
+     "type": "find",
+     "o": [
+      "Miss Swine",
+      "Miss Root",
+      "Matron Meese",
+      "Miss Trunchbull"
+     ],
+     "a": 0,
+     "why": "Miss Swine is a wicked matron."
+    },
+    {
+     "q": "How are the old people treated there?",
+     "type": "infer",
+     "o": [
+      "Very badly, like prisoners",
+      "Like royalty",
+      "Fairly",
+      "They're never there"
+     ],
+     "a": 0,
+     "why": "It's like a prison, and Miss Swine has a secret."
+    },
+    {
+     "q": "How does Jack sneak in and out?",
+     "type": "find",
+     "o": [
+      "In a coffin",
+      "In a laundry basket",
+      "On a bike",
+      "As a nurse"
+     ],
+     "a": 0,
+     "why": "One of Jack's crazy ideas uses a coffin!"
+    },
+    {
+     "q": "Who else lives at Twilight Towers?",
+     "type": "find",
+     "o": [
+      "Mrs Trifle, the Major and the Rear Admiral",
+      "The Twits",
+      "Frank and Gilbert",
+      "Tom and Amber"
+     ],
+     "a": 0,
+     "why": "They help with the escape."
+    },
+    {
+     "q": "What is the book really about?",
+     "type": "purpose",
+     "o": [
+      "The special bond between a boy and his grandpa",
+      "Planes",
+      "Food",
+      "Hospitals"
+     ],
+     "a": 0,
+     "why": "Jack loves and understands Grandpa when others don't."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Grandpa is found in the museum Spitfire",
+    "He's sent to Twilight Towers",
+    "Jack and Grandpa plan an escape",
+    "They break out"
+   ],
+   "why": "Museum, Twilight Towers, plan, escape."
+  },
+  {
+   "q": "Which word best describes Jack?",
+   "type": "infer",
+   "o": [
+    "Loyal",
+    "Lazy",
+    "Rude",
+    "Selfish"
+   ],
+   "a": 0,
+   "why": "He never gives up on Grandpa."
+  },
+  {
+   "q": "Why does Grandpa think it's wartime?",
+   "type": "infer",
+   "o": [
+    "His memory is fading as he gets older",
+    "He's pretending",
+    "He watched a film",
+    "Jack tricked him"
+   ],
+   "a": 0,
+   "why": "He has dementia, an illness that affects memory."
+  },
+  {
+   "q": "Who is the villain?",
+   "type": "find",
+   "o": [
+    "Miss Swine",
+    "Grandpa",
+    "Raj",
+    "The vicar"
+   ],
+   "a": 0,
+   "why": "She runs the home cruelly."
+  }
+ ]
+}

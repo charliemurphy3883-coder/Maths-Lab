@@ -1,0 +1,233 @@
+{
+ "id": "charlie-and-the-chocolate-factory",
+ "title": "Charlie and the Chocolate Factory",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#9c1f6b",
+ "icon": "🍫",
+ "sections": [
+  {
+   "label": "Part 1: The Golden Tickets",
+   "upTo": "the part where Charlie finds his Golden Ticket",
+   "qs": [
+    {
+     "q": "Who lives in Charlie's tiny house?",
+     "type": "find",
+     "o": [
+      "Charlie, his parents and all four grandparents",
+      "Just Charlie and his mum",
+      "Charlie and Willy Wonka",
+      "Charlie and his brother"
+     ],
+     "a": 0,
+     "why": "Six grown-ups and Charlie squeeze into one small house. The four grandparents share one bed!"
+    },
+    {
+     "q": "What is hidden in five Wonka bars?",
+     "type": "find",
+     "o": [
+      "Golden Tickets",
+      "Gold coins",
+      "Secret recipes",
+      "Magic sweets"
+     ],
+     "a": 0,
+     "why": "Five Golden Tickets let the finders visit the factory."
+    },
+    {
+     "q": "How does Charlie get the money for the winning bar?",
+     "type": "find",
+     "o": [
+      "He finds money in the snow",
+      "Grandpa Joe gives it to him",
+      "He wins a race",
+      "He sells his toys"
+     ],
+     "a": 0,
+     "why": "He finds a coin lying in the snow and buys a bar. The second bar has the ticket!",
+     "trap": {
+      "1": "Grandpa Joe gives him money for an earlier bar, which doesn't win."
+     }
+    },
+    {
+     "q": "How would you describe Charlie's family?",
+     "type": "infer",
+     "o": [
+      "Very poor but loving",
+      "Rich and spoiled",
+      "Mean to each other",
+      "Famous"
+     ],
+     "a": 0,
+     "why": "They hardly have enough food, but they care about each other."
+    }
+   ],
+   "predict": {
+    "q": "Charlie is going to the factory. What do you think will happen to the other children?",
+    "o": [
+     "They'll get into trouble",
+     "They'll win the factory",
+     "They'll be Charlie's best friends",
+     "Nothing"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Inside the factory",
+   "upTo": "the part where Violet turns into a blueberry",
+   "qs": [
+    {
+     "q": "Who brings Charlie to the factory?",
+     "type": "find",
+     "o": [
+      "Grandpa Joe",
+      "His mum",
+      "His dad",
+      "Grandma Georgina"
+     ],
+     "a": 0,
+     "why": "Grandpa Joe jumps out of bed for the first time in 20 years!"
+    },
+    {
+     "q": "What happens to Augustus Gloop?",
+     "type": "find",
+     "o": [
+      "He falls into the chocolate river and gets sucked up a pipe",
+      "He turns into a blueberry",
+      "He is thrown out by squirrels",
+      "He shrinks"
+     ],
+     "a": 0,
+     "why": "He's too greedy, drinks from the river and falls in."
+    },
+    {
+     "q": "Who are the Oompa-Loompas?",
+     "type": "find",
+     "o": [
+      "Tiny workers from Loompaland",
+      "Wonka's children",
+      "Robots",
+      "Elves from the North Pole"
+     ],
+     "a": 0,
+     "why": "Wonka rescued them from Loompaland. They love cacao beans."
+    },
+    {
+     "q": "Why does Violet turn into a blueberry?",
+     "type": "infer",
+     "o": [
+      "She chews the experimental gum even though Wonka says no",
+      "She eats too many blueberries",
+      "An Oompa-Loompa paints her",
+      "She falls in a vat"
+     ],
+     "a": 0,
+     "why": "She's a gum champion who never listens."
+    }
+   ]
+  },
+  {
+   "label": "Part 3: The last child left",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What do the squirrels do to Veruca Salt?",
+     "type": "find",
+     "o": [
+      "Decide she's a bad nut and throw her down the rubbish chute",
+      "Bite her",
+      "Steal her hat",
+      "Turn her into a squirrel"
+     ],
+     "a": 0,
+     "why": "She demands a squirrel, and they test her head and find she's a bad nut."
+    },
+    {
+     "q": "What happens to Mike Teavee?",
+     "type": "find",
+     "o": [
+      "He's sent by television and shrinks",
+      "He falls in the river",
+      "He becomes a giant",
+      "He gets stuck in a pipe"
+     ],
+     "a": 0,
+     "why": "He beams himself through Wonka's TV and comes out tiny."
+    },
+    {
+     "q": "What prize does Charlie win?",
+     "type": "find",
+     "o": [
+      "The whole chocolate factory",
+      "A lifetime of chocolate",
+      "A golden car",
+      "A trip to Loompaland"
+     ],
+     "a": 0,
+     "why": "Wonka was looking for a good child to take over the factory."
+    },
+    {
+     "q": "Why does Charlie win?",
+     "type": "infer",
+     "o": [
+      "He's the only one who isn't greedy or naughty",
+      "He's the smartest",
+      "He found the ticket first",
+      "He paid the most"
+     ],
+     "a": 0,
+     "why": "Each other child is beaten by their own bad habit."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Charlie finds a Golden Ticket",
+    "Augustus falls in the chocolate river",
+    "Violet becomes a blueberry",
+    "Charlie wins the factory"
+   ],
+   "why": "Ticket, Augustus, Violet, factory."
+  },
+  {
+   "q": "What lesson does the book teach?",
+   "type": "purpose",
+   "o": [
+    "Greed and bad manners get you into trouble",
+    "Always eat chocolate",
+    "Rich people always win",
+    "Never go on trips"
+   ],
+   "a": 0,
+   "why": "The four naughty children are each punished by their own faults."
+  },
+  {
+   "q": "Which child watches too much TV?",
+   "type": "find",
+   "o": [
+    "Mike Teavee",
+    "Augustus Gloop",
+    "Veruca Salt",
+    "Violet Beauregarde"
+   ],
+   "a": 0,
+   "why": "His name even sounds like 'TV'!"
+  },
+  {
+   "q": "Which word best describes Willy Wonka?",
+   "type": "infer",
+   "o": [
+    "Eccentric (wonderfully odd)",
+    "Boring",
+    "Shy",
+    "Cruel"
+   ],
+   "a": 0,
+   "why": "He's strange, quick and full of surprises."
+  }
+ ]
+}
