@@ -1,0 +1,155 @@
+{
+ "id": "avengers-endgame",
+ "title": "Avengers: Endgame",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#1a1a1a",
+ "icon": "⏳",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "How long after the snap does the story jump?",
+     "type": "find",
+     "o": [
+      "Five years",
+      "One day",
+      "100 years",
+      "One month"
+     ],
+     "a": 0,
+     "why": "The world is still sad."
+    },
+    {
+     "q": "Who comes back from the Quantum Realm with an idea?",
+     "type": "find",
+     "o": [
+      "Ant-Man (Scott Lang)",
+      "Thor",
+      "Hulk",
+      "Thanos"
+     ],
+     "a": 0,
+     "why": "Time travel!"
+    },
+    {
+     "q": "What is the 'time heist'?",
+     "type": "find",
+     "o": [
+      "Going back in time to collect the Stones",
+      "Robbing a bank",
+      "Stealing Thanos's ship",
+      "Fixing a clock"
+     ],
+     "a": 0,
+     "why": "They visit past battles."
+    },
+    {
+     "q": "Who gives their life for the Soul Stone?",
+     "type": "find",
+     "o": [
+      "Black Widow",
+      "Hawkeye",
+      "Thor",
+      "Rocket"
+     ],
+     "a": 0,
+     "why": "She saves Clint."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who brings everyone back with the gauntlet?",
+     "type": "find",
+     "o": [
+      "Hulk",
+      "Thor",
+      "Tony",
+      "Captain Marvel"
+     ],
+     "a": 0,
+     "why": "He's the strongest to survive it."
+    },
+    {
+     "q": "Who lifts Thor's hammer in the final battle?",
+     "type": "find",
+     "o": [
+      "Captain America",
+      "Thanos",
+      "Hulk",
+      "Spider-Man"
+     ],
+     "a": 0,
+     "why": "He was always worthy!"
+    },
+    {
+     "q": "How does Tony defeat Thanos?",
+     "type": "find",
+     "o": [
+      "He takes the Stones and snaps",
+      "He traps him in ice",
+      "He talks him out of it",
+      "Thor does it"
+     ],
+     "a": 0,
+     "why": "'I am Iron Man.'"
+    },
+    {
+     "q": "What does Steve do at the very end?",
+     "type": "find",
+     "o": [
+      "Goes back in time to live with Peggy",
+      "Becomes king",
+      "Goes to space",
+      "Joins Thanos"
+     ],
+     "a": 0,
+     "why": "He hands his shield to Sam."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The world 5 years after the snap",
+    "The time heist",
+    "Everyone comes back",
+    "Tony snaps and saves the universe"
+   ],
+   "why": "Five years, heist, return, Tony's snap."
+  },
+  {
+   "q": "What is the story about at heart?",
+   "type": "purpose",
+   "o": [
+    "Sacrifice and never giving up",
+    "Shopping",
+    "Sport",
+    "Cooking"
+   ],
+   "a": 0,
+   "why": "Heroes give everything."
+  },
+  {
+   "q": "What does 'Avengers assemble!' mean?",
+   "type": "word",
+   "o": [
+    "Everyone come together to fight",
+    "Go home",
+    "Build a robot",
+    "Take a break"
+   ],
+   "a": 0,
+   "why": "The whole team gathers!"
+  }
+ ]
+}

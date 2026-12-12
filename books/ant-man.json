@@ -1,0 +1,155 @@
+{
+ "id": "ant-man",
+ "title": "Ant-Man",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#c9b58a",
+ "icon": "🐜",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Who is Scott Lang at the start?",
+     "type": "find",
+     "o": [
+      "A thief just out of prison",
+      "A soldier",
+      "A scientist",
+      "A cop"
+     ],
+     "a": 0,
+     "why": "He wants to be a good dad."
+    },
+    {
+     "q": "Who gives Scott the Ant-Man suit?",
+     "type": "find",
+     "o": [
+      "Hank Pym",
+      "Tony Stark",
+      "Darren Cross",
+      "Nick Fury"
+     ],
+     "a": 0,
+     "why": "Hank invented the shrinking suit."
+    },
+    {
+     "q": "What can the suit do?",
+     "type": "find",
+     "o": [
+      "Shrink Scott to ant size but make him strong",
+      "Make him fly",
+      "Make him invisible",
+      "Make him a giant only"
+     ],
+     "a": 0,
+     "why": "Tiny but super strong."
+    },
+    {
+     "q": "Why does Scott want to do the right thing?",
+     "type": "infer",
+     "o": [
+      "He wants to be a hero for his daughter Cassie",
+      "He wants money",
+      "He's bored",
+      "Hank pays him"
+     ],
+     "a": 0,
+     "why": "He loves Cassie."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is the villain?",
+     "type": "find",
+     "o": [
+      "Darren Cross / Yellowjacket",
+      "Ultron",
+      "Red Skull",
+      "Loki"
+     ],
+     "a": 0,
+     "why": "He made his own suit."
+    },
+    {
+     "q": "How does Scott control the ants?",
+     "type": "find",
+     "o": [
+      "With a special earpiece",
+      "With a whistle",
+      "With food",
+      "By talking to them"
+     ],
+     "a": 0,
+     "why": "He even rides one named Antony."
+    },
+    {
+     "q": "Where does Scott go when he shrinks too small?",
+     "type": "find",
+     "o": [
+      "The Quantum Realm",
+      "Asgard",
+      "Space",
+      "The ocean"
+     ],
+     "a": 0,
+     "why": "He nearly gets lost forever!"
+    },
+    {
+     "q": "Which Avenger does Scott fight on his first mission?",
+     "type": "find",
+     "o": [
+      "Falcon",
+      "Thor",
+      "Hulk",
+      "Black Widow"
+     ],
+     "a": 0,
+     "why": "He breaks in to steal a device."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Scott leaves prison",
+    "Hank gives him the suit",
+    "He learns to control ants",
+    "He defeats Yellowjacket"
+   ],
+   "why": "Prison, suit, ants, Yellowjacket."
+  },
+  {
+   "q": "Which word best describes Scott?",
+   "type": "infer",
+   "o": [
+    "Funny and caring",
+    "Cruel",
+    "Serious",
+    "Lazy"
+   ],
+   "a": 0,
+   "why": "He makes jokes but loves his daughter."
+  },
+  {
+   "q": "What's surprising about small things in this story?",
+   "type": "purpose",
+   "o": [
+    "Small can be mighty",
+    "Big always wins",
+    "Ants are useless",
+    "Shrinking is boring"
+   ],
+   "a": 0,
+   "why": "Tiny hero, huge heart!"
+  }
+ ]
+}

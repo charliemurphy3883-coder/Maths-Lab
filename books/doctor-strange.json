@@ -1,0 +1,155 @@
+{
+ "id": "doctor-strange",
+ "title": "Doctor Strange",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#c7b98f",
+ "icon": "🌀",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "What is Stephen Strange's job at the start?",
+     "type": "find",
+     "o": [
+      "A brilliant surgeon",
+      "A teacher",
+      "A pilot",
+      "A wizard"
+     ],
+     "a": 0,
+     "why": "He's very proud."
+    },
+    {
+     "q": "What happens to his hands?",
+     "type": "find",
+     "o": [
+      "They're badly hurt in a car crash",
+      "They're turned to stone",
+      "He loses them in a fight",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "He can't do surgery any more."
+    },
+    {
+     "q": "Where does Strange go to find a cure?",
+     "type": "find",
+     "o": [
+      "Kamar-Taj in Nepal",
+      "Wakanda",
+      "Asgard",
+      "New York"
+     ],
+     "a": 0,
+     "why": "He finds magic instead."
+    },
+    {
+     "q": "Who is his teacher?",
+     "type": "find",
+     "o": [
+      "The Ancient One",
+      "Wong",
+      "Tony Stark",
+      "Odin"
+     ],
+     "a": 0,
+     "why": "She shows him the mystic arts."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What powerful object does Strange wear?",
+     "type": "find",
+     "o": [
+      "The Eye of Agamotto, holding the Time Stone",
+      "Mjolnir",
+      "A ring of power",
+      "The Tesseract"
+     ],
+     "a": 0,
+     "why": "It can control time."
+    },
+    {
+     "q": "Who is the evil being from the Dark Dimension?",
+     "type": "find",
+     "o": [
+      "Dormammu",
+      "Thanos",
+      "Loki",
+      "Ultron"
+     ],
+     "a": 0,
+     "why": "Kaecilius serves him."
+    },
+    {
+     "q": "How does Strange beat Dormammu?",
+     "type": "find",
+     "o": [
+      "He traps them both in a time loop",
+      "He fights him with a sword",
+      "He runs away",
+      "He asks nicely"
+     ],
+     "a": 0,
+     "why": "'Dormammu, I've come to bargain!'"
+    },
+    {
+     "q": "What does Strange learn?",
+     "type": "purpose",
+     "o": [
+      "It's not about him, it's about helping others",
+      "Being a surgeon is best",
+      "Magic is easy",
+      "Never trust teachers"
+     ],
+     "a": 0,
+     "why": "He becomes less selfish."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Strange hurts his hands",
+    "He goes to Kamar-Taj",
+    "He learns magic",
+    "He beats Dormammu with a time loop"
+   ],
+   "why": "Crash, Kamar-Taj, magic, time loop."
+  },
+  {
+   "q": "Which word best describes Strange at the start?",
+   "type": "infer",
+   "o": [
+    "Arrogant",
+    "Humble",
+    "Kind",
+    "Shy"
+   ],
+   "a": 0,
+   "why": "He thinks he's the best."
+  },
+  {
+   "q": "Who is Wong?",
+   "type": "find",
+   "o": [
+    "The librarian at Kamar-Taj",
+    "The villain",
+    "Strange's brother",
+    "A surgeon"
+   ],
+   "a": 0,
+   "why": "He guards the books."
+  }
+ ]
+}

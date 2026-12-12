@@ -1,0 +1,167 @@
+{
+ "id": "frightful-first-world-war",
+ "title": "Frightful First World War",
+ "author": "Terry Deary",
+ "series": "Horrible Histories",
+ "color": "#2e7d32",
+ "icon": "🪖",
+ "sections": [
+  {
+   "label": "Part 1: How it started",
+   "upTo": "the middle of the book",
+   "qs": [
+    {
+     "q": "When did the First World War start?",
+     "type": "find",
+     "o": [
+      "1914",
+      "1939",
+      "1800",
+      "2001"
+     ],
+     "a": 0,
+     "why": "It lasted from 1914 to 1918."
+    },
+    {
+     "q": "Whose murder helped start the war?",
+     "type": "find",
+     "o": [
+      "Archduke Franz Ferdinand",
+      "Queen Victoria",
+      "Napoleon",
+      "Hitler"
+     ],
+     "a": 0,
+     "why": "He was shot in Sarajevo."
+    },
+    {
+     "q": "Where did soldiers on the Western Front live and fight?",
+     "type": "find",
+     "o": [
+      "In muddy trenches",
+      "In castles",
+      "On ships only",
+      "In tents on the beach"
+     ],
+     "a": 0,
+     "why": "Long ditches dug in the ground."
+    },
+    {
+     "q": "Which animals were a big pest in the trenches?",
+     "type": "find",
+     "o": [
+      "Rats",
+      "Koalas",
+      "Elephants",
+      "Penguins"
+     ],
+     "a": 0,
+     "why": "Huge rats everywhere, a Horrible History favourite!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: How it ended",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What happened at Christmas 1914?",
+     "type": "find",
+     "o": [
+      "Some soldiers stopped fighting and met in no-man's-land",
+      "The war ended",
+      "It snowed for a month",
+      "Santa visited"
+     ],
+     "a": 0,
+     "why": "The Christmas truce."
+    },
+    {
+     "q": "Which new machine first appeared in this war?",
+     "type": "find",
+     "o": [
+      "Tanks",
+      "Helicopters",
+      "Rockets to the moon",
+      "Computers"
+     ],
+     "a": 0,
+     "why": "Tanks first rolled out in 1916."
+    },
+    {
+     "q": "When did the war end?",
+     "type": "find",
+     "o": [
+      "11 November 1918",
+      "25 December 1914",
+      "1945",
+      "1920"
+     ],
+     "a": 0,
+     "why": "Remembrance Day, the 11th hour of the 11th day of the 11th month."
+    },
+    {
+     "q": "Where did the Anzacs land in 1915?",
+     "type": "find",
+     "o": [
+      "Gallipoli",
+      "Normandy",
+      "Paris",
+      "Berlin"
+     ],
+     "a": 0,
+     "why": "Australians remember it on Anzac Day."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Why are Horrible Histories books funny AND true?",
+   "type": "structure",
+   "o": [
+    "They tell real history with jokes and gross facts",
+    "They're made up",
+    "They're only jokes",
+    "They're a dictionary"
+   ],
+   "a": 0,
+   "why": "The disgusting bits are true!"
+  },
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Archduke Franz Ferdinand is shot",
+    "The war begins",
+    "The Christmas truce",
+    "The war ends in 1918"
+   ],
+   "why": "Shot, war, truce, peace."
+  },
+  {
+   "q": "Why do we remember this war?",
+   "type": "purpose",
+   "o": [
+    "So we honour those who died and try to keep peace",
+    "Because it was fun",
+    "For a holiday",
+    "Because it was short"
+   ],
+   "a": 0,
+   "why": "Lest we forget."
+  },
+  {
+   "q": "What was 'no-man's-land'?",
+   "type": "word",
+   "o": [
+    "The dangerous ground between the enemy trenches",
+    "A theme park",
+    "A country",
+    "A ship"
+   ],
+   "a": 0,
+   "why": "Nobody owned it."
+  }
+ ]
+}

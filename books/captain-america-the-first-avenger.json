@@ -1,0 +1,155 @@
+{
+ "id": "captain-america-the-first-avenger",
+ "title": "Captain America: The First Avenger",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#3aa6b9",
+ "icon": "⭐",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "What is Steve Rogers like before he becomes Captain America?",
+     "type": "find",
+     "o": [
+      "Small and weak but very brave",
+      "Huge and strong",
+      "Rich",
+      "A scientist"
+     ],
+     "a": 0,
+     "why": "He keeps trying to join the army."
+    },
+    {
+     "q": "Who chooses Steve for the super-soldier experiment?",
+     "type": "find",
+     "o": [
+      "Dr Erskine",
+      "Tony Stark",
+      "Nick Fury",
+      "Red Skull"
+     ],
+     "a": 0,
+     "why": "He sees Steve has a good heart."
+    },
+    {
+     "q": "What does the serum do?",
+     "type": "find",
+     "o": [
+      "Makes Steve big, strong and fast",
+      "Makes him invisible",
+      "Lets him fly",
+      "Makes him a giant"
+     ],
+     "a": 0,
+     "why": "He becomes a super-soldier."
+    },
+    {
+     "q": "Which war is this story set in?",
+     "type": "find",
+     "o": [
+      "World War II",
+      "World War I",
+      "A space war",
+      "The Civil War"
+     ],
+     "a": 0,
+     "why": "It's the 1940s."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is the villain?",
+     "type": "find",
+     "o": [
+      "Red Skull",
+      "Loki",
+      "Ultron",
+      "Thanos"
+     ],
+     "a": 0,
+     "why": "He leads HYDRA."
+    },
+    {
+     "q": "Who is Steve's best friend?",
+     "type": "find",
+     "o": [
+      "Bucky Barnes",
+      "Tony Stark",
+      "Thor",
+      "Sam Wilson"
+     ],
+     "a": 0,
+     "why": "Bucky falls from a train."
+    },
+    {
+     "q": "How does Steve stop Red Skull's plane?",
+     "type": "find",
+     "o": [
+      "He crashes it into the ice",
+      "He flies it home",
+      "He shoots it down",
+      "He jumps out"
+     ],
+     "a": 0,
+     "why": "He's frozen for 70 years!"
+    },
+    {
+     "q": "Who is Peggy Carter?",
+     "type": "find",
+     "o": [
+      "A brave agent Steve loves",
+      "His mum",
+      "A nurse",
+      "HYDRA's spy"
+     ],
+     "a": 0,
+     "why": "They plan a dance that never happens."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Steve is too small for the army",
+    "He gets the serum",
+    "Bucky falls",
+    "Steve crashes the plane into the ice"
+   ],
+   "why": "Too small, serum, Bucky, ice."
+  },
+  {
+   "q": "Why was Steve chosen over stronger men?",
+   "type": "infer",
+   "o": [
+    "He's kind and brave, not a bully",
+    "He was the tallest",
+    "He was rich",
+    "By accident"
+   ],
+   "a": 0,
+   "why": "'A weak man knows the value of strength.'"
+  },
+  {
+   "q": "Where does Steve wake up at the end?",
+   "type": "find",
+   "o": [
+    "In modern-day New York",
+    "In 1945",
+    "In Asgard",
+    "On the moon"
+   ],
+   "a": 0,
+   "why": "70 years later!"
+  }
+ ]
+}

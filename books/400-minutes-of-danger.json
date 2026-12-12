@@ -1,0 +1,156 @@
+{
+ "id": "400-minutes-of-danger",
+ "title": "400 Minutes of Danger",
+ "author": "Jack Heath",
+ "series": "Adventure",
+ "color": "#555b61",
+ "icon": "⏱️",
+ "sections": [
+  {
+   "label": "Stories 1–5",
+   "upTo": "the end of story 5",
+   "qs": [
+    {
+     "q": "How is this book put together?",
+     "type": "structure",
+     "o": [
+      "Ten short stories, each with a 40-minute countdown",
+      "One long story",
+      "A diary",
+      "A poem book"
+     ],
+     "a": 0,
+     "why": "A clock counts down in the margins!"
+    },
+    {
+     "q": "How long does each danger last in the story?",
+     "type": "find",
+     "o": [
+      "40 minutes",
+      "4 hours",
+      "1 minute",
+      "A whole day"
+     ],
+     "a": 0,
+     "why": "The heroes have 40 minutes to escape."
+    },
+    {
+     "q": "Which story is set where a character is in trouble in the ice?",
+     "type": "find",
+     "o": [
+      "Glacier",
+      "Mosquito",
+      "Crusher",
+      "The Island"
+     ],
+     "a": 0,
+     "why": "Glacier is the first story."
+    },
+    {
+     "q": "In one story Brad falls somewhere dangerous. Where?",
+     "type": "find",
+     "o": [
+      "Into a lion enclosure",
+      "Into a volcano",
+      "Off a ship",
+      "Into a river"
+     ],
+     "a": 0,
+     "why": "And the big cats are hungry!"
+    }
+   ]
+  },
+  {
+   "label": "Stories 6–10",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What hunts Tak's class on an excursion?",
+     "type": "find",
+     "o": [
+      "An experimental military robot",
+      "A lion",
+      "A shark",
+      "A ghost"
+     ],
+     "a": 0,
+     "why": "They're visiting an army base."
+    },
+    {
+     "q": "What does Charith have to do?",
+     "type": "find",
+     "o": [
+      "Steer an out-of-control bus after an explosion",
+      "Fly a plane",
+      "Swim to shore",
+      "Climb a mountain"
+     ],
+     "a": 0,
+     "why": "Brave thinking under pressure!"
+    },
+    {
+     "q": "Who are the heroes in these stories?",
+     "type": "find",
+     "o": [
+      "Brave kids and teenagers",
+      "Grown-up soldiers",
+      "Superheroes",
+      "Animals"
+     ],
+     "a": 0,
+     "why": "Kids save the day."
+    },
+    {
+     "q": "Why does the author include a countdown?",
+     "type": "purpose",
+     "o": [
+      "To build suspense and make you read faster",
+      "To teach maths",
+      "To time your homework",
+      "For decoration"
+     ],
+     "a": 0,
+     "why": "Can you beat the clock?"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Which word best describes these stories?",
+   "type": "infer",
+   "o": [
+    "Suspenseful",
+    "Calm",
+    "Sleepy",
+    "Silly"
+   ],
+   "a": 0,
+   "why": "They're full of tension."
+  },
+  {
+   "q": "Do all the stories end happily?",
+   "type": "infer",
+   "o": [
+    "No, not always",
+    "Yes, always",
+    "None end happily",
+    "There are no endings"
+   ],
+   "a": 0,
+   "why": "Some endings are surprising."
+  },
+  {
+   "q": "Who wrote this book?",
+   "type": "find",
+   "o": [
+    "Jack Heath, an Australian author",
+    "Roald Dahl",
+    "Jeff Kinney",
+    "Andy Griffiths"
+   ],
+   "a": 0,
+   "why": "He lives in Australia."
+  }
+ ]
+}

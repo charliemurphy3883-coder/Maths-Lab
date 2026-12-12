@@ -1,0 +1,155 @@
+{
+ "id": "guardians-of-the-galaxy",
+ "title": "Guardians of the Galaxy",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#4b2c86",
+ "icon": "🌌",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Where is Peter Quill from?",
+     "type": "find",
+     "o": [
+      "Earth",
+      "Xandar",
+      "Asgard",
+      "Titan"
+     ],
+     "a": 0,
+     "why": "He was taken into space as a boy."
+    },
+    {
+     "q": "What is Peter's outlaw name?",
+     "type": "find",
+     "o": [
+      "Star-Lord",
+      "Star-Man",
+      "Space King",
+      "Captain Quill"
+     ],
+     "a": 0,
+     "why": "Nobody seems to know it!"
+    },
+    {
+     "q": "What does Peter treasure from his mum?",
+     "type": "find",
+     "o": [
+      "A cassette tape: Awesome Mix Vol. 1",
+      "A necklace",
+      "A photo",
+      "A toy spaceship"
+     ],
+     "a": 0,
+     "why": "He plays it on his Walkman."
+    },
+    {
+     "q": "Where do the Guardians first meet?",
+     "type": "find",
+     "o": [
+      "In a space prison",
+      "At a party",
+      "On Earth",
+      "In a spaceship"
+     ],
+     "a": 0,
+     "why": "They break out together."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who are the five Guardians?",
+     "type": "find",
+     "o": [
+      "Peter, Gamora, Drax, Rocket and Groot",
+      "Peter, Thor, Hulk, Rocket and Groot",
+      "Gamora, Nebula, Thanos, Drax and Peter",
+      "Iron Man, Groot, Drax, Rocket and Peter"
+     ],
+     "a": 0,
+     "why": "An odd team of misfits."
+    },
+    {
+     "q": "What does Groot always say?",
+     "type": "find",
+     "o": [
+      "\"I am Groot.\"",
+      "\"Hulk smash!\"",
+      "\"I am Iron Man.\"",
+      "\"Wakanda forever!\""
+     ],
+     "a": 0,
+     "why": "It means lots of different things."
+    },
+    {
+     "q": "How does Groot protect the team?",
+     "type": "find",
+     "o": [
+      "He wraps them in his branches as the ship crashes",
+      "He shoots lasers",
+      "He flies",
+      "He builds a shield"
+     ],
+     "a": 0,
+     "why": "'We are Groot.'"
+    },
+    {
+     "q": "How do they hold the Infinity Stone without being destroyed?",
+     "type": "find",
+     "o": [
+      "They all hold hands and share the power",
+      "Peter wears gloves",
+      "Groot eats it",
+      "They put it in a box"
+     ],
+     "a": 0,
+     "why": "Teamwork!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Peter steals the Orb",
+    "They meet in prison",
+    "Groot saves them in the crash",
+    "They stop Ronan together"
+   ],
+   "why": "Orb, prison, crash, Ronan."
+  },
+  {
+   "q": "Which word best describes the team?",
+   "type": "infer",
+   "o": [
+    "Misfits who become family",
+    "Serious soldiers",
+    "Royal guards",
+    "Villains"
+   ],
+   "a": 0,
+   "why": "They're unusual but loyal."
+  },
+  {
+   "q": "Who is the villain?",
+   "type": "find",
+   "o": [
+    "Ronan the Accuser",
+    "Loki",
+    "Ultron",
+    "Red Skull"
+   ],
+   "a": 0,
+   "why": "He wants the Power Stone."
+  }
+ ]
+}

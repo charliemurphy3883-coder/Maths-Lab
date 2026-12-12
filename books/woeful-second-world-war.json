@@ -1,0 +1,167 @@
+{
+ "id": "woeful-second-world-war",
+ "title": "Woeful Second World War",
+ "author": "Terry Deary",
+ "series": "Horrible Histories",
+ "color": "#e0601c",
+ "icon": "✈️",
+ "sections": [
+  {
+   "label": "Part 1: War begins",
+   "upTo": "the middle of the book",
+   "qs": [
+    {
+     "q": "When did the Second World War start?",
+     "type": "find",
+     "o": [
+      "1939",
+      "1914",
+      "1066",
+      "1990"
+     ],
+     "a": 0,
+     "why": "It lasted from 1939 to 1945."
+    },
+    {
+     "q": "Who was the leader of Nazi Germany?",
+     "type": "find",
+     "o": [
+      "Adolf Hitler",
+      "Winston Churchill",
+      "Napoleon",
+      "Captain Cook"
+     ],
+     "a": 0,
+     "why": "His invasion of Poland started the war."
+    },
+    {
+     "q": "Who was Britain's leader for most of the war?",
+     "type": "find",
+     "o": [
+      "Winston Churchill",
+      "Adolf Hitler",
+      "Queen Victoria",
+      "Julius Caesar"
+     ],
+     "a": 0,
+     "why": "Famous for his speeches."
+    },
+    {
+     "q": "What were evacuees?",
+     "type": "word",
+     "o": [
+      "Children sent from cities to the countryside to be safer",
+      "Soldiers",
+      "Pilots",
+      "Spies"
+     ],
+     "a": 0,
+     "why": "They carried gas masks and labels."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: War ends",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What was rationing?",
+     "type": "word",
+     "o": [
+      "Only being allowed a small amount of food and goods",
+      "A type of plane",
+      "A game",
+      "A battle"
+     ],
+     "a": 0,
+     "why": "Sweets were rationed too!"
+    },
+    {
+     "q": "What was the Blitz?",
+     "type": "find",
+     "o": [
+      "German bombing of British cities",
+      "A dance",
+      "A ship",
+      "A secret code"
+     ],
+     "a": 0,
+     "why": "People sheltered underground."
+    },
+    {
+     "q": "What was D-Day in 1944?",
+     "type": "find",
+     "o": [
+      "The huge Allied landing in Normandy, France",
+      "The end of the war",
+      "A school holiday",
+      "Hitler's birthday"
+     ],
+     "a": 0,
+     "why": "Thousands of troops landed on the beaches."
+    },
+    {
+     "q": "When did the war end?",
+     "type": "find",
+     "o": [
+      "1945",
+      "1918",
+      "1950",
+      "1939"
+     ],
+     "a": 0,
+     "why": "In Europe in May, and in the Pacific in August."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Germany invades Poland",
+    "Children are evacuated",
+    "D-Day landings",
+    "The war ends in 1945"
+   ],
+   "why": "Invasion, evacuees, D-Day, end."
+  },
+  {
+   "q": "What is the 'woeful' part of the title saying?",
+   "type": "word",
+   "o": [
+    "It was a very sad, terrible time",
+    "It was fun",
+    "It was short",
+    "It was fake"
+   ],
+   "a": 0,
+   "why": "'Woeful' means full of sadness."
+  },
+  {
+   "q": "Why do Horrible Histories include gross and funny facts?",
+   "type": "purpose",
+   "o": [
+    "To make real history interesting",
+    "To trick readers",
+    "Because they're made up",
+    "To fill pages"
+   ],
+   "a": 0,
+   "why": "True history can be fun to read."
+  },
+  {
+   "q": "Which side won the war?",
+   "type": "find",
+   "o": [
+    "The Allies",
+    "Germany",
+    "Nobody",
+    "Italy"
+   ],
+   "a": 0,
+   "why": "Britain, Australia, the USA, the Soviet Union and others."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "iron-man",
+ "title": "Iron Man",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#c8501e",
+ "icon": "🔴",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Who is Tony Stark at the start?",
+     "type": "find",
+     "o": [
+      "A rich genius who builds weapons",
+      "A soldier",
+      "A doctor",
+      "A scientist in space"
+     ],
+     "a": 0,
+     "why": "He runs Stark Industries."
+    },
+    {
+     "q": "Where is Tony captured?",
+     "type": "find",
+     "o": [
+      "In Afghanistan, by a gang called the Ten Rings",
+      "In New York",
+      "In space",
+      "In Asgard"
+     ],
+     "a": 0,
+     "why": "They want him to build a missile."
+    },
+    {
+     "q": "What does Tony build instead of a missile?",
+     "type": "find",
+     "o": [
+      "A metal suit to escape",
+      "A car",
+      "A robot dog",
+      "A plane"
+     ],
+     "a": 0,
+     "why": "The Mark I suit."
+    },
+    {
+     "q": "What keeps Tony's heart safe?",
+     "type": "find",
+     "o": [
+      "An arc reactor in his chest",
+      "A magic stone",
+      "Medicine",
+      "A heart transplant"
+     ],
+     "a": 0,
+     "why": "It stops shrapnel reaching his heart."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why does Tony stop making weapons?",
+     "type": "infer",
+     "o": [
+      "He sees his weapons hurting innocent people",
+      "He runs out of money",
+      "Pepper tells him to",
+      "He gets bored"
+     ],
+     "a": 0,
+     "why": "Being captured changed him."
+    },
+    {
+     "q": "Who turns out to be the villain?",
+     "type": "find",
+     "o": [
+      "Obadiah Stane",
+      "Rhodey",
+      "Happy Hogan",
+      "Nick Fury"
+     ],
+     "a": 0,
+     "why": "Tony's own business partner!"
+    },
+    {
+     "q": "What does Tony say at the very end?",
+     "type": "find",
+     "o": [
+      "\"I am Iron Man.\"",
+      "\"Avengers assemble!\"",
+      "\"I can do this all day.\"",
+      "\"Hulk smash!\""
+     ],
+     "a": 0,
+     "why": "He tells the world his secret."
+    },
+    {
+     "q": "Who is Pepper Potts?",
+     "type": "find",
+     "o": [
+      "Tony's assistant and friend",
+      "His mum",
+      "A spy",
+      "A villain"
+     ],
+     "a": 0,
+     "why": "She's loyal and very organised."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Tony is captured",
+    "He builds the first suit",
+    "He makes a better suit at home",
+    "He fights Obadiah Stane"
+   ],
+   "why": "Captured, Mark I, new suit, Stane."
+  },
+  {
+   "q": "Which word best describes Tony?",
+   "type": "infer",
+   "o": [
+    "Clever but cocky",
+    "Shy",
+    "Lazy",
+    "Cruel"
+   ],
+   "a": 0,
+   "why": "Brilliant and a bit of a show-off."
+  },
+  {
+   "q": "How does Tony change in the story?",
+   "type": "infer",
+   "o": [
+    "From selfish weapon maker to hero",
+    "From hero to villain",
+    "He doesn't change",
+    "From good to lazy"
+   ],
+   "a": 0,
+   "why": "He decides to protect people."
+  }
+ ]
+}

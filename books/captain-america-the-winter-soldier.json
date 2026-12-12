@@ -1,0 +1,143 @@
+{
+ "id": "captain-america-the-winter-soldier",
+ "title": "Captain America: The Winter Soldier",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#5d6670",
+ "icon": "🛡️",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Who does Steve work for at the start?",
+     "type": "find",
+     "o": [
+      "S.H.I.E.L.D.",
+      "HYDRA",
+      "Stark Industries",
+      "The army in WWII"
+     ],
+     "a": 0,
+     "why": "He goes on missions with Black Widow."
+    },
+    {
+     "q": "What secret does Steve discover inside S.H.I.E.L.D.?",
+     "type": "find",
+     "o": [
+      "HYDRA has been hiding inside it",
+      "Fury is an alien",
+      "Thor is a spy",
+      "There is no secret"
+     ],
+     "a": 0,
+     "why": "The enemy was inside all along."
+    },
+    {
+     "q": "Who becomes Steve's new friend with wings?",
+     "type": "find",
+     "o": [
+      "Sam Wilson, the Falcon",
+      "Bucky",
+      "Rhodey",
+      "Hawkeye"
+     ],
+     "a": 0,
+     "why": "They meet while jogging."
+    },
+    {
+     "q": "Who is the Winter Soldier?",
+     "type": "find",
+     "o": [
+      "Bucky Barnes, Steve's old friend",
+      "Red Skull",
+      "Nick Fury",
+      "Tony Stark"
+     ],
+     "a": 0,
+     "why": "HYDRA brainwashed him."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What are HYDRA's helicarriers planned to do?",
+     "type": "find",
+     "o": [
+      "Target and destroy millions of people",
+      "Deliver food",
+      "Rescue people",
+      "Fly to space"
+     ],
+     "a": 0,
+     "why": "Project Insight."
+    },
+    {
+     "q": "Why won't Steve fight Bucky at the end?",
+     "type": "infer",
+     "o": [
+      "Bucky is still his friend inside",
+      "Steve is too tired",
+      "Steve wants to lose",
+      "He forgot how"
+     ],
+     "a": 0,
+     "why": "'I'm with you 'til the end of the line.'"
+    },
+    {
+     "q": "What happens to S.H.I.E.L.D. at the end?",
+     "type": "find",
+     "o": [
+      "It falls apart",
+      "It gets bigger",
+      "It moves to Asgard",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "Black Widow puts its secrets online."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Steve works for S.H.I.E.L.D.",
+    "He finds HYDRA inside it",
+    "He fights the Winter Soldier",
+    "The helicarriers are destroyed"
+   ],
+   "why": "S.H.I.E.L.D., HYDRA, Winter Soldier, helicarriers."
+  },
+  {
+   "q": "What is this story mainly about?",
+   "type": "purpose",
+   "o": [
+    "Trust and friendship",
+    "Cooking",
+    "Space travel",
+    "Magic"
+   ],
+   "a": 0,
+   "why": "Who can Steve trust?"
+  },
+  {
+   "q": "Who saves Steve from the river at the end?",
+   "type": "find",
+   "o": [
+    "Bucky",
+    "Sam",
+    "Natasha",
+    "Fury"
+   ],
+   "a": 0,
+   "why": "He remembers something!"
+  }
+ ]
+}

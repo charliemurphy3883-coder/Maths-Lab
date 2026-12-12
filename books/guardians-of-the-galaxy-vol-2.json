@@ -1,0 +1,143 @@
+{
+ "id": "guardians-of-the-galaxy-vol-2",
+ "title": "Guardians of the Galaxy Vol. 2",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#e8701f",
+ "icon": "🌱",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Who is the little tree in this book?",
+     "type": "find",
+     "o": [
+      "Baby Groot",
+      "Big Groot",
+      "Treebeard",
+      "Rocket"
+     ],
+     "a": 0,
+     "why": "He grew back from a twig!"
+    },
+    {
+     "q": "Who turns out to be Peter's father?",
+     "type": "find",
+     "o": [
+      "Ego, a living planet",
+      "Yondu",
+      "Thanos",
+      "Drax"
+     ],
+     "a": 0,
+     "why": "He's a celestial being."
+    },
+    {
+     "q": "Who is Mantis?",
+     "type": "find",
+     "o": [
+      "Ego's helper who can feel others' emotions",
+      "A villain",
+      "Gamora's sister",
+      "A robot"
+     ],
+     "a": 0,
+     "why": "She becomes friends with Drax."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What is Ego's real plan?",
+     "type": "find",
+     "o": [
+      "To take over every planet in the galaxy",
+      "To be a good dad",
+      "To retire",
+      "To build a farm"
+     ],
+     "a": 0,
+     "why": "Peter finds out he's evil."
+    },
+    {
+     "q": "Who is Nebula?",
+     "type": "find",
+     "o": [
+      "Gamora's sister",
+      "Peter's mum",
+      "Rocket's friend",
+      "A planet"
+     ],
+     "a": 0,
+     "why": "The sisters finally make up."
+    },
+    {
+     "q": "Who saves Peter at the end?",
+     "type": "find",
+     "o": [
+      "Yondu",
+      "Ego",
+      "Drax",
+      "Thanos"
+     ],
+     "a": 0,
+     "why": "'He may have been your father, but he wasn't your daddy.'"
+    },
+    {
+     "q": "What does Peter learn about family?",
+     "type": "purpose",
+     "o": [
+      "Family is who loves and looks after you",
+      "Family is only blood",
+      "Dads are always good",
+      "Family doesn't matter"
+     ],
+     "a": 0,
+     "why": "Yondu was the real father figure."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The Guardians meet Ego",
+    "Peter learns his powers",
+    "Ego's plan is revealed",
+    "Yondu saves Peter"
+   ],
+   "why": "Ego, powers, plan, Yondu."
+  },
+  {
+   "q": "Which word describes Yondu at the end?",
+   "type": "infer",
+   "o": [
+    "Loving",
+    "Selfish",
+    "Scary",
+    "Lazy"
+   ],
+   "a": 0,
+   "why": "He gives his life for Peter."
+  },
+  {
+   "q": "What is the book mostly about?",
+   "type": "purpose",
+   "o": [
+    "Family",
+    "Sport",
+    "School",
+    "Money"
+   ],
+   "a": 0,
+   "why": "Every Guardian deals with family."
+  }
+ ]
+}

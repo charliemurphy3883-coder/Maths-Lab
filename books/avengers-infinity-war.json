@@ -1,0 +1,155 @@
+{
+ "id": "avengers-infinity-war",
+ "title": "Avengers: Infinity War",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#1d2448",
+ "icon": "💎",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "What does Thanos want?",
+     "type": "find",
+     "o": [
+      "All six Infinity Stones",
+      "Tony's suit",
+      "Thor's hammer",
+      "Earth's gold"
+     ],
+     "a": 0,
+     "why": "To wipe out half of all life."
+    },
+    {
+     "q": "Why does Thanos think wiping out half of life is good?",
+     "type": "infer",
+     "o": [
+      "He wrongly thinks there aren't enough resources for everyone",
+      "He's bored",
+      "He's hungry",
+      "He wants a party"
+     ],
+     "a": 0,
+     "why": "He thinks he's saving the universe."
+    },
+    {
+     "q": "Which new weapon does Thor make?",
+     "type": "find",
+     "o": [
+      "Stormbreaker",
+      "Mjolnir",
+      "A shield",
+      "A bow"
+     ],
+     "a": 0,
+     "why": "Made in a dying star's forge."
+    },
+    {
+     "q": "Where is the Mind Stone?",
+     "type": "find",
+     "o": [
+      "In Vision's forehead",
+      "In Thor's eye",
+      "In Wakanda's vault",
+      "On Titan"
+     ],
+     "a": 0,
+     "why": "Thanos needs it."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Where is the big battle on Earth?",
+     "type": "find",
+     "o": [
+      "Wakanda",
+      "New York",
+      "London",
+      "Sydney"
+     ],
+     "a": 0,
+     "why": "Black Panther's country."
+    },
+    {
+     "q": "Which stone does Thanos get by sacrificing Gamora?",
+     "type": "find",
+     "o": [
+      "The Soul Stone",
+      "The Space Stone",
+      "The Time Stone",
+      "The Power Stone"
+     ],
+     "a": 0,
+     "why": "A terrible price."
+    },
+    {
+     "q": "Why does Doctor Strange give up the Time Stone?",
+     "type": "infer",
+     "o": [
+      "He saw the one future where they win",
+      "He was scared",
+      "Thanos tricked him",
+      "He forgot"
+     ],
+     "a": 0,
+     "why": "He looked at 14,000,605 futures."
+    },
+    {
+     "q": "What happens when Thanos snaps his fingers?",
+     "type": "find",
+     "o": [
+      "Half of all life turns to dust",
+      "Everyone wins",
+      "Thor turns to dust only",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "The heroes lose... for now."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Thanos attacks Asgard's ship",
+    "The heroes split up across space",
+    "The battle in Wakanda",
+    "Thanos snaps"
+   ],
+   "why": "Ship, split, Wakanda, snap."
+  },
+  {
+   "q": "What's unusual about the ending?",
+   "type": "structure",
+   "o": [
+    "The villain wins",
+    "Everyone is happy",
+    "It has no ending",
+    "It's a wedding"
+   ],
+   "a": 0,
+   "why": "It's a cliffhanger!"
+  },
+  {
+   "q": "Which word describes Thanos?",
+   "type": "infer",
+   "o": [
+    "Determined",
+    "Silly",
+    "Weak",
+    "Shy"
+   ],
+   "a": 0,
+   "why": "He'll do anything to win."
+  }
+ ]
+}

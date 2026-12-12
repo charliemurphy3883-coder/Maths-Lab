@@ -1,0 +1,155 @@
+{
+ "id": "the-avengers",
+ "title": "The Avengers",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#9cc7d6",
+ "icon": "🅰️",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "What does Loki steal at the start?",
+     "type": "find",
+     "o": [
+      "The Tesseract",
+      "Mjolnir",
+      "The Infinity Gauntlet",
+      "Captain America's shield"
+     ],
+     "a": 0,
+     "why": "It's a powerful blue cube."
+    },
+    {
+     "q": "Who brings the Avengers together?",
+     "type": "find",
+     "o": [
+      "Nick Fury",
+      "Tony Stark",
+      "Thor",
+      "Odin"
+     ],
+     "a": 0,
+     "why": "He runs S.H.I.E.L.D."
+    },
+    {
+     "q": "Why do the heroes fight each other at first?",
+     "type": "infer",
+     "o": [
+      "They don't trust each other and Loki's sceptre makes things worse",
+      "They are villains",
+      "They are bored",
+      "Fury tells them to"
+     ],
+     "a": 0,
+     "why": "They're not a team yet."
+    },
+    {
+     "q": "Which hero does Loki control with his sceptre?",
+     "type": "find",
+     "o": [
+      "Hawkeye",
+      "Thor",
+      "Hulk",
+      "Black Widow"
+     ],
+     "a": 0,
+     "why": "Black Widow helps get him back."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which army comes through the portal?",
+     "type": "find",
+     "o": [
+      "The Chitauri",
+      "Frost Giants",
+      "Ultron's robots",
+      "Dark Elves"
+     ],
+     "a": 0,
+     "why": "Aliens attack New York."
+    },
+    {
+     "q": "What does Tony do to save New York?",
+     "type": "find",
+     "o": [
+      "Flies a nuke through the portal",
+      "Calls the army",
+      "Closes the portal with a key",
+      "Hides"
+     ],
+     "a": 0,
+     "why": "He almost doesn't come back."
+    },
+    {
+     "q": "What does the Hulk do to Loki?",
+     "type": "find",
+     "o": [
+      "Smashes him into the floor",
+      "Hugs him",
+      "Ignores him",
+      "Throws him into space"
+     ],
+     "a": 0,
+     "why": "'Puny god!'"
+    },
+    {
+     "q": "What does the team learn?",
+     "type": "purpose",
+     "o": [
+      "They're stronger working together",
+      "Heroes should work alone",
+      "Fighting is fun",
+      "Never trust Thor"
+     ],
+     "a": 0,
+     "why": "Avengers assemble!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Loki steals the Tesseract",
+    "Fury assembles the team",
+    "The heroes argue",
+    "They defend New York together"
+   ],
+   "why": "Tesseract, team, argue, New York."
+  },
+  {
+   "q": "Who closes the portal?",
+   "type": "find",
+   "o": [
+    "Black Widow",
+    "Hawkeye",
+    "Captain America",
+    "Hulk"
+   ],
+   "a": 0,
+   "why": "She uses Loki's sceptre."
+  },
+  {
+   "q": "Which word best describes the team at the end?",
+   "type": "infer",
+   "o": [
+    "United",
+    "Broken",
+    "Scared",
+    "Lazy"
+   ],
+   "a": 0,
+   "why": "They finally work as one."
+  }
+ ]
+}

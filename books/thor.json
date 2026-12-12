@@ -1,0 +1,143 @@
+{
+ "id": "thor",
+ "title": "Thor",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#2f2f35",
+ "icon": "🔨",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Where does Thor come from?",
+     "type": "find",
+     "o": [
+      "Asgard",
+      "Earth",
+      "Wakanda",
+      "Titan"
+     ],
+     "a": 0,
+     "why": "He's a prince of Asgard."
+    },
+    {
+     "q": "Why does Odin banish Thor to Earth?",
+     "type": "find",
+     "o": [
+      "He's arrogant and starts a fight with the Frost Giants",
+      "He stole the hammer",
+      "He wanted a holiday",
+      "Loki asked"
+     ],
+     "a": 0,
+     "why": "Odin takes away his powers."
+    },
+    {
+     "q": "What is Thor's hammer called?",
+     "type": "find",
+     "o": [
+      "Mjolnir",
+      "Stormbreaker",
+      "Excalibur",
+      "Gungnir"
+     ],
+     "a": 0,
+     "why": "Only someone worthy can lift it."
+    },
+    {
+     "q": "Who does Thor meet on Earth?",
+     "type": "find",
+     "o": [
+      "Jane Foster, a scientist",
+      "Pepper Potts",
+      "Peter Parker",
+      "Betty Ross"
+     ],
+     "a": 0,
+     "why": "Her van hits him!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What does Loki discover about himself?",
+     "type": "find",
+     "o": [
+      "He's really a Frost Giant who was adopted",
+      "He's the oldest son",
+      "He's human",
+      "He's Odin's brother"
+     ],
+     "a": 0,
+     "why": "It makes him angry and jealous."
+    },
+    {
+     "q": "How does Thor get his powers back?",
+     "type": "infer",
+     "o": [
+      "He sacrifices himself to protect others and becomes worthy",
+      "He steals them",
+      "Loki gives them back",
+      "He finds a new hammer"
+     ],
+     "a": 0,
+     "why": "Being humble makes him worthy."
+    },
+    {
+     "q": "What does Thor destroy to stop Loki?",
+     "type": "find",
+     "o": [
+      "The Bifrost bridge",
+      "Mjolnir",
+      "Asgard",
+      "A spaceship"
+     ],
+     "a": 0,
+     "why": "It means he can't get back to Jane."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Thor starts a fight with the Frost Giants",
+    "Odin banishes him to Earth",
+    "Thor proves he is worthy",
+    "Thor stops Loki"
+   ],
+   "why": "Fight, banished, worthy, stops Loki."
+  },
+  {
+   "q": "How does Thor change?",
+   "type": "infer",
+   "o": [
+    "From arrogant to humble",
+    "From kind to mean",
+    "From weak to lazy",
+    "He doesn't"
+   ],
+   "a": 0,
+   "why": "He learns to put others first."
+  },
+  {
+   "q": "Who is Loki?",
+   "type": "find",
+   "o": [
+    "Thor's tricky adopted brother",
+    "Thor's dad",
+    "A Frost Giant king",
+    "Thor's friend Heimdall"
+   ],
+   "a": 0,
+   "why": "The god of mischief."
+  }
+ ]
+}

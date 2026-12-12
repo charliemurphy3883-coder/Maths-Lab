@@ -1,0 +1,155 @@
+{
+ "id": "spider-man-homecoming",
+ "title": "Spider-Man: Homecoming",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#e0942a",
+ "icon": "🕷️",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "Where does Peter Parker live?",
+     "type": "find",
+     "o": [
+      "Queens, New York, with Aunt May",
+      "Asgard",
+      "Wakanda",
+      "Brooklyn with Tony"
+     ],
+     "a": 0,
+     "why": "He's a high-school student."
+    },
+    {
+     "q": "Who made Peter's high-tech suit?",
+     "type": "find",
+     "o": [
+      "Tony Stark",
+      "Hank Pym",
+      "Peter himself",
+      "Aunt May"
+     ],
+     "a": 0,
+     "why": "With an AI named Karen."
+    },
+    {
+     "q": "Who is Peter's best friend?",
+     "type": "find",
+     "o": [
+      "Ned",
+      "Flash",
+      "Happy",
+      "Toomes"
+     ],
+     "a": 0,
+     "why": "Ned finds out Peter's secret."
+    },
+    {
+     "q": "What does Peter want most?",
+     "type": "infer",
+     "o": [
+      "To prove himself and join the Avengers",
+      "To quit being Spider-Man",
+      "To be rich",
+      "To move away"
+     ],
+     "a": 0,
+     "why": "He's eager to impress Tony."
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is the Vulture?",
+     "type": "find",
+     "o": [
+      "Adrian Toomes, who sells alien weapons",
+      "Flash",
+      "Tony Stark",
+      "Ned's uncle"
+     ],
+     "a": 0,
+     "why": "He's angry at rich people like Tony."
+    },
+    {
+     "q": "What surprising thing do we learn about the Vulture?",
+     "type": "find",
+     "o": [
+      "He's the father of Liz, Peter's crush",
+      "He's Peter's uncle",
+      "He's Ned's dad",
+      "He's from Asgard"
+     ],
+     "a": 0,
+     "why": "Awkward homecoming dance!"
+    },
+    {
+     "q": "Why does Tony take away Peter's suit?",
+     "type": "infer",
+     "o": [
+      "Peter acted recklessly and people almost got hurt",
+      "Tony needed it",
+      "Peter broke it",
+      "Aunt May asked"
+     ],
+     "a": 0,
+     "why": "The ferry nearly sank."
+    },
+    {
+     "q": "What does Peter turn down at the end?",
+     "type": "find",
+     "o": [
+      "Joining the Avengers for now",
+      "A new school",
+      "A car",
+      "Being Spider-Man"
+     ],
+     "a": 0,
+     "why": "He stays a 'friendly neighbourhood Spider-Man'."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Peter gets the Stark suit",
+    "He chases the Vulture",
+    "Tony takes the suit",
+    "Peter beats the Vulture without it"
+   ],
+   "why": "Suit, Vulture, suit taken, victory."
+  },
+  {
+   "q": "What did Tony mean by 'If you're nothing without the suit, you shouldn't have it'?",
+   "type": "infer",
+   "o": [
+    "Being a hero is about who you are, not your gear",
+    "Suits are bad",
+    "Peter is nothing",
+    "Buy a better suit"
+   ],
+   "a": 0,
+   "why": "Peter proves himself in his homemade suit."
+  },
+  {
+   "q": "Which word best describes Peter?",
+   "type": "infer",
+   "o": [
+    "Eager",
+    "Lazy",
+    "Cruel",
+    "Bored"
+   ],
+   "a": 0,
+   "why": "He badly wants to help."
+  }
+ ]
+}

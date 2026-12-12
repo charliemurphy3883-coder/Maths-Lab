@@ -1,0 +1,155 @@
+{
+ "id": "captain-america-civil-war",
+ "title": "Captain America: Civil War",
+ "author": "Movie novel",
+ "series": "Marvel",
+ "color": "#b8322a",
+ "icon": "🛡️",
+ "sections": [
+  {
+   "label": "Part 1",
+   "upTo": "about halfway through the story",
+   "qs": [
+    {
+     "q": "What are the Sokovia Accords?",
+     "type": "find",
+     "o": [
+      "Rules that put the Avengers under government control",
+      "A peace treaty with aliens",
+      "A new team",
+      "A party"
+     ],
+     "a": 0,
+     "why": "After lots of damage in battles."
+    },
+    {
+     "q": "Which side is Tony on?",
+     "type": "find",
+     "o": [
+      "For the Accords",
+      "Against the Accords",
+      "No side",
+      "With HYDRA"
+     ],
+     "a": 0,
+     "why": "He feels guilty about Sokovia."
+    },
+    {
+     "q": "Which side is Steve on?",
+     "type": "find",
+     "o": [
+      "Against the Accords",
+      "For the Accords",
+      "No side",
+      "With Thanos"
+     ],
+     "a": 0,
+     "why": "He wants heroes to choose for themselves."
+    },
+    {
+     "q": "Who is blamed for a bombing at the Accords meeting?",
+     "type": "find",
+     "o": [
+      "Bucky",
+      "Steve",
+      "Tony",
+      "Black Panther"
+     ],
+     "a": 0,
+     "why": "But he was framed!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which new young hero does Tony recruit?",
+     "type": "find",
+     "o": [
+      "Spider-Man",
+      "Ant-Man",
+      "Vision",
+      "Falcon"
+     ],
+     "a": 0,
+     "why": "Peter Parker from Queens!"
+    },
+    {
+     "q": "Who is T'Challa?",
+     "type": "find",
+     "o": [
+      "Black Panther, the king of Wakanda",
+      "A villain",
+      "Tony's assistant",
+      "A S.H.I.E.L.D. agent"
+     ],
+     "a": 0,
+     "why": "He thinks Bucky killed his father."
+    },
+    {
+     "q": "Who is the real villain who tricked everyone?",
+     "type": "find",
+     "o": [
+      "Zemo",
+      "Ultron",
+      "Thanos",
+      "Loki"
+     ],
+     "a": 0,
+     "why": "He wanted the Avengers to destroy each other."
+    },
+    {
+     "q": "Why does Tony get so angry at the end?",
+     "type": "find",
+     "o": [
+      "He learns Bucky killed his parents while brainwashed",
+      "Steve broke his suit",
+      "He lost the fight",
+      "Spider-Man left"
+     ],
+     "a": 0,
+     "why": "It's a hard truth."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The Accords are made",
+    "A bombing is blamed on Bucky",
+    "The heroes fight at the airport",
+    "Tony and Steve fight in Siberia"
+   ],
+   "why": "Accords, bombing, airport, Siberia."
+  },
+  {
+   "q": "Why is the story called Civil War?",
+   "type": "word",
+   "o": [
+    "The heroes fight each other",
+    "It's about the American Civil War",
+    "It's about soldiers",
+    "It's about a city"
+   ],
+   "a": 0,
+   "why": "A war inside the same team."
+  },
+  {
+   "q": "Who was right, Tony or Steve?",
+   "type": "infer",
+   "o": [
+    "Both had good reasons, which made it so hard",
+    "Only Tony",
+    "Only Steve",
+    "Neither cared"
+   ],
+   "a": 0,
+   "why": "That's why it's such a big fight."
+  }
+ ]
+}
