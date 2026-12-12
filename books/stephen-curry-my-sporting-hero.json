@@ -1,0 +1,154 @@
+{
+ "id": "stephen-curry-my-sporting-hero",
+ "title": "Stephen Curry",
+ "author": "My Sporting Hero",
+ "series": "Sport",
+ "color": "#1d428a",
+ "icon": "🏀",
+ "sections": [
+  {
+   "label": "Part 1: Growing up",
+   "upTo": "the part where Steph starts in the NBA",
+   "qs": [
+    {
+     "q": "Steph grew up watching his dad play in the NBA. How might this have helped him?",
+     "type": "infer",
+     "o": [
+      "He learned what hard work at the top level looks like",
+      "It made him lazy",
+      "It guaranteed him a spot",
+      "It made him dislike basketball"
+     ],
+     "a": 0,
+     "why": "Seeing it up close shaped his dreams."
+    },
+    {
+     "q": "Steph was called 'undersized'. What does this mean?",
+     "type": "word",
+     "o": [
+      "Smaller than most players at his level",
+      "Too young",
+      "Very fast",
+      "Badly dressed"
+     ],
+     "a": 0,
+     "why": "People doubted him because of his size."
+    },
+    {
+     "q": "Why do sports books for kids often focus on athletes who were doubted?",
+     "type": "analyse",
+     "o": [
+      "Readers find it inspiring to see someone beat the odds",
+      "Because it's always true",
+      "To make the athlete look bad",
+      "It's an accident"
+     ],
+     "a": 0,
+     "why": "Underdog stories motivate readers.",
+     "y6": true
+    },
+    {
+     "q": "Which NBA team drafted Steph in 2009?",
+     "type": "find",
+     "o": [
+      "Golden State Warriors",
+      "Cleveland Cavaliers",
+      "Los Angeles Lakers",
+      "Sydney Kings"
+     ],
+     "a": 0,
+     "why": "He's played his whole career there."
+    }
+   ],
+   "predict": {
+    "q": "Big colleges didn't want Steph. What do you think he'll do?",
+    "o": [
+     "Prove them wrong at a small college",
+     "Give up basketball",
+     "Switch to football",
+     "Move overseas"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: A superstar",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Steph is famous for shooting three-pointers from very far away. What effect has this had?",
+     "type": "infer",
+     "o": [
+      "It changed how teams play basketball",
+      "Nobody copies him",
+      "It made dunks illegal",
+      "It shortened games"
+     ],
+     "a": 0,
+     "why": "Teams everywhere now shoot more threes."
+    },
+    {
+     "q": "Steph is known as a team player and leader, not just a scorer. Which detail would best support this?",
+     "type": "analyse",
+     "o": [
+      "His teammates and coaches praise how he helps everyone play better",
+      "He scores the most points",
+      "He has the best shoes",
+      "He's on TV a lot"
+     ],
+     "a": 0,
+     "why": "Leadership is about lifting others.",
+     "y6": true
+    },
+    {
+     "q": "What does the author most want readers to learn from Steph's story?",
+     "type": "purpose",
+     "o": [
+      "Practice and belief can overcome doubts",
+      "Only tall people succeed",
+      "Basketball is easy",
+      "Fame is the goal"
+     ],
+     "a": 0,
+     "why": "His story inspires young players."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Steph grows up watching his dad",
+    "He stars at a small college",
+    "The Warriors draft him",
+    "He becomes an NBA champion"
+   ],
+   "why": "Childhood, college, draft, champion."
+  },
+  {
+   "q": "This book says 'Learn all about your favourite NBA star'. What kind of text is it?",
+   "type": "structure",
+   "o": [
+    "A non-fiction biography for young fans",
+    "A made-up story",
+    "A rule book",
+    "A diary"
+   ],
+   "a": 0,
+   "why": "It shares true facts about Steph."
+  },
+  {
+   "q": "Which word best describes Steph's career?",
+   "type": "infer",
+   "o": [
+    "Record-breaking",
+    "Ordinary",
+    "Short",
+    "Unlucky"
+   ],
+   "a": 0,
+   "why": "He set records for three-pointers."
+  }
+ ]
+}
