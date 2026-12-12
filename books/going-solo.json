@@ -122,9 +122,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Working for Shell in Africa"
+    "Working for Shell in Africa",
+    "Joining the RAF",
+    "Crashing in the desert",
+    "Flying Hurricanes in Greece"
    ],
-   "why": "Joining the RAF"
+   "why": "Africa, RAF, crash, Greece."
   },
   {
    "q": "Why do you think the book is called Going Solo?",

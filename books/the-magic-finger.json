@@ -119,9 +119,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mrs Winter grows whiskers"
+    "Mrs Winter grows whiskers",
+    "The Greggs shoot ducks",
+    "The Greggs shrink and grow wings",
+    "The Greggs promise never to shoot again"
    ],
-   "why": "The Greggs shoot ducks"
+   "why": "Teacher, shooting, wings, promise."
   },
   {
    "q": "What is the main message?",

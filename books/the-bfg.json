@@ -201,9 +201,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Sophie sees the giant at the witching hour"
+    "Sophie sees the giant at the witching hour",
+    "He carries her to Giant Country",
+    "They catch dreams",
+    "They visit the Queen"
    ],
-   "why": "He carries her to Giant Country"
+   "why": "Witching hour, Giant Country, dreams, Queen."
   },
   {
    "q": "The ending hints the BFG wrote the book. Why is this a clever ending?",

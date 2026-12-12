@@ -119,9 +119,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Tom is hit by a cricket ball"
+    "Tom is hit by a cricket ball",
+    "He meets Porter",
+    "He learns about the Midnight Gang",
+    "The gang makes dreams come true"
    ],
-   "why": "He meets Porter"
+   "why": "Ball, Porter, gang, dreams."
   },
   {
    "q": "What is the main theme?",

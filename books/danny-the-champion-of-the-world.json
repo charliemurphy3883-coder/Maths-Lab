@@ -134,9 +134,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Danny lives in a caravan with his dad"
+    "Danny lives in a caravan with his dad",
+    "Dad falls into a pit",
+    "Danny invents the Sleeping Beauty",
+    "The pheasants wake in the village"
    ],
-   "why": "Dad falls into a pit"
+   "why": "Caravan, pit, plan, wake-up."
   },
   {
    "q": "At the end Dahl writes a note to readers about what children need from parents. What is his message?",

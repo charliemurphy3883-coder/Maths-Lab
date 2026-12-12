@@ -122,9 +122,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "The Great Mouse Plot"
+    "The Great Mouse Plot",
+    "Holidays in Norway",
+    "Testing Cadbury chocolate",
+    "Starting work at Shell"
    ],
-   "why": "Holidays in Norway"
+   "why": "Childhood, holidays, school, work."
   },
   {
    "q": "How is reading Boy different from reading Matilda?",

@@ -177,9 +177,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "The farmers shoot off Mr Fox's tail"
+    "The farmers shoot off Mr Fox's tail",
+    "They dig with tractors",
+    "Mr Fox tunnels to Boggis's chicken house",
+    "The animals have a feast"
    ],
-   "why": "They dig with tractors"
+   "why": "Tail, tractors, tunnel, feast."
   },
   {
    "q": "Which word best describes Mr Fox?",

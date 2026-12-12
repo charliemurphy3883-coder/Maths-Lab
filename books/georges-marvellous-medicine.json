@@ -137,9 +137,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Grandma is horrible to George"
+    "Grandma is horrible to George",
+    "George makes the medicine",
+    "Grandma grows through the roof",
+    "Grandma shrinks away"
    ],
-   "why": "George makes the medicine"
+   "why": "Mean, medicine, growing, shrinking."
   },
   {
    "q": "How does George change during the story?",

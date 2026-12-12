@@ -195,9 +195,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Grandmamma teaches the boy about witches"
+    "Grandmamma teaches the boy about witches",
+    "The boy hides in the meeting",
+    "He is turned into a mouse",
+    "The witches eat the soup"
    ],
-   "why": "The boy hides in the meeting"
+   "why": "Learning, hiding, mouse, soup."
   },
   {
    "q": "Who tells the story, and how does this affect it?",

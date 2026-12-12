@@ -122,9 +122,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Billy dreams of a sweet shop"
+    "Billy dreams of a sweet shop",
+    "He meets the window cleaners",
+    "They catch a burglar",
+    "Billy gets the sweet shop"
    ],
-   "why": "He meets the window cleaners"
+   "why": "Dream, meeting, burglar, reward."
   },
   {
    "q": "Who is 'Me' in the title?",

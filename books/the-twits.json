@@ -152,9 +152,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mrs Twit hides worms in the spaghetti"
+    "Mrs Twit hides worms in the spaghetti",
+    "Mr Twit glues the tree",
+    "The animals glue the furniture to the ceiling",
+    "The Twits get the Dreaded Shrinks"
    ],
-   "why": "Mr Twit glues the tree"
+   "why": "Spaghetti, glue, ceiling, shrinks."
   },
   {
    "q": "Which statement best compares the Twits with the animals?",

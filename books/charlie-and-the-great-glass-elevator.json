@@ -121,9 +121,12 @@
      "q": "Put these events in order.",
      "type": "order",
      "items": [
-      "The elevator flies into space"
+      "The elevator flies into space",
+      "They see the Space Hotel",
+      "The Knids attack",
+      "They return to the factory"
      ],
-     "why": "They see the Space Hotel"
+     "why": "Space, hotel, Knids, home."
     }
    ]
   },

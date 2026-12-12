@@ -119,9 +119,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Miss Root visits Alfie's school"
+    "Miss Root visits Alfie's school",
+    "Kids find horrible things under pillows",
+    "Alfie loses all his teeth",
+    "Alfie faces the Tooth Witch"
    ],
-   "why": "Kids find horrible things under pillows"
+   "why": "Visit, pillows, toothless, showdown."
   },
   {
    "q": "What genre mix best describes this book?",

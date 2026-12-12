@@ -156,9 +156,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Gilbert crashes Queenie"
+    "Gilbert crashes Queenie",
+    "Dad works for Mr Big",
+    "Dad goes to prison",
+    "Frank makes a plan to fix things"
    ],
-   "why": "Dad works for Mr Big"
+   "why": "Crash, Mr Big, prison, plan."
   },
   {
    "q": "Which word best describes Auntie Flip?",

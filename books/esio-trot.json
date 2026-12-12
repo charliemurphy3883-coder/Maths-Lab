@@ -125,9 +125,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mr Hoppy loves Mrs Silver from afar"
+    "Mr Hoppy loves Mrs Silver from afar",
+    "He teaches her the magic words",
+    "He swaps the tortoises",
+    "They get married"
    ],
-   "why": "He teaches her the magic words"
+   "why": "Love, magic words, swapping, marriage."
   },
   {
    "q": "Mrs Silver never discovers the trick. How does this affect the ending?",

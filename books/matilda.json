@@ -201,9 +201,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Matilda teaches herself to read"
+    "Matilda teaches herself to read",
+    "She starts school with Miss Honey",
+    "She tips the glass with her eyes",
+    "The Trunchbull runs away"
    ],
-   "why": "She starts school with Miss Honey"
+   "why": "Reading, school, glass, Trunchbull gone."
   },
   {
    "q": "What is the strongest message of the book?",

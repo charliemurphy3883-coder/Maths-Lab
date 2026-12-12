@@ -119,9 +119,12 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Grandpa is found in the museum Spitfire"
+    "Grandpa is found in the museum Spitfire",
+    "He's sent to Twilight Towers",
+    "Jack and Grandpa plan an escape",
+    "They break out"
    ],
-   "why": "He's sent to Twilight Towers"
+   "why": "Museum, Towers, plan, escape."
   },
   {
    "q": "What is the heart of the story?",
