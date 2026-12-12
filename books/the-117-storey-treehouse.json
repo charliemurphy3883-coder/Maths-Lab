@@ -1,0 +1,167 @@
+{
+ "id": "the-117-storey-treehouse",
+ "title": "The 117-Storey Treehouse",
+ "author": "Andy Griffiths",
+ "series": "Andy Griffiths",
+ "color": "#f2a51f",
+ "icon": "🌳",
+ "sections": [
+  {
+   "label": "Part 1: Terry tells a story",
+   "upTo": "the part where the Story Police arrive",
+   "qs": [
+    {
+     "q": "Who usually tells the stories and who draws?",
+     "type": "find",
+     "o": [
+      "Andy writes, Terry draws",
+      "Terry writes, Andy draws",
+      "Jill does both",
+      "Mr Big Nose writes"
+     ],
+     "a": 0,
+     "why": "This time Terry wants to tell it!"
+    },
+    {
+     "q": "How many storeys did the treehouse have before?",
+     "type": "find",
+     "o": [
+      "104",
+      "13",
+      "200",
+      "50"
+     ],
+     "a": 0,
+     "why": "It keeps growing, 13 storeys at a time."
+    },
+    {
+     "q": "What is Terry's story about?",
+     "type": "find",
+     "o": [
+      "Dots",
+      "Dinosaurs",
+      "Space",
+      "Monkeys"
+     ],
+     "a": 0,
+     "why": "'Once upon a time there was a dot...'"
+    },
+    {
+     "q": "Who might arrest you for 'crimes against storytelling'?",
+     "type": "find",
+     "o": [
+      "The Story Police",
+      "The army",
+      "The Treehouse Rangers",
+      "Mr Big Nose"
+     ],
+     "a": 0,
+     "why": "Andy warns Terry about them!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: On the run",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who goes on the run with Andy and Terry?",
+     "type": "find",
+     "o": [
+      "Jill",
+      "Mr Big Nose",
+      "Bill",
+      "Rowley"
+     ],
+     "a": 0,
+     "why": "Jill lives nearby with lots of animals."
+    },
+    {
+     "q": "What dangerous door is in the treehouse?",
+     "type": "find",
+     "o": [
+      "The Door of Doom",
+      "The Golden Door",
+      "The Secret Hatch",
+      "The Toilet Door"
+     ],
+     "a": 0,
+     "why": "Don't open it!"
+    },
+    {
+     "q": "How do they escape Story Jail?",
+     "type": "find",
+     "o": [
+      "With Terry's spooncil",
+      "With a key",
+      "They dig with spoons",
+      "They fly"
+     ],
+     "a": 0,
+     "why": "A spooncil is half spoon, half pencil!"
+    },
+    {
+     "q": "What new level is mentioned in the book?",
+     "type": "find",
+     "o": [
+      "A tiny horse level",
+      "A dinosaur zoo",
+      "A moon base",
+      "A chocolate river"
+     ],
+     "a": 0,
+     "why": "Readers love the tiny horses!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Terry tells the dot story",
+    "The Story Police arrive",
+    "Andy, Terry and Jill go on the run",
+    "They escape with the spooncil"
+   ],
+   "why": "Dots, police, run, escape."
+  },
+  {
+   "q": "What makes the Treehouse books special?",
+   "type": "structure",
+   "o": [
+    "Lots of cartoon pictures mixed with the words",
+    "No pictures",
+    "Written as a poem",
+    "Only one page"
+   ],
+   "a": 0,
+   "why": "Terry Denton draws all the way through."
+  },
+  {
+   "q": "Why is the story police idea funny?",
+   "type": "infer",
+   "o": [
+    "There's no such thing, but in the book they're real",
+    "They're very kind",
+    "They're dogs",
+    "They read to kids"
+   ],
+   "a": 0,
+   "why": "Terry didn't believe they existed!"
+  },
+  {
+   "q": "Where are Andy and Terry from?",
+   "type": "find",
+   "o": [
+    "Australia",
+    "America",
+    "England",
+    "Japan"
+   ],
+   "a": 0,
+   "why": "Andy Griffiths is one of Australia's favourite writers."
+  }
+ ]
+}

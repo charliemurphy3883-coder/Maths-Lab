@@ -1,0 +1,155 @@
+{
+ "id": "wimpy-kid-7",
+ "title": "The Third Wheel",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#7a2d2d",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Uncle Gary moves in",
+   "upTo": "the part where the dance is announced",
+   "qs": [
+    {
+     "q": "Who moves into the Heffleys' house?",
+     "type": "find",
+     "o": [
+      "Uncle Gary",
+      "Grandpa",
+      "Rowley",
+      "Gramma"
+     ],
+     "a": 0,
+     "why": "He sleeps on the couch and plays computer games."
+    },
+    {
+     "q": "What did Uncle Gary waste his money on?",
+     "type": "find",
+     "o": [
+      "T-shirts with a spelling mistake",
+      "A car",
+      "A boat",
+      "Lottery tickets only"
+     ],
+     "a": 0,
+     "why": "They say 'BOTSON' instead of 'BOSTON'!"
+    },
+    {
+     "q": "How does the school decide to raise money?",
+     "type": "find",
+     "o": [
+      "A Valentine's Day dance",
+      "A cake sale",
+      "A car wash",
+      "A sports day"
+     ],
+     "a": 0,
+     "why": "It was going to be a motocross event!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: The dance",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What are Candy Grams?",
+     "type": "word",
+     "o": [
+      "Little paid notes that invite someone to the dance",
+      "Lollies for grandmas",
+      "Weigh scales",
+      "Text messages"
+     ],
+     "a": 0,
+     "why": "Uncle Gary tells Greg to buy some for himself!"
+    },
+    {
+     "q": "Who do Greg and Rowley go to the dance with?",
+     "type": "find",
+     "o": [
+      "Abigail Brown",
+      "Holly Hills",
+      "Gramma",
+      "No one"
+     ],
+     "a": 0,
+     "why": "Her date cancelled, so they go as a group."
+    },
+    {
+     "q": "What happens at the dance?",
+     "type": "find",
+     "o": [
+      "Abigail ends up liking Rowley",
+      "Greg wins king of the dance",
+      "It's cancelled",
+      "Greg dances with Holly"
+     ],
+     "a": 0,
+     "why": "Greg becomes the third wheel!"
+    },
+    {
+     "q": "What does 'third wheel' mean?",
+     "type": "word",
+     "o": [
+      "The extra person left out when two people pair up",
+      "A tricycle",
+      "A car part",
+      "A winner"
+     ],
+     "a": 0,
+     "why": "That's Greg at the end!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Uncle Gary moves in",
+    "The dance is announced",
+    "Greg and Rowley ask Abigail",
+    "Abigail chooses Rowley"
+   ],
+   "why": "Gary, dance, Abigail, Rowley."
+  },
+  {
+   "q": "Which word best describes Uncle Gary?",
+   "type": "infer",
+   "o": [
+    "Unreliable",
+    "Hard-working",
+    "Strict",
+    "Shy"
+   ],
+   "a": 0,
+   "why": "He never keeps a job long."
+  },
+  {
+   "q": "Why is the ending funny?",
+   "type": "infer",
+   "o": [
+    "Greg planned to win Abigail, but Rowley does",
+    "Greg wins",
+    "Nobody goes",
+    "The music is bad"
+   ],
+   "a": 0,
+   "why": "Greg's plan backfires."
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

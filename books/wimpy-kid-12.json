@@ -1,0 +1,143 @@
+{
+ "id": "wimpy-kid-12",
+ "title": "The Getaway",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#23998a",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Skipping Christmas",
+   "upTo": "the part where they arrive at the resort",
+   "qs": [
+    {
+     "q": "Where do the Heffleys go?",
+     "type": "find",
+     "o": [
+      "Isla de Corales, a tropical resort",
+      "The North Pole",
+      "Gramma's house",
+      "A ski resort"
+     ],
+     "a": 0,
+     "why": "It's where Mom and Dad had their honeymoon."
+    },
+    {
+     "q": "What do they skip to go on the trip?",
+     "type": "find",
+     "o": [
+      "Christmas at home",
+      "School",
+      "A wedding",
+      "A birthday"
+     ],
+     "a": 0,
+     "why": "They go instead of a normal Christmas."
+    },
+    {
+     "q": "What surprise is waiting at the resort?",
+     "type": "find",
+     "o": [
+      "Lots of the fun stuff is now adults-only",
+      "It's closed",
+      "It's snowing",
+      "It's free"
+     ],
+     "a": 0,
+     "why": "It changed since the honeymoon."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Paradise problems",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which of these troubles happen on the trip?",
+     "type": "find",
+     "o": [
+      "Sunburn, tummy trouble and creepy critters",
+      "Snowstorms",
+      "Shark attacks",
+      "A volcano"
+     ],
+     "a": 0,
+     "why": "Paradise isn't so perfect!"
+    },
+    {
+     "q": "How do the Heffleys get out at the end?",
+     "type": "find",
+     "o": [
+      "They escape when a wall falls and a crowd rushes in",
+      "A helicopter rescues them",
+      "They swim home",
+      "They're thrown out politely"
+     ],
+     "a": 0,
+     "why": "A wild escape!"
+    },
+    {
+     "q": "What does Greg find on the resort website after?",
+     "type": "find",
+     "o": [
+      "The resort wants to know who his family is",
+      "A discount",
+      "A thank-you note",
+      "Photos of himself"
+     ],
+     "a": 0,
+     "why": "They're definitely not going back!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "They see the advert",
+    "They skip Christmas",
+    "Things go wrong at the resort",
+    "They escape"
+   ],
+   "why": "Ad, skip, trouble, escape."
+  },
+  {
+   "q": "What is a 'getaway'?",
+   "type": "word",
+   "o": [
+    "A holiday to escape normal life",
+    "A car chase",
+    "A prison break only",
+    "A game"
+   ],
+   "a": 0,
+   "why": "It can mean both a holiday and an escape!"
+  },
+  {
+   "q": "Which word best describes the holiday?",
+   "type": "infer",
+   "o": [
+    "Disastrous",
+    "Peaceful",
+    "Boring",
+    "Fancy"
+   ],
+   "a": 0,
+   "why": "Everything goes wrong."
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

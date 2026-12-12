@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-6",
+ "title": "Cabin Fever",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#2d7fc1",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: In trouble",
+   "upTo": "the part where the blizzard starts",
+   "qs": [
+    {
+     "q": "What online game is Greg obsessed with?",
+     "type": "find",
+     "o": [
+      "Net Kritterz",
+      "Twisted Wizard",
+      "Minecraft",
+      "Zoo-Wee Mama"
+     ],
+     "a": 0,
+     "why": "He looks after a virtual pet that costs real money."
+    },
+    {
+     "q": "Why does Greg need money?",
+     "type": "infer",
+     "o": [
+      "To pay for Net Kritterz extras",
+      "To buy a bike",
+      "For a school trip",
+      "For Christmas presents for Rowley"
+     ],
+     "a": 0,
+     "why": "The game wants payments!"
+    },
+    {
+     "q": "Why does Greg think the police are after him?",
+     "type": "find",
+     "o": [
+      "He's blamed for damaging school property",
+      "He stole something",
+      "He broke a window",
+      "He ran away"
+     ],
+     "a": 0,
+     "why": "A money-making plan goes wrong."
+    },
+    {
+     "q": "Where is Dad during the blizzard?",
+     "type": "find",
+     "o": [
+      "Stuck at a hotel near his office",
+      "At home",
+      "At Gramma's",
+      "On holiday"
+     ],
+     "a": 0,
+     "why": "He relaxes in the hotel pool!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Snowed in",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who is stuck in the house?",
+     "type": "find",
+     "o": [
+      "Greg, Mom, Rodrick and Manny",
+      "Greg and Rowley",
+      "Just Greg",
+      "The whole street"
+     ],
+     "a": 0,
+     "why": "They're snowed in together."
+    },
+    {
+     "q": "What happens in the basement?",
+     "type": "find",
+     "o": [
+      "It floods",
+      "It catches fire",
+      "A raccoon moves in",
+      "It's where they find treasure"
+     ],
+     "a": 0,
+     "why": "Rodrick sleeps through it, then has to move into Greg's room."
+    },
+    {
+     "q": "What does 'cabin fever' mean?",
+     "type": "word",
+     "o": [
+      "Feeling crazy from being stuck inside too long",
+      "A real sickness",
+      "Being hot",
+      "Loving cabins"
+     ],
+     "a": 0,
+     "why": "Being cooped up with your family!"
+    },
+    {
+     "q": "How does Greg feel about being stuck at Christmas with family?",
+     "type": "infer",
+     "o": [
+      "Fed up and bored",
+      "Delighted",
+      "Scared of ghosts",
+      "Relaxed"
+     ],
+     "a": 0,
+     "why": "There's nowhere to escape!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg plays Net Kritterz",
+    "Greg gets in trouble at school",
+    "The blizzard hits",
+    "The basement floods"
+   ],
+   "why": "Game, trouble, blizzard, flood."
+  },
+  {
+   "q": "What time of year is it?",
+   "type": "find",
+   "o": [
+    "Christmas",
+    "Summer",
+    "Easter",
+    "Halloween"
+   ],
+   "a": 0,
+   "why": "It's winter and the holidays."
+  },
+  {
+   "q": "Which word describes Greg's worry about the police?",
+   "type": "infer",
+   "o": [
+    "Paranoid",
+    "Calm",
+    "Proud",
+    "Happy"
+   ],
+   "a": 0,
+   "why": "He's sure he'll be arrested any second!"
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

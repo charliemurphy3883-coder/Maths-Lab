@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-4",
+ "title": "Dog Days",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#e0a21b",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Summer begins",
+   "upTo": "the part where Greg and Rowley start a lawn business",
+   "qs": [
+    {
+     "q": "How does Greg want to spend summer?",
+     "type": "find",
+     "o": [
+      "Inside playing video games",
+      "At the beach",
+      "At camp",
+      "Playing sport"
+     ],
+     "a": 0,
+     "why": "He's an 'indoor person'."
+    },
+    {
+     "q": "Where do Greg and Rowley spend early summer?",
+     "type": "find",
+     "o": [
+      "Rowley's family's country club",
+      "The library",
+      "Gramma's",
+      "A water park"
+     ],
+     "a": 0,
+     "why": "They lounge at the club pool."
+    },
+    {
+     "q": "How much do the smoothies cost?",
+     "type": "find",
+     "o": [
+      "$83",
+      "$5",
+      "$200",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "Greg thought they were free!"
+    },
+    {
+     "q": "Why do they start a lawn business?",
+     "type": "infer",
+     "o": [
+      "To pay back the smoothie bill",
+      "To get famous",
+      "Because Dad asked",
+      "To buy a dog"
+     ],
+     "a": 0,
+     "why": "Mom and Mr Jefferson make them earn the money."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Sweetie",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "How does the lawn business go?",
+     "type": "find",
+     "o": [
+      "Badly, because neither has used a mower",
+      "They get rich",
+      "They win an award",
+      "It rains all summer"
+     ],
+     "a": 0,
+     "why": "V.I.P. Lawn Care Service is a disaster."
+    },
+    {
+     "q": "Why does Dad get a dog?",
+     "type": "find",
+     "o": [
+      "He's upset after learning what happened to his childhood dog",
+      "Greg begs him",
+      "Manny wins it",
+      "The neighbours give it away"
+     ],
+     "a": 0,
+     "why": "Grandpa admits the truth about Dad's old dog."
+    },
+    {
+     "q": "What is the dog called?",
+     "type": "find",
+     "o": [
+      "Sweetie",
+      "Sweaty",
+      "Rex",
+      "Buddy"
+     ],
+     "a": 0,
+     "why": "Mom names him Sweetie. Rodrick thinks it's 'Sweaty'!"
+    },
+    {
+     "q": "What happens to Sweetie in the end?",
+     "type": "find",
+     "o": [
+      "He goes to live with Gramma",
+      "He runs away",
+      "He stays with Greg",
+      "He becomes a police dog"
+     ],
+     "a": 0,
+     "why": "Gramma takes him and spoils him."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg goes to the country club",
+    "They rack up a smoothie bill",
+    "The lawn business fails",
+    "Dad gets Sweetie"
+   ],
+   "why": "Club, bill, lawn, dog."
+  },
+  {
+   "q": "What does 'dog days' mean?",
+   "type": "word",
+   "o": [
+    "The hottest, laziest days of summer",
+    "Days at a dog show",
+    "Rainy days",
+    "School days"
+   ],
+   "a": 0,
+   "why": "It's an old saying for long summer days."
+  },
+  {
+   "q": "How do Greg and Dad get along in this book?",
+   "type": "infer",
+   "o": [
+    "They clash but grow closer by the end",
+    "They're best friends all summer",
+    "They never speak",
+    "Dad moves out"
+   ],
+   "a": 0,
+   "why": "They share a few good moments."
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

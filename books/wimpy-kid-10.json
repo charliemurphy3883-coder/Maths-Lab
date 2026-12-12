@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-10",
+ "title": "Old School",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#2b2b2b",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Grandpa moves in",
+   "upTo": "the part about the electronics-free weekend",
+   "qs": [
+    {
+     "q": "Who moves in with the Heffleys?",
+     "type": "find",
+     "o": [
+      "Grandpa",
+      "Uncle Gary",
+      "Gramma",
+      "Rowley"
+     ],
+     "a": 0,
+     "why": "His retirement home rent went up."
+    },
+    {
+     "q": "Whose room does Grandpa take?",
+     "type": "find",
+     "o": [
+      "Greg's",
+      "Rodrick's",
+      "Manny's",
+      "Mom's"
+     ],
+     "a": 0,
+     "why": "Greg has to share with Manny!"
+    },
+    {
+     "q": "What does Mom want the town to do?",
+     "type": "find",
+     "o": [
+      "Switch off electronics for a weekend",
+      "Paint the school",
+      "Plant trees",
+      "Have a party"
+     ],
+     "a": 0,
+     "why": "She thinks life was better in the old days."
+    },
+    {
+     "q": "What is Hardscrabble Farms?",
+     "type": "find",
+     "o": [
+      "A tough, old-fashioned school camp",
+      "A theme park",
+      "A pet shop",
+      "A restaurant"
+     ],
+     "a": 0,
+     "why": "Greg doesn't want to go!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Hardscrabble Farms",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why does Greg decide to go on the trip after all?",
+     "type": "find",
+     "o": [
+      "He wrecked the car and wants to avoid Dad",
+      "His friends beg him",
+      "He wins a prize",
+      "Mom forces him"
+     ],
+     "a": 0,
+     "why": "He'd rather be away when Dad finds out."
+    },
+    {
+     "q": "What helps Greg survive camp?",
+     "type": "find",
+     "o": [
+      "Grandpa's old survival book",
+      "Rowley's tablet",
+      "A map",
+      "A guide dog"
+     ],
+     "a": 0,
+     "why": "He even starts a fire with it."
+    },
+    {
+     "q": "Who does Greg find at camp?",
+     "type": "find",
+     "o": [
+      "His dad, who's there as a helper",
+      "Rodrick",
+      "Grandpa",
+      "Gramma"
+     ],
+     "a": 0,
+     "why": "Dad went to Hardscrabble when he was a kid too!"
+    },
+    {
+     "q": "What is the book's theme?",
+     "type": "purpose",
+     "o": [
+      "Old ways vs new ways",
+      "Sport",
+      "Space travel",
+      "Pets"
+     ],
+     "a": 0,
+     "why": "Old-fashioned life vs screens."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Grandpa moves in",
+    "Mom plans no-electronics weekend",
+    "Greg crashes the car",
+    "Greg goes to Hardscrabble Farms"
+   ],
+   "why": "Grandpa, unplugged, car, camp."
+  },
+  {
+   "q": "What does 'old school' mean?",
+   "type": "word",
+   "o": [
+    "Old-fashioned",
+    "A school that's old",
+    "Grandpa's school only",
+    "Very cool"
+   ],
+   "a": 0,
+   "why": "The old way of doing things."
+  },
+  {
+   "q": "How does Greg feel about having no screens?",
+   "type": "infer",
+   "o": [
+    "Grumpy",
+    "Thrilled",
+    "Calm",
+    "Proud"
+   ],
+   "a": 0,
+   "why": "He loves video games!"
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

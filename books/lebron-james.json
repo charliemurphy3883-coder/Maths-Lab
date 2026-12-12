@@ -1,0 +1,167 @@
+{
+ "id": "lebron-james",
+ "title": "LeBron James",
+ "author": "Sports Heroes",
+ "series": "Sport",
+ "color": "#552583",
+ "icon": "🏀",
+ "sections": [
+  {
+   "label": "Part 1: Akron kid",
+   "upTo": "the part where LeBron joins the NBA",
+   "qs": [
+    {
+     "q": "Where did LeBron grow up?",
+     "type": "find",
+     "o": [
+      "Akron, Ohio",
+      "Los Angeles",
+      "Miami",
+      "New York"
+     ],
+     "a": 0,
+     "why": "He grew up in Akron with his mum, Gloria."
+    },
+    {
+     "q": "Who raised LeBron?",
+     "type": "find",
+     "o": [
+      "His mum, Gloria",
+      "His grandpa",
+      "His coach",
+      "His uncle"
+     ],
+     "a": 0,
+     "why": "She had him when she was very young."
+    },
+    {
+     "q": "What was hard about LeBron's childhood?",
+     "type": "infer",
+     "o": [
+      "They moved a lot and didn't have much money",
+      "He hated sport",
+      "He lived in a castle",
+      "He had no friends ever"
+     ],
+     "a": 0,
+     "why": "Basketball gave him a team and a family."
+    },
+    {
+     "q": "Which team picked LeBron first in the 2003 draft?",
+     "type": "find",
+     "o": [
+      "Cleveland Cavaliers",
+      "LA Lakers",
+      "Miami Heat",
+      "Chicago Bulls"
+     ],
+     "a": 0,
+     "why": "His home-state team chose him straight from high school."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Champion",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which team did LeBron join in 2010 and win titles with?",
+     "type": "find",
+     "o": [
+      "Miami Heat",
+      "Boston Celtics",
+      "Golden State Warriors",
+      "Toronto Raptors"
+     ],
+     "a": 0,
+     "why": "He won two championships there."
+    },
+    {
+     "q": "Why was the 2016 title with Cleveland so special?",
+     "type": "infer",
+     "o": [
+      "He brought a title home, coming back from 3–1 down",
+      "It was his first game",
+      "It was in Miami",
+      "He didn't play"
+     ],
+     "a": 0,
+     "why": "Cleveland hadn't won a big title in decades."
+    },
+    {
+     "q": "What record did LeBron break in 2023?",
+     "type": "find",
+     "o": [
+      "The NBA's all-time points record",
+      "Fastest runner",
+      "Tallest player",
+      "Most games missed"
+     ],
+     "a": 0,
+     "why": "He passed Kareem Abdul-Jabbar."
+    },
+    {
+     "q": "What school did LeBron help open for kids?",
+     "type": "find",
+     "o": [
+      "The I PROMISE School",
+      "A basketball academy only",
+      "A university",
+      "A cooking school"
+     ],
+     "a": 0,
+     "why": "It helps kids in Akron."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Grows up in Akron",
+    "Drafted by Cleveland",
+    "Wins titles with Miami",
+    "Breaks the scoring record"
+   ],
+   "why": "Akron, Cleveland, Miami, record."
+  },
+  {
+   "q": "What is LeBron's nickname?",
+   "type": "find",
+   "o": [
+    "King James",
+    "CR7",
+    "Chef Curry",
+    "The Flea"
+   ],
+   "a": 0,
+   "why": "He's basketball royalty!"
+  },
+  {
+   "q": "How does LeBron help others?",
+   "type": "infer",
+   "o": [
+    "He gives back to his home town",
+    "He doesn't",
+    "Only through TV",
+    "By selling shoes"
+   ],
+   "a": 0,
+   "why": "His school helps kids like he once was."
+  },
+  {
+   "q": "What kind of book is this?",
+   "type": "structure",
+   "o": [
+    "A biography",
+    "A comic",
+    "A poem",
+    "A novel"
+   ],
+   "a": 0,
+   "why": "It's his true story."
+  }
+ ]
+}

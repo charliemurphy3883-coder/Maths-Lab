@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-9",
+ "title": "The Long Haul",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#f07a1f",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: On the road",
+   "upTo": "the part where they win the pig",
+   "qs": [
+    {
+     "q": "What kind of holiday is this?",
+     "type": "find",
+     "o": [
+      "A family road trip",
+      "A cruise",
+      "A plane trip to Spain",
+      "A camping trip in the snow"
+     ],
+     "a": 0,
+     "why": "They're stuck in the car together."
+    },
+    {
+     "q": "What does Manny win at the fair?",
+     "type": "find",
+     "o": [
+      "A piglet",
+      "A goldfish",
+      "A teddy",
+      "A bike"
+     ],
+     "a": 0,
+     "why": "The pig causes lots of trouble!"
+    },
+    {
+     "q": "Who are the Beardos?",
+     "type": "find",
+     "o": [
+      "A family Greg annoys who keep turning up",
+      "Greg's cousins",
+      "Rodrick's band",
+      "The hotel owners"
+     ],
+     "a": 0,
+     "why": "Mr Beardo is not happy with Greg."
+    },
+    {
+     "q": "Why does Rodrick drive over the bridge?",
+     "type": "find",
+     "o": [
+      "Dad can't drive over bridges across water",
+      "Rodrick asks to",
+      "Mom is tired",
+      "Dad is asleep"
+     ],
+     "a": 0,
+     "why": "Then Rodrick bumps another car!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Disasters",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Where do they go while the van is fixed?",
+     "type": "find",
+     "o": [
+      "A water park",
+      "A museum",
+      "The beach",
+      "A cinema"
+     ],
+     "a": 0,
+     "why": "They spend hours at a water park."
+    },
+    {
+     "q": "What goes wrong with the locker?",
+     "type": "find",
+     "o": [
+      "Greg mixes up the number, 292 not 929",
+      "It's empty",
+      "Someone steals it",
+      "It's locked forever"
+     ],
+     "a": 0,
+     "why": "Greg read the key upside down!"
+    },
+    {
+     "q": "Which of these causes problems on the trip?",
+     "type": "find",
+     "o": [
+      "Crazed seagulls",
+      "Penguins",
+      "A shark",
+      "A volcano"
+     ],
+     "a": 0,
+     "why": "Seagulls attack the car!"
+    },
+    {
+     "q": "What does the book show about family trips?",
+     "type": "purpose",
+     "o": [
+      "Even when everything goes wrong, you make memories",
+      "They're always perfect",
+      "Never take a pig",
+      "Planes are better"
+     ],
+     "a": 0,
+     "why": "It's a disaster, but it's an adventure."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "The family sets off",
+    "Manny wins a pig",
+    "The van has a crash",
+    "They lose their stuff at the water park"
+   ],
+   "why": "Setting off, pig, crash, water park."
+  },
+  {
+   "q": "Who wanted this 'authentic' road trip?",
+   "type": "find",
+   "o": [
+    "Mom",
+    "Greg",
+    "Rodrick",
+    "Dad"
+   ],
+   "a": 0,
+   "why": "Mom wanted family time without screens."
+  },
+  {
+   "q": "Which word describes the trip?",
+   "type": "infer",
+   "o": [
+    "Chaotic",
+    "Relaxing",
+    "Fancy",
+    "Quiet"
+   ],
+   "a": 0,
+   "why": "It's chaos!"
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-5",
+ "title": "The Ugly Truth",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#6a3d9a",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Without Rowley",
+   "upTo": "the part about the school lock-in",
+   "qs": [
+    {
+     "q": "What's different about Greg and Rowley at the start?",
+     "type": "find",
+     "o": [
+      "They're not friends any more",
+      "They're in different schools",
+      "Rowley moved away",
+      "They're cousins now"
+     ],
+     "a": 0,
+     "why": "They fell out over the summer."
+    },
+    {
+     "q": "What is a lock-in?",
+     "type": "word",
+     "o": [
+      "A school sleepover overnight",
+      "Being stuck in a lift",
+      "A prison",
+      "A game"
+     ],
+     "a": 0,
+     "why": "Kids stay at school all night."
+    },
+    {
+     "q": "What goes wrong at the lock-in?",
+     "type": "find",
+     "o": [
+      "Parents come because they can't reach their kids, leaving Greg and Rowley behind",
+      "It catches fire",
+      "Nobody comes",
+      "It's cancelled"
+     ],
+     "a": 0,
+     "why": "Mr Tanner took the phones, so parents panic."
+    },
+    {
+     "q": "What is the book's big theme?",
+     "type": "purpose",
+     "o": [
+      "Growing up isn't as simple as Greg thinks",
+      "Pets",
+      "Sport",
+      "Space"
+     ],
+     "a": 0,
+     "why": "Greg learns some 'ugly truths' about getting older."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Uncle Gary's wedding",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why can't Greg go to Jordan Jury's party?",
+     "type": "find",
+     "o": [
+      "It's the same day as Uncle Gary's wedding",
+      "He's sick",
+      "He's grounded",
+      "He wasn't invited"
+     ],
+     "a": 0,
+     "why": "Greg finally gets invited, but the wedding clashes!"
+    },
+    {
+     "q": "Which wedding is it for Uncle Gary?",
+     "type": "find",
+     "o": [
+      "His fourth",
+      "His first",
+      "His second",
+      "His tenth"
+     ],
+     "a": 0,
+     "why": "Uncle Gary has been married a few times!"
+    },
+    {
+     "q": "What does Greg worry about at the wedding?",
+     "type": "find",
+     "o": [
+      "Being asked to read aloud from the Bible",
+      "Dancing",
+      "Eating fish",
+      "Losing the rings"
+     ],
+     "a": 0,
+     "why": "Grown-ups think it's cute when kids mispronounce words."
+    },
+    {
+     "q": "How does the book end for Greg and Rowley?",
+     "type": "find",
+     "o": [
+      "They become friends again",
+      "They stay enemies",
+      "Rowley moves",
+      "They both go to the party"
+     ],
+     "a": 0,
+     "why": "They make up at last."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg and Rowley aren't friends",
+    "The school lock-in",
+    "Uncle Gary's wedding",
+    "Greg and Rowley make up"
+   ],
+   "why": "Fight, lock-in, wedding, make-up."
+  },
+  {
+   "q": "What is the 'ugly truth' Greg finds out?",
+   "type": "infer",
+   "o": [
+    "Growing up comes with responsibilities",
+    "Rowley is a spy",
+    "School is closing",
+    "He's adopted"
+   ],
+   "a": 0,
+   "why": "Getting older isn't all fun."
+  },
+  {
+   "q": "Who is Uncle Gary?",
+   "type": "find",
+   "o": [
+    "Dad's brother who rushes into relationships",
+    "Mom's dad",
+    "A teacher",
+    "Rodrick's friend"
+   ],
+   "a": 0,
+   "why": "He's fun but not very sensible."
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

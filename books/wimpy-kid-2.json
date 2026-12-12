@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-2",
+ "title": "Rodrick Rules",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#2a5ea8",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: The secret",
+   "upTo": "the part where the parents find out about the party",
+   "qs": [
+    {
+     "q": "What does Rodrick know about Greg?",
+     "type": "find",
+     "o": [
+      "An embarrassing secret from the summer",
+      "Where Greg hides money",
+      "Greg's diary password",
+      "That Greg broke a window"
+     ],
+     "a": 0,
+     "why": "Rodrick knows Greg's secret and uses it against him."
+    },
+    {
+     "q": "What is Rodrick's band called?",
+     "type": "find",
+     "o": [
+      "Löded Diper",
+      "Zoo-Wee Mama",
+      "The Cheese Touch",
+      "Heffley Rock"
+     ],
+     "a": 0,
+     "why": "Rodrick's band is Löded Diper."
+    },
+    {
+     "q": "What happens when the parents go away?",
+     "type": "find",
+     "o": [
+      "Rodrick throws a party",
+      "Greg throws a party",
+      "They go to Gramma's",
+      "The house floods"
+     ],
+     "a": 0,
+     "why": "Rodrick has a big party, and Greg is locked in the basement."
+    },
+    {
+     "q": "How do Mom and Dad find out about the party?",
+     "type": "find",
+     "o": [
+      "A photo on Mom's camera",
+      "A neighbour tells them",
+      "Greg tells them",
+      "Rodrick confesses"
+     ],
+     "a": 0,
+     "why": "A party guest took a picture with Mom's camera!"
+    }
+   ]
+  },
+  {
+   "label": "Part 2: The talent show",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Who does Greg have to do the talent show with?",
+     "type": "find",
+     "o": [
+      "A first-grader, Scotty Douglas",
+      "Rowley",
+      "Rodrick",
+      "Manny"
+     ],
+     "a": 0,
+     "why": "He takes Rowley's place after Rowley gets hurt."
+    },
+    {
+     "q": "Why does Rodrick want to be in the talent show?",
+     "type": "infer",
+     "o": [
+      "He wants record companies to notice his band",
+      "He wants to win money",
+      "Mom made him",
+      "To embarrass Greg"
+     ],
+     "a": 0,
+     "why": "He hopes the video makes Löded Diper famous."
+    },
+    {
+     "q": "What goes wrong with the video?",
+     "type": "find",
+     "o": [
+      "Mom talks the whole time",
+      "The camera breaks",
+      "Rodrick forgets the words",
+      "The power goes out"
+     ],
+     "a": 0,
+     "why": "You can hear Mom talking over everything."
+    },
+    {
+     "q": "What happens to Greg's secret at the end?",
+     "type": "find",
+     "o": [
+      "Rodrick spills it, but the story gets mixed up",
+      "It stays safe",
+      "Greg tells everyone himself",
+      "Mom finds out"
+     ],
+     "a": 0,
+     "why": "The secret is about the women's bathroom at Leisure Towers."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Rodrick has a party",
+    "The parents find the photo",
+    "The talent show",
+    "Rodrick tells Greg's secret"
+   ],
+   "why": "Party, photo, show, secret."
+  },
+  {
+   "q": "How do Greg and Rodrick get along?",
+   "type": "infer",
+   "o": [
+    "They're always fighting but sometimes team up",
+    "They're best friends",
+    "They never talk",
+    "They hate each other forever"
+   ],
+   "a": 0,
+   "why": "Brothers can be like that!"
+  },
+  {
+   "q": "Where did Greg's embarrassing secret happen?",
+   "type": "find",
+   "o": [
+    "Leisure Towers, Grandpa's retirement home",
+    "At school",
+    "At the pool",
+    "At a party"
+   ],
+   "a": 0,
+   "why": "He hid in the ladies' bathroom there."
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

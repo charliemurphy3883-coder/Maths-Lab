@@ -1,0 +1,167 @@
+{
+ "id": "wimpy-kid-3",
+ "title": "The Last Straw",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#3d8c40",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: New Year",
+   "upTo": "the part where Dad decides on military school",
+   "qs": [
+    {
+     "q": "What is Greg's New Year's plan?",
+     "type": "find",
+     "o": [
+      "To help his family keep their resolutions",
+      "To get fit",
+      "To read 100 books",
+      "To be nicer to Rodrick"
+     ],
+     "a": 0,
+     "why": "He'd rather fix everyone else!"
+    },
+    {
+     "q": "Who is Holly Hills?",
+     "type": "find",
+     "o": [
+      "A girl Greg has a crush on",
+      "Greg's teacher",
+      "Rowley's sister",
+      "A new neighbour"
+     ],
+     "a": 0,
+     "why": "Greg really wants to impress her."
+    },
+    {
+     "q": "Who is Lenwood Heath?",
+     "type": "find",
+     "o": [
+      "A troublemaker who changed after military school",
+      "Greg's cousin",
+      "A footballer",
+      "Rodrick's bandmate"
+     ],
+     "a": 0,
+     "why": "Dad sees how Lenwood turned out and gets an idea..."
+    },
+    {
+     "q": "What is Spag Union?",
+     "type": "word",
+     "o": [
+      "A military school",
+      "A spaghetti restaurant",
+      "A football team",
+      "A shop"
+     ],
+     "a": 0,
+     "why": "Dad threatens to send Greg there."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Trying to toughen up",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why does Dad want to send Greg to military school?",
+     "type": "infer",
+     "o": [
+      "He thinks Greg needs to be tougher and work harder",
+      "Greg asked to go",
+      "Greg failed school",
+      "To save money"
+     ],
+     "a": 0,
+     "why": "Dad wants a sportier, tougher son."
+    },
+    {
+     "q": "What does Greg join to try to impress his dad?",
+     "type": "find",
+     "o": [
+      "The Scouts",
+      "The football team",
+      "A band",
+      "The chess club"
+     ],
+     "a": 0,
+     "why": "It also gets him out of soccer."
+    },
+    {
+     "q": "What happens when Greg finally tries to talk to Holly?",
+     "type": "find",
+     "o": [
+      "She mixes him up with Fregley",
+      "She asks him to the dance",
+      "She ignores him",
+      "She laughs at his joke"
+     ],
+     "a": 0,
+     "why": "Not what Greg hoped!"
+    },
+    {
+     "q": "Why does Dad change his mind about Spag Union?",
+     "type": "find",
+     "o": [
+      "Greg saves him from embarrassment at a party",
+      "Mom says no",
+      "Greg gets good grades",
+      "It's full"
+     ],
+     "a": 0,
+     "why": "Greg thinks it's because he helped Dad out."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "New Year's resolutions",
+    "Dad meets Lenwood Heath",
+    "Greg tries to impress Holly",
+    "Dad changes his mind about Spag Union"
+   ],
+   "why": "Resolutions, Lenwood, Holly, change of mind."
+  },
+  {
+   "q": "What does 'the last straw' mean?",
+   "type": "word",
+   "o": [
+    "The final thing that makes someone lose patience",
+    "A drinking straw",
+    "The end of summer",
+    "Winning a prize"
+   ],
+   "a": 0,
+   "why": "Dad is nearly out of patience with Greg."
+  },
+  {
+   "q": "How does Greg feel about Spag Union?",
+   "type": "infer",
+   "o": [
+    "Terrified",
+    "Excited",
+    "Bored",
+    "Proud"
+   ],
+   "a": 0,
+   "why": "He'd hate to go!"
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

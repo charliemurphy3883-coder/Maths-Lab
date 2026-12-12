@@ -1,0 +1,155 @@
+{
+ "id": "wimpy-kid-13",
+ "title": "The Meltdown",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#3b3fbf",
+ "icon": "📓",
+ "sections": [
+  {
+   "label": "Part 1: Snow day",
+   "upTo": "the part where Greg and Rowley build a snow fort",
+   "qs": [
+    {
+     "q": "What shuts the school?",
+     "type": "find",
+     "o": [
+      "Snow",
+      "A flood",
+      "A fire",
+      "Holidays"
+     ],
+     "a": 0,
+     "why": "Snow day!"
+    },
+    {
+     "q": "Who are the Mingo Kids?",
+     "type": "find",
+     "o": [
+      "A wild group of kids who live in the woods",
+      "A band",
+      "Greg's cousins",
+      "The safety patrol"
+     ],
+     "a": 0,
+     "why": "Greg and Rowley wander into their camp by mistake."
+    },
+    {
+     "q": "Who rescues Greg and Rowley in the woods?",
+     "type": "find",
+     "o": [
+      "Greg's dad",
+      "Rodrick",
+      "The police",
+      "Rowley's mum"
+     ],
+     "a": 0,
+     "why": "They get lost and Dad finds them."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Snowball war",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "What starts the big snowball fight?",
+     "type": "find",
+     "o": [
+      "Greg and Rowley's snow fort",
+      "A fight at school",
+      "Rodrick throwing ice",
+      "A TV show"
+     ],
+     "a": 0,
+     "why": "Everyone wants a fort!"
+    },
+    {
+     "q": "Who fights against whom?",
+     "type": "find",
+     "o": [
+      "Upper Surrey Street vs Lower Surrey Street",
+      "Boys vs girls",
+      "Teachers vs kids",
+      "Greg vs Rowley"
+     ],
+     "a": 0,
+     "why": "Neighbour vs neighbour!"
+    },
+    {
+     "q": "What finally ends the fight?",
+     "type": "find",
+     "o": [
+      "A snowplough drives through",
+      "The snow melts",
+      "Parents call everyone in",
+      "Greg surrenders"
+     ],
+     "a": 0,
+     "why": "Everyone agrees to stop."
+    },
+    {
+     "q": "Why does the author call this a 'war book'?",
+     "type": "infer",
+     "o": [
+      "It has battles, forts, spies and alliances",
+      "It's about real war",
+      "It's about soldiers",
+      "It's about history"
+     ],
+     "a": 0,
+     "why": "It's a snowball war!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Snow shuts school",
+    "Greg and Rowley meet the Mingo Kids",
+    "They build a snow fort",
+    "A snowplough ends the war"
+   ],
+   "why": "Snow, Mingo Kids, fort, snowplough."
+  },
+  {
+   "q": "What does 'meltdown' mean here?",
+   "type": "word",
+   "o": [
+    "Everything going crazy",
+    "Snow melting only",
+    "A broken freezer",
+    "A party"
+   ],
+   "a": 0,
+   "why": "The street goes wild."
+  },
+  {
+   "q": "How does Greg feel at the end?",
+   "type": "infer",
+   "o": [
+    "Glad he survived",
+    "Sad it's over",
+    "Angry at Rowley",
+    "Bored"
+   ],
+   "a": 0,
+   "why": "Phew!"
+  },
+  {
+   "q": "Who is telling the story?",
+   "type": "structure",
+   "o": [
+    "Greg, in his diary (he calls it a journal!)",
+    "Rowley",
+    "Mom",
+    "Rodrick"
+   ],
+   "a": 0,
+   "why": "Greg writes it all down, so we only hear his side."
+  }
+ ]
+}

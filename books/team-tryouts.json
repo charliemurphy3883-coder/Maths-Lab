@@ -1,0 +1,143 @@
+{
+ "id": "team-tryouts",
+ "title": "Team Tryouts!",
+ "author": "Matthew Dellavedova",
+ "series": "Sport",
+ "color": "#2e9e4f",
+ "icon": "🏀",
+ "sections": [
+  {
+   "label": "Part 1: Tryouts are coming",
+   "upTo": "the part about the tryouts",
+   "qs": [
+    {
+     "q": "Which sport is Delly mad about?",
+     "type": "find",
+     "o": [
+      "Basketball",
+      "Cricket",
+      "Swimming",
+      "Golf"
+     ],
+     "a": 0,
+     "why": "He plays footy and tennis too, but loves basketball most."
+    },
+    {
+     "q": "What is Delly trying out for?",
+     "type": "find",
+     "o": [
+      "A new local basketball team",
+      "The Olympics",
+      "A footy team",
+      "A school play"
+     ],
+     "a": 0,
+     "why": "He and his mates want to make the cut."
+    },
+    {
+     "q": "What problem does Delly have?",
+     "type": "infer",
+     "o": [
+      "He's busy with footy, tennis and school, so it's hard to find practice time",
+      "He has no friends",
+      "He hates sport",
+      "He has no shoes"
+     ],
+     "a": 0,
+     "why": "He has to juggle a lot!"
+    },
+    {
+     "q": "Who wrote this book?",
+     "type": "find",
+     "o": [
+      "Matthew Dellavedova, a real NBA champion from Australia",
+      "Andy Griffiths",
+      "Roald Dahl",
+      "Jeff Kinney"
+     ],
+     "a": 0,
+     "why": "It's based on his own childhood in Maryborough, Victoria."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Teamwork",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "How does Delly help his friend Mick?",
+     "type": "find",
+     "o": [
+      "He comes up with creative ways to help him learn skills",
+      "He plays for him",
+      "He gives up",
+      "He tells the coach"
+     ],
+     "a": 0,
+     "why": "Mick nearly gives up, but Delly helps."
+    },
+    {
+     "q": "Which word best describes Delly?",
+     "type": "infer",
+     "o": [
+      "Determined",
+      "Lazy",
+      "Mean",
+      "Scared"
+     ],
+     "a": 0,
+     "why": "He's 'as daring as he is determined'."
+    },
+    {
+     "q": "What does the book teach about being a good teammate?",
+     "type": "purpose",
+     "o": [
+      "Help your mates improve",
+      "Only care about yourself",
+      "Never pass",
+      "Quit if it's hard"
+     ],
+     "a": 0,
+     "why": "Good teammates lift each other up."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Tryouts are announced",
+    "Delly juggles sport and school",
+    "Mick wants to give up",
+    "Delly helps Mick learn"
+   ],
+   "why": "Announced, juggling, Mick struggles, Delly helps."
+  },
+  {
+   "q": "Why is this story extra special?",
+   "type": "infer",
+   "o": [
+    "It's based on a real Aussie NBA champion's childhood",
+    "It's about aliens",
+    "It has no pictures",
+    "It's set in space"
+   ],
+   "a": 0,
+   "why": "Delly played for the Cavaliers and Australia!"
+  },
+  {
+   "q": "What does 'make the cut' mean?",
+   "type": "word",
+   "o": [
+    "Get picked for the team",
+    "Get a haircut",
+    "Cut paper",
+    "Lose a game"
+   ],
+   "a": 0,
+   "why": "Not everyone gets chosen at tryouts."
+  }
+ ]
+}

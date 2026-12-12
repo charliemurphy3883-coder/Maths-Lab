@@ -1,0 +1,167 @@
+{
+ "id": "cristiano-ronaldo",
+ "title": "Cristiano Ronaldo",
+ "author": "George Maudsley",
+ "series": "Sport",
+ "color": "#e5b318",
+ "icon": "⚽",
+ "sections": [
+  {
+   "label": "Part 1: Growing up in Madeira",
+   "upTo": "the part where Ronaldo leaves home for Lisbon",
+   "qs": [
+    {
+     "q": "Where was Cristiano Ronaldo born?",
+     "type": "find",
+     "o": [
+      "Madeira, an island of Portugal",
+      "Lisbon",
+      "Madrid",
+      "Brazil"
+     ],
+     "a": 0,
+     "why": "He grew up in Funchal on Madeira."
+    },
+    {
+     "q": "Which big club did Ronaldo join as a young boy, far from home?",
+     "type": "find",
+     "o": [
+      "Sporting Lisbon",
+      "Real Madrid",
+      "Barcelona",
+      "Manchester United"
+     ],
+     "a": 0,
+     "why": "He moved to Lisbon at about 12."
+    },
+    {
+     "q": "What health problem did teenage Ronaldo have?",
+     "type": "find",
+     "o": [
+      "A racing heart that needed surgery",
+      "A broken leg",
+      "Bad eyesight",
+      "Asthma"
+     ],
+     "a": 0,
+     "why": "He had an operation and was soon back playing."
+    },
+    {
+     "q": "Why was leaving home hard?",
+     "type": "infer",
+     "o": [
+      "He was very young and missed his family",
+      "He didn't like football",
+      "He was sick",
+      "He was famous"
+     ],
+     "a": 0,
+     "why": "He sometimes cried from homesickness."
+    }
+   ]
+  },
+  {
+   "label": "Part 2: Superstar",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which English club signed Ronaldo in 2003?",
+     "type": "find",
+     "o": [
+      "Manchester United",
+      "Liverpool",
+      "Chelsea",
+      "Arsenal"
+     ],
+     "a": 0,
+     "why": "He was a teenager and wore the number 7."
+    },
+    {
+     "q": "Which Spanish club did he join in 2009?",
+     "type": "find",
+     "o": [
+      "Real Madrid",
+      "Barcelona",
+      "Atlético Madrid",
+      "Valencia"
+     ],
+     "a": 0,
+     "why": "He became Real Madrid's all-time top scorer."
+    },
+    {
+     "q": "What did Ronaldo win with Portugal in 2016?",
+     "type": "find",
+     "o": [
+      "The European Championship (Euro 2016)",
+      "The World Cup",
+      "The Olympics",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "Portugal's first major trophy."
+    },
+    {
+     "q": "What is Ronaldo famous for besides skill?",
+     "type": "infer",
+     "o": [
+      "Very hard work and fitness",
+      "Being lazy",
+      "Being shy",
+      "Hating training"
+     ],
+     "a": 0,
+     "why": "He trains harder than almost anyone."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Born in Madeira",
+    "Moves to Sporting Lisbon",
+    "Joins Manchester United",
+    "Wins Euro 2016"
+   ],
+   "why": "Madeira, Lisbon, Manchester, Euro."
+  },
+  {
+   "q": "What is Ronaldo's famous nickname?",
+   "type": "find",
+   "o": [
+    "CR7",
+    "La Pulga",
+    "King James",
+    "The Flea"
+   ],
+   "a": 0,
+   "why": "His initials and shirt number."
+  },
+  {
+   "q": "What kind of book is this?",
+   "type": "structure",
+   "o": [
+    "A biography of a real person",
+    "A made-up story",
+    "A poem",
+    "A rule book"
+   ],
+   "a": 0,
+   "why": "It tells his true life story."
+  },
+  {
+   "q": "Which word best describes Ronaldo?",
+   "type": "infer",
+   "o": [
+    "Determined",
+    "Lazy",
+    "Unlucky",
+    "Quiet"
+   ],
+   "a": 0,
+   "why": "He never stops chasing goals."
+  }
+ ]
+}
