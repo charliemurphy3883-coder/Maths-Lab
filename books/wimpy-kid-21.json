@@ -1,0 +1,131 @@
+{
+ "id": "wimpy-kid-21",
+ "title": "Fight or Flight",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#8a4b1d",
+ "icon": "🥊",
+ "sections": [
+  {
+   "label": "Part 1: The binder",
+   "upTo": "the part where the binder falls into the wrong hands",
+   "qs": [
+    {
+     "q": "Greg writes a secret binder of notes about the school's bullies. Why?",
+     "type": "infer",
+     "o": [
+      "To work out how to survive them",
+      "To report them to teachers",
+      "To become a bully",
+      "For a school project"
+     ],
+     "a": 0,
+     "why": "A survival guide."
+    },
+    {
+     "q": "Mom bans fighting video games after playing one with Greg. What does this suggest?",
+     "type": "infer",
+     "o": [
+      "She worries about violence and its effect on him",
+      "She lost the game",
+      "She hates technology",
+      "She wants the TV"
+     ],
+     "a": 0,
+     "why": "A link to the 'fight' theme."
+    },
+    {
+     "q": "Why is 'Fight or Flight' a good title for a book about bullying?",
+     "type": "analyse",
+     "o": [
+      "It's the body's natural choice when threatened: stand up or run",
+      "It's about planes",
+      "It's about boxing only",
+      "It's about birds"
+     ],
+     "a": 0,
+     "why": "A real science phrase used cleverly.",
+     "y6": true
+    }
+   ],
+   "predict": {
+    "q": "Greg's secret binder is out. What do you think will happen?",
+    "o": [
+     "The bullies will come after him",
+     "Nobody will care",
+     "He'll become popular",
+     "Rowley will be blamed"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Under pressure",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Rowley takes karate. How might this help or complicate things?",
+     "type": "infer",
+     "o": [
+      "It gives Greg someone in his corner, but fighting isn't a simple answer",
+      "It solves everything",
+      "It makes Rowley a bully",
+      "It's irrelevant"
+     ],
+     "a": 0,
+     "why": "Unexpected complications."
+    },
+    {
+     "q": "Greg becomes a target because of something he wrote. What does this teach about writing about others?",
+     "type": "analyse",
+     "o": [
+      "Words can have big consequences if the wrong person reads them",
+      "Never write anything",
+      "Binders are dangerous",
+      "Bullies can't read"
+     ],
+     "a": 0,
+     "why": "A real-life lesson.",
+     "y6": true
+    },
+    {
+     "q": "What is the book mostly about?",
+     "type": "purpose",
+     "o": [
+      "Dealing with bullies and standing up for yourself",
+      "Karate lessons",
+      "Video games",
+      "School sport"
+     ],
+     "a": 0,
+     "why": "Finding courage."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg writes notes about bullies",
+    "The binder falls into the wrong hands",
+    "Greg becomes a target",
+    "Greg must decide: fight or flight"
+   ],
+   "why": "Notes, lost binder, target, decision."
+  },
+  {
+   "q": "Why might readers find this book more serious than other Wimpy Kid books?",
+   "type": "infer",
+   "o": [
+    "Bullying is a real problem many kids face",
+    "It has no jokes",
+    "It's longer",
+    "It's set in winter"
+   ],
+   "a": 0,
+   "why": "Humour mixed with a real issue.",
+   "y6": true
+  }
+ ]
+}

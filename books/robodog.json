@@ -1,0 +1,130 @@
+{
+ "id": "robodog",
+ "title": "Robodog",
+ "author": "David Walliams",
+ "series": "David Walliams",
+ "color": "#f07a1f",
+ "icon": "🤖",
+ "sections": [
+  {
+   "label": "Part 1: Welcome to Bedlam",
+   "upTo": "the part where Robodog joins the Police Dog School",
+   "qs": [
+    {
+     "q": "Bedlam is described as filthy and ruled by super villains. What does the city's name suggest?",
+     "type": "infer",
+     "o": [
+      "Chaos and madness",
+      "Peace and quiet",
+      "A nice place to sleep",
+      "A hospital"
+     ],
+     "a": 0,
+     "why": "'Bedlam' means a noisy, chaotic place."
+    },
+    {
+     "q": "The Chief of Police starts a Police Dog School. What does this show about the city's problem?",
+     "type": "infer",
+     "o": [
+      "Crime is so bad that ordinary methods aren't working",
+      "Dogs are cheap",
+      "The Chief loves pets",
+      "There are no police"
+     ],
+     "a": 0,
+     "why": "Desperate times!"
+    },
+    {
+     "q": "Robodog is a robot but discovers feelings. Why might Walliams give a robot hero emotions?",
+     "type": "analyse",
+     "o": [
+      "To show that heart matters as much as power",
+      "Robots are always emotional",
+      "To make him weaker",
+      "It's a mistake"
+     ],
+     "a": 0,
+     "why": "Strength plus kindness makes a hero.",
+     "y6": true
+    }
+   ],
+   "predict": {
+    "q": "Can Robodog clean up Bedlam?",
+    "o": [
+     "Yes, with help from new friends",
+     "No, the villains are too strong",
+     "Only alone",
+     "He'll quit"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The Lost Patrol",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "The Lost Patrol dogs are nervy, idle and silly. Why might Walliams team Robodog with them?",
+     "type": "infer",
+     "o": [
+      "To show that misfits can become heroes together",
+      "They're the best dogs",
+      "They're robots too",
+      "They're villains in disguise"
+     ],
+     "a": 0,
+     "why": "Unlikely heroes."
+    },
+    {
+     "q": "The villain is a cat, Velma, with a gang of cats. Why is this funny?",
+     "type": "analyse",
+     "o": [
+      "Cats and dogs are classic enemies, so it fits a dog hero",
+      "Cats are always evil",
+      "It's realistic",
+      "Velma is a dog"
+     ],
+     "a": 0,
+     "why": "A playful twist on cats vs dogs.",
+     "y6": true
+    },
+    {
+     "q": "Robodog is 'supercharged for adventure'. What does supercharged mean here?",
+     "type": "word",
+     "o": [
+      "Full of energy and power",
+      "Expensive",
+      "Broken",
+      "Electric only"
+     ],
+     "a": 0,
+     "why": "Raring to go!"
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Bedlam is overrun by villains",
+    "Robodog joins the Police Dog School",
+    "Robodog teams up with the Lost Patrol",
+    "They defeat the evil cat"
+   ],
+   "why": "Bedlam, school, team, victory."
+  },
+  {
+   "q": "What is the main message?",
+   "type": "purpose",
+   "o": [
+    "Teamwork and kindness beat villainy",
+    "Robots are better than dogs",
+    "Cities are dangerous",
+    "Never trust cats"
+   ],
+   "a": 0,
+   "why": "Heroes come in all shapes."
+  }
+ ]
+}

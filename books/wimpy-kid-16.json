@@ -1,0 +1,143 @@
+{
+ "id": "wimpy-kid-16",
+ "title": "Big Shot",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#1f3f8f",
+ "icon": "🏀",
+ "sections": [
+  {
+   "label": "Part 1: Giving up on sport",
+   "upTo": "the part where Greg makes the basketball team",
+   "qs": [
+    {
+     "q": "After a disastrous Field Day, Greg wants to 'retire' from sport. What does the word 'retire' add?",
+     "type": "infer",
+     "o": [
+      "It's funny, because Greg talks like an old pro when he's just a kid who's bad at sport",
+      "It shows he was a champion",
+      "It means he's moving away",
+      "It shows he's tired"
+     ],
+     "a": 0,
+     "why": "Kinney's humour often comes from Greg's over-the-top language."
+    },
+    {
+     "q": "Mom says some of her happiest memories came from her middle-school basketball team. Why does she push Greg?",
+     "type": "infer",
+     "o": [
+      "She wants him to experience the same joy and teamwork",
+      "She wants him to be famous",
+      "She's angry at him",
+      "She wants him out of the house only"
+     ],
+     "a": 0,
+     "why": "Her motive is caring, even if Greg doesn't see it."
+    },
+    {
+     "q": "Greg chooses basketball because tryouts have limited spots and he expects to be cut. What does this plan reveal?",
+     "type": "analyse",
+     "o": [
+      "He'd rather look like he tried than actually try",
+      "He loves basketball",
+      "He's very confident",
+      "He wants to beat his mum"
+     ],
+     "a": 0,
+     "why": "Classic Greg: avoiding effort while keeping Mom happy.",
+     "y6": true
+    },
+    {
+     "q": "How does Greg end up on a team?",
+     "type": "find",
+     "o": [
+      "A new team is formed from the kids who would have been cut",
+      "He's the best at tryouts",
+      "His mum is the coach",
+      "Rowley gives him his spot"
+     ],
+     "a": 0,
+     "why": "An unexpected twist!"
+    }
+   ],
+   "predict": {
+    "q": "Greg thinks he'll be cut from the team. What do you think will happen?",
+    "o": [
+     "He'll end up on a team anyway",
+     "He'll be the star player",
+     "He'll quit before tryouts",
+     "He'll become the coach"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The big shot",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Greg's team loses game after game. How does Kinney keep this funny rather than sad?",
+     "type": "infer",
+     "o": [
+      "He exaggerates every disaster and shows Greg's sarcastic reactions",
+      "He skips the games",
+      "He makes the team win",
+      "He makes Greg cry"
+     ],
+     "a": 0,
+     "why": "Comedy from failure."
+    },
+    {
+     "q": "Greg once made an amazing napkin shot into a milk glass at lunch. Why might Kinney include this memory?",
+     "type": "analyse",
+     "o": [
+      "It sets up the idea that Greg might get lucky in a big moment",
+      "It shows Greg loves milk",
+      "It explains the rules",
+      "It has nothing to do with the story"
+     ],
+     "a": 0,
+     "why": "Foreshadowing the 'big shot'.",
+     "y6": true
+    },
+    {
+     "q": "The title 'Big Shot' has two meanings. Which pair fits best?",
+     "type": "word",
+     "o": [
+      "An important shot in a game, and an important person",
+      "A large camera and a photo",
+      "A doctor's needle and a cure",
+      "A gun and a target"
+     ],
+     "a": 0,
+     "why": "Greg dreams of being a 'big shot' (a star)."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg has a disastrous Field Day",
+    "Mom convinces him to try basketball",
+    "Greg ends up on a brand-new team",
+    "The team plays a losing season"
+   ],
+   "why": "Field Day, basketball, new team, season."
+  },
+  {
+   "q": "What is the book saying about sport?",
+   "type": "purpose",
+   "o": [
+    "You don't have to be the best to be part of a team and have a moment that matters",
+    "Only talented kids should play",
+    "Sport is pointless",
+    "Winning is all that counts"
+   ],
+   "a": 0,
+   "why": "A gentle message under the jokes.",
+   "y6": true
+  }
+ ]
+}

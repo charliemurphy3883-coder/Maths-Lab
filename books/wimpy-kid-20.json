@@ -1,0 +1,130 @@
+{
+ "id": "wimpy-kid-20",
+ "title": "Partypooper",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#d9346a",
+ "icon": "🎂",
+ "sections": [
+  {
+   "label": "Part 1: A forgotten birthday",
+   "upTo": "the part where the do-over party is planned",
+   "qs": [
+    {
+     "q": "Greg thinks Mom's pie competition is a secret plan for a surprise party. What does this show?",
+     "type": "infer",
+     "o": [
+      "He assumes the world revolves around him",
+      "He loves pie",
+      "He's very modest",
+      "He's good at spotting secrets"
+     ],
+     "a": 0,
+     "why": "Greg's self-centredness."
+    },
+    {
+     "q": "Mom forgot to mark Greg's birthday on the calendar. How does Greg probably feel?",
+     "type": "infer",
+     "o": [
+      "Hurt and forgotten",
+      "Relieved",
+      "Excited",
+      "Indifferent"
+     ],
+     "a": 0,
+     "why": "Being forgotten on your birthday hurts."
+    },
+    {
+     "q": "Greg knows he only has a few 'kid birthdays' left before gifts turn into shirts and nose-hair trimmers. What is Kinney exploring?",
+     "type": "analyse",
+     "o": [
+      "Worries about growing up",
+      "Shopping",
+      "Fashion",
+      "Gift wrapping"
+     ],
+     "a": 0,
+     "why": "Funny but true.",
+     "y6": true
+    }
+   ],
+   "predict": {
+    "q": "How do you think the do-over party will go?",
+    "o": [
+     "It will get out of control",
+     "It will be perfect",
+     "Nobody will come",
+     "It will be cancelled"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The party",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "The cake's frosting turns out to be mayonnaise. How does Mom try to handle it?",
+     "type": "infer",
+     "o": [
+      "She tries to save face",
+      "She blames Greg",
+      "She leaves",
+      "She laughs and admits it"
+     ],
+     "a": 0,
+     "why": "An embarrassing cover-up!"
+    },
+    {
+     "q": "After the party becomes famous, Greg wants to plan parties for money. What does this show?",
+     "type": "analyse",
+     "o": [
+      "He turns every situation into a chance to profit",
+      "He's generous",
+      "He loves parties",
+      "He wants to help other kids"
+     ],
+     "a": 0,
+     "why": "Greedy Greg!",
+     "y6": true
+    },
+    {
+     "q": "Why is 'Partypooper' a good title?",
+     "type": "word",
+     "o": [
+      "A partypooper spoils the fun, and Greg's own party is a disaster",
+      "It's about a dog",
+      "It's Rowley's nickname",
+      "It's a type of cake"
+     ],
+     "a": 0,
+     "why": "Ironic: Greg is the 'pooper' of his own party."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg's birthday is forgotten",
+    "Mom plans a do-over party",
+    "The party goes wildly wrong",
+    "Greg tries to make money from parties"
+   ],
+   "why": "Forgotten, planned, disaster, business."
+  },
+  {
+   "q": "What is the lesson underneath the jokes?",
+   "type": "purpose",
+   "o": [
+    "Being greedy and self-centred can spoil good things",
+    "Always have cake",
+    "Birthdays don't matter",
+    "Never trust Mom"
+   ],
+   "a": 0,
+   "why": "Greg's attitude causes much of the mess."
+  }
+ ]
+}

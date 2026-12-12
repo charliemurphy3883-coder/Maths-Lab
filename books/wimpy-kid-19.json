@@ -1,0 +1,130 @@
+{
+ "id": "wimpy-kid-19",
+ "title": "Hot Mess",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#c8102e",
+ "icon": "🍝",
+ "sections": [
+  {
+   "label": "Part 1: The beach house",
+   "upTo": "the part where they arrive on Ruttyneck Island",
+   "qs": [
+    {
+     "q": "Gramma's birthday wish is a family trip to retake an old beach photo. What does this tell us about her?",
+     "type": "infer",
+     "o": [
+      "She values family memories more than presents",
+      "She loves photography",
+      "She wants a holiday for herself",
+      "She's lonely"
+     ],
+     "a": 0,
+     "why": "A meaningful wish."
+    },
+    {
+     "q": "The family packs into a one-bathroom beach house. Why does Kinney choose such a cramped setting?",
+     "type": "infer",
+     "o": [
+      "It creates endless chances for conflict and comedy",
+      "It's realistic for holidays",
+      "It saves money",
+      "It's the only house there"
+     ],
+     "a": 0,
+     "why": "Pressure cooker!"
+    },
+    {
+     "q": "Kinney writes 'Gramma likes you by how many meatballs you got.' What is he showing about the family?",
+     "type": "analyse",
+     "o": [
+      "There's hidden competition and jealousy among the sisters",
+      "Gramma loves cooking",
+      "Everyone loves meatballs",
+      "Meatballs are rare"
+     ],
+     "a": 0,
+     "why": "Food as a symbol of favouritism.",
+     "y6": true
+    }
+   ],
+   "predict": {
+    "q": "Twelve people in a tiny beach house. What could go wrong?",
+    "o": [
+     "Almost everything",
+     "Nothing",
+     "Only the weather",
+     "Only the food"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: The hot mess",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Mom makes a shower schedule. What does this suggest about her?",
+     "type": "infer",
+     "o": [
+      "She's organised and wants to keep things fair",
+      "She's bossy only",
+      "She hates showers",
+      "She's lazy"
+     ],
+     "a": 0,
+     "why": "Taking charge in chaos."
+    },
+    {
+     "q": "What does 'hot mess' mean?",
+     "type": "word",
+     "o": [
+      "A chaotic disaster",
+      "A spicy meal",
+      "A hot day only",
+      "An untidy room"
+     ],
+     "a": 0,
+     "why": "The holiday in two words."
+    },
+    {
+     "q": "The sisters squabble constantly but came together for Gramma. What is the message?",
+     "type": "purpose",
+     "o": [
+      "Families can drive you crazy but still show up for each other",
+      "Families should holiday apart",
+      "Sisters never get along",
+      "Birthdays cause fights"
+     ],
+     "a": 0,
+     "why": "Messy love.",
+     "y6": true
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Gramma makes her birthday wish",
+    "The family takes the ferry to Ruttyneck Island",
+    "They cram into the beach house",
+    "The holiday falls apart in chaos"
+   ],
+   "why": "Wish, ferry, house, chaos."
+  },
+  {
+   "q": "How does Greg feel about being in the middle of the family drama?",
+   "type": "infer",
+   "o": [
+    "Uncomfortable and stuck",
+    "Thrilled",
+    "Bored",
+    "Proud"
+   ],
+   "a": 0,
+   "why": "He can't escape!"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "wimpy-kid-18",
+ "title": "No Brainer",
+ "author": "Jeff Kinney",
+ "series": "Diary of a Wimpy Kid",
+ "color": "#20a898",
+ "icon": "🏫",
+ "sections": [
+  {
+   "label": "Part 1: A school falling apart",
+   "upTo": "the part where Greg learns the school might close",
+   "qs": [
+    {
+     "q": "A Latin teacher is fired for teaching a made-up language for three months. What is Kinney poking fun at?",
+     "type": "infer",
+     "o": [
+      "How little real learning Greg thinks happens at school",
+      "Latin being too hard",
+      "Teachers being too strict",
+      "Languages in general"
+     ],
+     "a": 0,
+     "why": "Satire about school."
+    },
+    {
+     "q": "Greg isn't upset when the town threatens to close the school. Why might readers expect him to change his mind?",
+     "type": "analyse",
+     "o": [
+      "Stories usually make characters face something they care about",
+      "Greg loves school",
+      "The book title tells us",
+      "Rowley tells him to"
+     ],
+     "a": 0,
+     "why": "A turning point is coming.",
+     "y6": true
+    },
+    {
+     "q": "The school's founder stole school funds. Which word best describes him?",
+     "type": "word",
+     "o": [
+      "Dishonest",
+      "Generous",
+      "Clever",
+      "Unlucky"
+     ],
+     "a": 0,
+     "why": "He stole money meant for the school."
+    }
+   ],
+   "predict": {
+    "q": "Would Greg be happy if his school closed?",
+    "o": [
+     "At first, yes",
+     "Never",
+     "He'd be terrified",
+     "He wouldn't notice"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Saving the school",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why does Greg suddenly want to save the school?",
+     "type": "find",
+     "o": [
+      "He'd be sent to a different school from Rowley",
+      "He loves his teachers",
+      "He wants to win a prize",
+      "His mum made him"
+     ],
+     "a": 0,
+     "why": "Friendship changes his mind."
+    },
+    {
+     "q": "One idea is selling the school's name to a business, like '1-800-Ded-Bugs Middle School'. Why is this funny?",
+     "type": "infer",
+     "o": [
+      "It shows how desperate the town is for money",
+      "Bugs are funny",
+      "It's a real school name",
+      "Greg suggested it seriously"
+     ],
+     "a": 0,
+     "why": "Absurd humour."
+    },
+    {
+     "q": "Greg's reason for saving the school is mostly selfish. Does that make his actions less worthwhile?",
+     "type": "analyse",
+     "o": [
+      "Not entirely: his motive is about friendship, and he still helps everyone",
+      "Yes, completely worthless",
+      "No, he's totally selfless",
+      "It doesn't matter"
+     ],
+     "a": 0,
+     "why": "A balanced view.",
+     "y6": true
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Greg complains about school",
+    "The town threatens to close it",
+    "Greg learns he'll be split from Rowley",
+    "Greg tries to save the school"
+   ],
+   "why": "Complaint, threat, split, rescue."
+  },
+  {
+   "q": "Why is the book called 'No Brainer'?",
+   "type": "word",
+   "o": [
+    "It's about brains and learning, and 'no-brainer' means an easy decision",
+    "It's about zombies",
+    "It means Greg has no brain",
+    "It's about a quiz show"
+   ],
+   "a": 0,
+   "why": "A typical Kinney double meaning."
+  }
+ ]
+}
