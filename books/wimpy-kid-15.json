@@ -11,55 +11,62 @@
    "upTo": "the part where the family sets off in the camper",
    "qs": [
     {
-     "q": "Where has Greg's family been living at the start of the book?",
-     "type": "find",
+     "q": "The family has been living in Gramma's basement for two months. Which phrase best describes the mood?",
+     "type": "infer",
      "o": [
-      "In Gramma's basement",
-      "In a hotel",
-      "In a tent",
-      "In their own house"
+      "Everyone is getting on each other's nerves",
+      "Everyone is enjoying the change",
+      "Only Greg is unhappy",
+      "They are too busy to notice"
      ],
      "a": 0,
-     "why": "After Wrecking Ball they've been living in Gramma's basement for two months.",
+     "why": "Greg says they're going 'stir crazy'.",
      "trap": {
-      "3": "They can't live in their house right now."
+      "2": "It's not just Greg. The whole family is cranky."
      }
     },
     {
-     "q": "How is everyone feeling living in the basement?",
-     "type": "infer",
+     "q": "What does 'stir crazy' mean?",
+     "type": "word",
      "o": [
-      "Fed up and going stir crazy",
-      "Excited and happy",
-      "Calm and relaxed",
-      "Sleepy"
+      "Restless and cranky from being stuck in one place",
+      "Very excited",
+      "Dizzy from cooking",
+      "Feeling sick"
      ],
      "a": 0,
-     "why": "Five people squashed in one basement makes everyone grumpy."
+     "why": "Being cooped up too long."
     },
     {
-     "q": "Where does the camper come from?",
-     "type": "find",
-     "o": [
-      "It belongs to Greg's uncle and is parked at Gammie's",
-      "They win it in a competition",
-      "Rodrick buys it",
-      "They borrow it from a neighbour"
-     ],
-     "a": 0,
-     "why": "Gammie wants the uncle's camper off her driveway."
-    },
-    {
-     "q": "Why do the Heffleys decide to holiday in the camper?",
+     "q": "The family chooses the camper mainly to save money. What does this suggest about the Heffleys' situation?",
      "type": "infer",
      "o": [
-      "It saves money on hotels and restaurants",
-      "Greg loves camping",
-      "Manny begged",
-      "Mom won a camping prize"
+      "Money is tight after the problems with their house",
+      "They love camping",
+      "Dad won a prize",
+      "They want to move into the camper forever"
      ],
      "a": 0,
-     "why": "They can't afford an expensive holiday, so a camper means no hotel or restaurant bills."
+     "why": "After Wrecking Ball, the house repairs cost a lot.",
+     "trap": {
+      "1": "Greg certainly doesn't love camping!"
+     },
+     "y6": true
+    },
+    {
+     "q": "How does Greg probably feel about a camping holiday?",
+     "type": "infer",
+     "o": [
+      "Doubtful, because he prefers comfort indoors",
+      "Thrilled, because he loves the outdoors",
+      "Scared of bears",
+      "He doesn't care either way"
+     ],
+     "a": 0,
+     "why": "Greg is an 'indoor person'.",
+     "trap": {
+      "2": "He might be later, but his main feeling is doubt about camping."
+     }
     }
    ],
    "predict": {
@@ -77,40 +84,44 @@
    "upTo": "the part where they arrive at the RV park",
    "qs": [
     {
-     "q": "Where do the Heffleys swim by accident?",
-     "type": "find",
-     "o": [
-      "In a fish hatchery",
-      "In a swimming pool",
-      "In the ocean",
-      "In a fountain"
-     ],
-     "a": 0,
-     "why": "They swim in what turns out to be a fish hatchery, which is full of fish being raised!"
-    },
-    {
-     "q": "Why does Mom want to go to an RV park?",
+     "q": "The family swims in a fish hatchery without realising. Why is this funny?",
      "type": "infer",
      "o": [
-      "She wants more people around",
-      "She wants peace and quiet",
-      "Greg asked to",
-      "It was free"
+      "They think it's a nice swimming spot, but it's full of fish being raised",
+      "They catch lots of fish",
+      "Dad falls in",
+      "The fish chase them"
      ],
      "a": 0,
-     "why": "She wants to be somewhere with more people and things to do."
+     "why": "Kinney's humour often comes from the gap between what Greg thinks and what's really happening."
     },
     {
-     "q": "What is an RV?",
-     "type": "word",
+     "q": "Mom wants an RV park with more people. Why might she want this?",
+     "type": "infer",
      "o": [
-      "A camper van you can live in",
-      "A kind of boat",
-      "A tent",
-      "A bike"
+      "She wants a fun, social holiday with things to do",
+      "She's scared of the dark",
+      "She wants to sell things",
+      "She wants Greg to make new friends at school"
      ],
      "a": 0,
-     "why": "RV stands for recreational vehicle: a camper you can drive and sleep in."
+     "why": "After the quiet forest, she wants some action."
+    },
+    {
+     "q": "Kinney often shows a plan going wrong right after a character feels confident. What is this technique for?",
+     "type": "purpose",
+     "o": [
+      "To make the reader laugh at the surprise",
+      "To teach readers to plan better",
+      "To make Greg look clever",
+      "To slow the story down"
+     ],
+     "a": 0,
+     "why": "Setting up confidence, then a disaster = comedy!",
+     "trap": {
+      "1": "It might, but that's not the main purpose."
+     },
+     "y6": true
     },
     {
      "q": "Put these events in order.",
@@ -118,10 +129,10 @@
      "items": [
       "The family lives in Gramma's basement",
       "Gammie wants the camper moved",
-      "They clean the camper and set off",
+      "They swim in a fish hatchery",
       "They arrive at the RV park"
      ],
-     "why": "Basement, camper problem, setting off, then the RV park."
+     "why": "Basement, camper, hatchery, RV park."
     }
    ]
   },
@@ -130,55 +141,56 @@
    "upTo": "the part where lightning hits the bridge",
    "qs": [
     {
-     "q": "What do the teenagers throw at the Heffleys while they're canoeing?",
-     "type": "find",
-     "o": [
-      "Watermelons",
-      "Water balloons",
-      "Rocks",
-      "Pine cones"
-     ],
-     "a": 0,
-     "why": "The teens pelt them with watermelons."
-    },
-    {
-     "q": "What's the name of the leader of the boys Greg meets?",
-     "type": "find",
-     "o": [
-      "Juicebox",
-      "Rowley",
-      "Fregley",
-      "Rodrick"
-     ],
-     "a": 0,
-     "why": "The boys are led by a kid called Juicebox, who has been coming to the campground for years.",
-     "trap": {
-      "1": "Rowley isn't on this trip."
-     }
-    },
-    {
-     "q": "What do the boys fill their water guns with after the water runs out?",
-     "type": "find",
-     "o": [
-      "Ketchup, mustard and soda",
-      "Mud",
-      "Paint",
-      "Milk"
-     ],
-     "a": 0,
-     "why": "They use ketchup, mustard and soda, which attracts bees to the teens!"
-    },
-    {
-     "q": "Why does Juicebox try to blame Greg?",
+     "q": "Teenagers throw watermelons at the Heffleys. How does this change the holiday?",
      "type": "infer",
      "o": [
-      "To get himself out of trouble",
-      "Because Greg did it all",
-      "Because Greg asked him to",
-      "To make Greg famous"
+      "It starts a feud that pulls Greg into a group of boys",
+      "It makes them leave straight away",
+      "It makes Greg friends with the teens",
+      "Nothing changes"
      ],
      "a": 0,
-     "why": "Juicebox gets caught and tries to push the blame onto Greg."
+     "why": "Greg ends up with Juicebox's gang."
+    },
+    {
+     "q": "Juicebox tries to blame Greg when the boys get caught. Which word describes Juicebox's behaviour?",
+     "type": "infer",
+     "o": [
+      "Disloyal",
+      "Brave",
+      "Honest",
+      "Shy"
+     ],
+     "a": 0,
+     "why": "He throws Greg under the bus to save himself."
+    },
+    {
+     "q": "Greg joins in with the boys' prank but avoids punishment. What does this suggest about Greg's character?",
+     "type": "infer",
+     "o": [
+      "He likes to be part of the action but is good at avoiding blame",
+      "He's the leader of every prank",
+      "He always tells the truth",
+      "He's too scared to do anything"
+     ],
+     "a": 0,
+     "why": "Classic Greg: in on the fun, out of the trouble!",
+     "trap": {
+      "1": "Juicebox leads; Greg follows."
+     },
+     "y6": true
+    },
+    {
+     "q": "What happens when lightning strikes the bridge?",
+     "type": "find",
+     "o": [
+      "The campground is cut off",
+      "The camper catches fire",
+      "The pool is closed",
+      "The power goes out at Gramma's"
+     ],
+     "a": 0,
+     "why": "Nobody can leave."
     }
    ],
    "predict": {
@@ -196,64 +208,62 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What happens when lightning strikes the bridge?",
-     "type": "find",
+     "q": "When the campers are trapped, they raid the store and steal shower water. What is Kinney showing?",
+     "type": "purpose",
      "o": [
-      "The campground is cut off",
-      "The camper catches fire",
-      "The pool is closed",
-      "The power goes out at Gramma's"
+      "How quickly people can behave badly when they're stuck",
+      "That campers are always bad",
+      "That stores should lock their doors",
+      "That water is precious"
      ],
      "a": 0,
-     "why": "Lightning destroys the bridge, so nobody can leave."
+     "why": "It's funny, but it says something about people too.",
+     "trap": {
+      "1": "Too strong. It's about this situation, not all campers."
+     }
     },
     {
-     "q": "How do the other campers behave when they're stuck?",
+     "q": "How does the camper end up helping everyone escape?",
+     "type": "find",
+     "o": [
+      "It gets wedged in the broken bridge, so others drive over it",
+      "It tows the other cars",
+      "It floats people across",
+      "It knocks down a tree as a bridge"
+     ],
+     "a": 0,
+     "why": "The camper becomes the bridge!"
+    },
+    {
+     "q": "Why is it ironic that the camper becomes the bridge?",
      "type": "infer",
      "o": [
-      "They get rowdy and grab what they can",
-      "They share everything nicely",
-      "They all go to sleep",
-      "They have a party with the Heffleys"
+      "The thing that caused the family's problems ends up solving everyone's",
+      "Campers are often used as bridges",
+      "Dad planned it all along",
+      "It was the newest vehicle there"
      ],
      "a": 0,
-     "why": "They raid the camp store and steal shower water."
-    },
-    {
-     "q": "What happens when the Heffleys try to drive across the river?",
-     "type": "find",
-     "o": [
-      "The camper is swept downstream",
-      "They make it across easily",
-      "They get stuck in mud",
-      "Dad turns back"
-     ],
-     "a": 0,
-     "why": "The river sweeps them downstream and the camper ends up wedged in the gap in the bridge."
-    },
-    {
-     "q": "How do the other campers get out in the end?",
-     "type": "find",
-     "o": [
-      "They drive over the Heffleys' camper like a bridge",
-      "They swim",
-      "A helicopter picks them up",
-      "They wait for a new bridge"
-     ],
-     "a": 0,
-     "why": "The camper fills the gap, so everyone drives over it!"
+     "why": "Irony is when the opposite of what you'd expect happens.",
+     "trap": {
+      "2": "It was an accident."
+     },
+     "y6": true
     },
     {
      "q": "How does Greg feel about the trip at the end?",
      "type": "infer",
      "o": [
-      "He has happy memories, but wishes there was less drama",
+      "He has some good memories but wishes there had been less drama",
       "He hated every second",
-      "It was boring",
-      "He wants to live in the camper forever"
+      "He wants to live in the camper forever",
+      "He found it boring"
      ],
      "a": 0,
-     "why": "The family enjoys a last peaceful day at the lake."
+     "why": "A mix of feelings, like most real holidays.",
+     "trap": {
+      "1": "He enjoys the last peaceful day."
+     }
     }
    ]
   }
@@ -268,55 +278,50 @@
     "Lightning hits the bridge",
     "The camper becomes a bridge"
    ],
-   "why": "Hatchery, watermelons, lightning, then the camper bridge."
+   "why": "Hatchery, watermelons, lightning, bridge."
   },
   {
-   "q": "Why is the book called The Deep End?",
-   "type": "purpose",
+   "q": "The title The Deep End has two meanings. Which pair is best?",
+   "type": "word",
    "o": [
-    "The family ends up in a lot of trouble, like being 'in too deep'",
-    "It's about swimming lessons",
-    "Greg falls in a well",
-    "It's about the ocean"
+    "The deep end of a pool, and being 'thrown in the deep end' (a tough situation)",
+    "Deep water and a deep sleep",
+    "The end of the trip and the end of summer",
+    "A deep lake and a deep hole"
    ],
    "a": 0,
-   "why": "'In the deep end' means being in a hard situation. The Heffleys keep getting into deeper trouble."
+   "why": "Kinney loves double meanings.",
+   "trap": {
+    "2": "Close, but the idiom 'thrown in the deep end' is the key meaning."
+   },
+   "y6": true
   },
   {
-   "q": "What is funny about the camper at the end?",
-   "type": "infer",
-   "o": [
-    "The thing that caused problems becomes the thing that saves everyone",
-    "It turns into a boat",
-    "It flies away",
-    "It's brand new"
-   ],
-   "a": 0,
-   "why": "The old camper ends up as a bridge for everyone."
-  },
-  {
-   "q": "Who is telling the story?",
+   "q": "Because Greg tells the story, what should readers remember?",
    "type": "structure",
    "o": [
-    "Greg, in his diary",
-    "Mom",
-    "Manny",
-    "A narrator who isn't in the story"
+    "We only see events from his point of view, which may not be fair to others",
+    "Everything he says is completely true",
+    "He knows what everyone is thinking",
+    "He is an adult looking back"
    ],
    "a": 0,
-   "why": "It's Greg's diary, so we see everything through his eyes."
+   "why": "Greg's version of events is often one-sided."
   },
   {
-   "q": "Which word describes the family holiday best?",
+   "q": "Which word best describes this holiday?",
    "type": "infer",
    "o": [
     "Chaotic",
     "Relaxing",
-    "Boring",
-    "Fancy"
+    "Adventurous",
+    "Disappointing"
    ],
    "a": 0,
-   "why": "Bears, watermelons, bees and a flood. It's chaos!"
+   "why": "Bears, bees, watermelons, floods!",
+   "trap": {
+    "2": "It is adventurous, but chaos is the best fit."
+   }
   }
  ]
 }

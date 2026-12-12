@@ -1,93 +1,563 @@
 {
-  "id": "james-and-the-giant-peach",
-  "title": "James and the Giant Peach",
-  "author": "Roald Dahl",
-  "series": "Roald Dahl",
-  "color": "#e8722c",
-  "icon": "🍑",
-  "sections": [
+ "id": "james-and-the-giant-peach",
+ "title": "James and the Giant Peach",
+ "author": "Roald Dahl",
+ "series": "Roald Dahl",
+ "color": "#e8722c",
+ "icon": "🍑",
+ "sections": [
+  {
+   "label": "Chapters 1–7",
+   "upTo": "the end of chapter 7",
+   "qs": [
     {
-      "label": "Chapters 1–7",
-      "upTo": "the end of chapter 7",
-      "qs": [
-        { "q": "Why did James have to go and live with his aunts?", "type": "find", "o": ["His parents were eaten by a rhinoceros", "His parents moved overseas", "His house burned down", "He ran away from home"], "a": 0, "why": "His parents were eaten by an angry rhinoceros that had escaped from London Zoo.", "trap": { "1": "Nothing says they moved. It was something much stranger." } },
-        { "q": "What are the names of James's two aunts?", "type": "find", "o": ["Aunt Sponge and Aunt Spiker", "Aunt Spider and Aunt Sponge", "Aunt Spiker and Aunt Spoon", "Aunt Sally and Aunt Sue"], "a": 0, "why": "Aunt Sponge (short and fat) and Aunt Spiker (tall and thin).", "trap": { "1": "Miss Spider comes later, inside the peach." } },
-        { "q": "How did the aunts treat James?", "type": "infer", "o": ["Kindly, like a son", "Cruelly, like a servant", "They ignored him and let him play", "They spoiled him with presents"], "a": 1, "why": "They called him names, made him work all day and never let him play with other children." },
-        { "q": "What did the strange old man give James?", "type": "find", "o": ["A bag of tiny green magic things", "A peach seed", "A map", "A golden key"], "a": 0, "why": "A paper bag full of tiny glowing green things that he called crocodile tongues.", "trap": { "1": "The peach grows because of the magic, not a seed." } },
-        { "q": "Why did the magic go into the ground instead of into James?", "type": "infer", "o": ["James threw it away", "He tripped and the bag burst near the old peach tree", "The aunts took it off him", "It rained"], "a": 1, "why": "Rushing to the kitchen, James tripped and the bag broke. The green things wriggled into the soil by the peach tree." },
-        { "q": "What was strange about the peach tree before the peach grew?", "type": "infer", "o": ["It was purple", "It had never grown any fruit before", "It could talk", "It was brand new"], "a": 1, "why": "It was an old tree that hadn't grown fruit for years, so a peach appearing was a big surprise." },
-        { "q": "Put these events in order.", "type": "order", "items": ["James goes to live with his aunts", "An old man gives James a bag of magic", "James trips and spills the magic", "A peach grows bigger and bigger"], "why": "Aunts, then the old man, then the spill, then the giant peach." }
-      ],
-      "predict": { "q": "What do you think is inside the giant peach?", "o": ["Something alive", "Treasure", "Just a giant peach stone", "A secret door to another world"] }
+     "q": "Which statement best describes James's life with his aunts?",
+     "type": "infer",
+     "o": [
+      "He is lonely and treated like a servant",
+      "He is bored because there is nothing to do",
+      "He is unhappy because the house is too small",
+      "He is cared for, but the aunts are very strict"
+     ],
+     "a": 0,
+     "why": "He works all day, is never allowed out and has no friends. That's loneliness AND cruelty.",
+     "trap": {
+      "1": "Bored is too mild. He's mistreated, not just bored.",
+      "3": "Strict suggests they care. They don't."
+     }
     },
     {
-      "label": "Chapters 8–13",
-      "upTo": "the end of chapter 13",
-      "qs": [
-        { "q": "How did the aunts make money from the giant peach?", "type": "find", "o": ["They sold slices", "They charged people to come and see it", "They entered it in a show", "They sold the tree"], "a": 1, "why": "They put a fence around it and sold tickets to the crowds.", "trap": { "0": "They didn't cut it up. They charged people to LOOK at it." } },
-        { "q": "When did James go out to the peach by himself?", "type": "find", "o": ["Early in the morning", "At night, when he was sent out to pick up rubbish", "At lunchtime", "During a party"], "a": 1, "why": "That night, the aunts sent him out to clean up the rubbish the crowds had left." },
-        { "q": "How did James get inside the peach?", "type": "find", "o": ["Through a hole that led to a tunnel", "He cut it open with an axe", "He climbed in through the stalk", "A door opened by magic"], "a": 0, "why": "He found a hole in the side and crawled along a tunnel through the juicy flesh to the stone." },
-        { "q": "Which of these creatures did James meet inside the peach?", "type": "find", "o": ["The Centipede", "A giant mouse", "A talking frog", "A parrot"], "a": 0, "why": "He met the Centipede, the Old-Green-Grasshopper, Miss Spider, the Ladybird, the Earthworm, the Glow-worm and the Silkworm." },
-        { "q": "Why were the creatures so big?", "type": "infer", "o": ["They ate lots of peach", "The same magic that grew the peach made them grow too", "They were always that big", "The aunts fed them"], "a": 1, "why": "The magic green things went into them too, just like the peach." },
-        { "q": "How do you think James felt after meeting the creatures?", "type": "infer", "o": ["Lonely, like with his aunts", "Welcome, like he had friends at last", "Angry", "Bored"], "a": 1, "why": "They were kind to him and wanted him with them. For the first time in years, he wasn't alone." }
-      ],
-      "predict": { "q": "What do you think the creatures plan to do?", "o": ["Escape in the peach", "Stay hidden forever", "Scare the aunts away", "Eat the whole peach"] }
+     "q": "Dahl describes Aunt Sponge as 'enormously fat' and Aunt Spiker as 'lean and tall and bony'. Why does he describe them so differently?",
+     "type": "purpose",
+     "o": [
+      "To make them seem like a funny but nasty pair of opposites",
+      "To show that one aunt is kind and one is cruel",
+      "To explain why they argue with each other",
+      "To help us picture where they live"
+     ],
+     "a": 0,
+     "why": "The contrast makes them memorable and ridiculous, but they're BOTH horrible.",
+     "trap": {
+      "1": "Neither aunt is kind."
+     }
     },
     {
-      "label": "Chapters 14–19",
-      "upTo": "the end of chapter 19",
-      "qs": [
-        { "q": "Who bit through the stem to set the peach free?", "type": "find", "o": ["The Centipede", "James", "The Earthworm", "Miss Spider"], "a": 0, "why": "The Centipede chewed through the stem that held the peach to the tree." },
-        { "q": "What happened to Aunt Sponge and Aunt Spiker?", "type": "find", "o": ["They ran away", "The rolling peach squashed them flat", "They chased the peach to the sea", "They said sorry to James"], "a": 1, "why": "The peach rolled straight over them and flattened them." },
-        { "q": "Where did the peach finally stop rolling?", "type": "find", "o": ["In a village", "In the sea", "Against a hill", "In London"], "a": 1, "why": "It rolled down the hill, through fences and fields, and splashed into the sea." },
-        { "q": "Why did everyone inside the peach feel shaken up?", "type": "infer", "o": ["The peach had rolled and bounced a long way", "They were seasick on a ship", "There was an earthquake", "The aunts shook the peach"], "a": 0, "why": "They tumbled around inside while the peach crashed down the hill." },
-        { "q": "Put these in order.", "type": "order", "items": ["The Centipede bites through the stem", "The peach rolls over the aunts", "The peach crashes through the countryside", "The peach lands in the sea"], "why": "Stem, aunts, countryside, sea." }
-      ],
-      "predict": { "q": "Floating in the sea, what danger do you think they'll face?", "o": ["Sharks", "A storm", "Running out of food", "Pirates"] }
+     "q": "When the old man says the magic things are 'more powerful than you can imagine', what is Dahl doing?",
+     "type": "purpose",
+     "o": [
+      "Building suspense about what will happen",
+      "Warning James not to touch them",
+      "Showing the old man is lying",
+      "Explaining how magic works"
+     ],
+     "a": 0,
+     "why": "It makes the reader wonder what's coming. That's building suspense.",
+     "trap": {
+      "1": "He does warn James, but the author's PURPOSE is to make us curious."
+     }
     },
     {
-      "label": "Chapters 20–25",
-      "upTo": "the end of chapter 25",
-      "qs": [
-        { "q": "How did James get the peach up into the sky?", "type": "find", "o": ["He used balloons", "He tied lots of seagulls to the stem with silk string", "The Centipede flapped its legs", "A storm blew it up"], "a": 1, "why": "Miss Spider and the Silkworm spun string, and James looped it around hundreds of seagulls to lift the peach." },
-        { "q": "What was the Earthworm's job in the plan?", "type": "find", "o": ["Bait, to attract the seagulls", "Steering the peach", "Spinning the string", "Keeping watch for sharks"], "a": 0, "why": "The seagulls swooped down to catch the juicy Earthworm. That's when James caught them with string." },
-        { "q": "Why did the creatures call James clever?", "type": "infer", "o": ["He read lots of books", "He came up with a plan to escape the sharks", "He was the oldest", "He could fly"], "a": 1, "why": "His seagull plan saved everyone from the sharks." },
-        { "q": "How did the Old-Green-Grasshopper make music?", "type": "find", "o": ["With a violin", "By using his own body like an instrument", "By singing", "With a drum"], "a": 1, "why": "He rubbed his legs against his wings, playing his body like a violin." },
-        { "q": "Why was the Earthworm upset about being bait?", "type": "infer", "o": ["He was scared of being eaten", "He wanted to steer", "He was hungry", "He wanted to sleep"], "a": 0, "why": "Being dangled for hungry seagulls is terrifying!" }
-      ],
-      "predict": { "q": "Where do you think the seagulls will take the peach?", "o": ["Somewhere far away across the ocean", "Back home", "To the moon", "Nowhere, they'll fall in the sea"] }
+     "q": "Why is it important that the magic spills near the old peach tree?",
+     "type": "infer",
+     "o": [
+      "It explains why the peach grows so huge",
+      "It shows James is clumsy",
+      "It means the magic is wasted",
+      "It proves the aunts were right about James"
+     ],
+     "a": 0,
+     "why": "The spill causes the giant peach, the key event of the whole story.",
+     "trap": {
+      "2": "It seems wasted at first, but it isn't."
+     }
     },
     {
-      "label": "Chapters 26–30",
-      "upTo": "the end of chapter 30",
-      "qs": [
-        { "q": "Who fell off the edge of the peach?", "type": "find", "o": ["The Centipede", "James", "The Ladybird", "The Glow-worm"], "a": 0, "why": "The Centipede was singing and dancing so wildly that he fell overboard." },
-        { "q": "Who rescued him?", "type": "find", "o": ["James", "The seagulls", "Miss Spider", "Nobody"], "a": 0, "why": "James went to the rescue and saved the Centipede." },
-        { "q": "What did the Cloud-Men do up in the sky?", "type": "find", "o": ["Made weather like hail and rainbows", "Fought dragons", "Built houses", "Grew peaches"], "a": 0, "why": "They made hailstones, snow and painted rainbows." },
-        { "q": "Why did the Cloud-Men attack the peach?", "type": "infer", "o": ["The Centipede was rude to them", "They wanted the peach", "James stole from them", "They thought it was a bird"], "a": 0, "why": "The Centipede shouted insults at them, so they hurled hailstones at the peach." },
-        { "q": "What does the Centipede's behaviour tell us about him?", "type": "infer", "o": ["He's loud and cheeky, and that gets everyone into trouble", "He's shy and quiet", "He's the wisest creature", "He's always careful"], "a": 0, "why": "Dancing near the edge and insulting the Cloud-Men both caused trouble." }
-      ],
-      "predict": { "q": "How do you think the journey will end?", "o": ["They land in a big city", "They fall back into the sea", "They live in the clouds", "They fly home to England"] }
+     "q": "How do the aunts react to the giant peach, and what does this show?",
+     "type": "infer",
+     "o": [
+      "They sell tickets to see it, showing they care about money more than James",
+      "They are scared of it, showing they are cowards",
+      "They share it with James, showing they've changed",
+      "They ignore it, showing they're lazy"
+     ],
+     "a": 0,
+     "why": "They charge people to look at it and keep James locked away. Greedy and selfish.",
+     "trap": {
+      "2": "They never share anything with James."
+     },
+     "y6": true
     },
     {
-      "label": "Chapters 31–39",
-      "upTo": "the end of the book",
-      "qs": [
-        { "q": "Which city does the peach arrive over?", "type": "find", "o": ["London", "New York", "Paris", "Sydney"], "a": 1, "why": "New York City." },
-        { "q": "What did the people of New York first think the peach was?", "type": "find", "o": ["A giant bomb", "A spaceship", "A hot-air balloon", "A cloud"], "a": 0, "why": "They thought it was the biggest bomb ever, and panicked." },
-        { "q": "What cut the seagulls' strings?", "type": "find", "o": ["An aeroplane", "The Cloud-Men", "A storm", "The Centipede"], "a": 0, "why": "A passing aeroplane flew through the strings." },
-        { "q": "Where did the peach land?", "type": "find", "o": ["On top of the Empire State Building", "In Central Park", "In the Hudson River", "On the Statue of Liberty"], "a": 0, "why": "It was speared on the spike at the top of the Empire State Building." },
-        { "q": "What happened to the giant peach in the end?", "type": "find", "o": ["Children ate it", "It was put in a museum", "It flew away", "It was thrown in the sea"], "a": 0, "why": "James let the children of New York eat it, and they ate the whole thing." },
-        { "q": "How had James's life changed by the end?", "type": "infer", "o": ["He was lonely again", "He had lots of friends and a happy home", "He went back to his aunts", "He became a pilot"], "a": 1, "why": "He lived in the peach stone in Central Park, with friends visiting every day." },
-        { "q": "What is the main message of the story?", "type": "purpose", "o": ["Being brave and kind can change your life", "Peaches are dangerous", "Never trust insects", "Always listen to your aunts"], "a": 0, "why": "James goes from lonely and bullied to brave, clever and loved." }
-      ]
+     "q": "Put these events in order.",
+     "type": "order",
+     "items": [
+      "James's parents are killed by a rhinoceros",
+      "James goes to live with his aunts",
+      "An old man gives James a bag of magic",
+      "A peach grows bigger and bigger"
+     ],
+     "why": "Parents, aunts, magic, peach."
     }
-  ],
-  "final": [
-    { "q": "Which creature always complains that he's blind and miserable?", "type": "infer", "o": ["The Earthworm", "The Ladybird", "The Grasshopper", "Miss Spider"], "a": 0, "why": "The Earthworm is a worrier who thinks everything will go wrong." },
-    { "q": "Put the whole story in order.", "type": "order", "items": ["James spills the magic", "James enters the peach", "The peach rolls into the sea", "Seagulls lift the peach", "The peach lands in New York"], "why": "Magic, peach, sea, seagulls, New York." },
-    { "q": "What made James's life with the aunts so different from his life at the end?", "type": "infer", "o": ["At the end he had friends who cared about him", "At the end he was rich", "At the end he lived by the sea", "Nothing changed"], "a": 0, "why": "With the aunts he was alone and bullied. At the end he had real friends." },
-    { "q": "Which word best describes James?", "type": "infer", "o": ["Brave", "Lazy", "Mean", "Boastful"], "a": 0, "why": "He goes into the peach, comes up with the plans, and rescues the Centipede." },
-    { "q": "Why do you think Roald Dahl made the aunts so horrible?", "type": "purpose", "o": ["So we cheer when James escapes and finds a better life", "Because all aunts are mean", "To make the book shorter", "So the peach would grow"], "a": 0, "why": "Horrible villains make the happy ending feel even better." }
-  ]
+   ],
+   "predict": {
+    "q": "What do you think is inside the giant peach?",
+    "o": [
+     "Something alive",
+     "Treasure",
+     "Just a giant peach stone",
+     "A secret door to another world"
+    ]
+   }
+  },
+  {
+   "label": "Chapters 8–13",
+   "upTo": "the end of chapter 13",
+   "qs": [
+    {
+     "q": "Why is James sent outside at night?",
+     "type": "find",
+     "o": [
+      "To pick up the rubbish the crowds left",
+      "To feed the animals",
+      "To hide from visitors",
+      "To guard the peach from thieves"
+     ],
+     "a": 0,
+     "why": "The aunts make him clean up after the crowds."
+    },
+    {
+     "q": "When James first sees the creatures, he is described as frozen with fear. Which word best matches how he feels?",
+     "type": "word",
+     "o": [
+      "Terrified",
+      "Curious",
+      "Embarrassed",
+      "Annoyed"
+     ],
+     "a": 0,
+     "why": "'Frozen with fear' means too scared to move.",
+     "trap": {
+      "1": "He becomes curious later, but at first he's terrified."
+     }
+    },
+    {
+     "q": "Which creature is the most cheerful and boastful?",
+     "type": "infer",
+     "o": [
+      "The Centipede",
+      "The Earthworm",
+      "The Ladybird",
+      "Miss Spider"
+     ],
+     "a": 0,
+     "why": "He brags about his hundred legs (he really has 42) and jokes constantly.",
+     "trap": {
+      "1": "The Earthworm is the gloomy worrier."
+     }
+    },
+    {
+     "q": "The creatures say they've been waiting for James. What does this suggest?",
+     "type": "infer",
+     "o": [
+      "They see James as part of the group and need his help",
+      "They want to eat him",
+      "They were bored and wanted a visitor",
+      "They want to send him back to his aunts"
+     ],
+     "a": 0,
+     "why": "They welcome him like a friend: 'You're one of us now.' Later he becomes their leader.",
+     "trap": {
+      "2": "Too simple. Their welcome shows they want him as one of them."
+     },
+     "y6": true
+    },
+    {
+     "q": "What is the main way the creatures are different from the aunts?",
+     "type": "infer",
+     "o": [
+      "They treat James kindly and with respect",
+      "They are much bigger",
+      "They are richer",
+      "They live in a house"
+     ],
+     "a": 0,
+     "why": "For the first time someone is kind to James."
+    }
+   ],
+   "predict": {
+    "q": "What do you think the creatures plan to do?",
+    "o": [
+     "Escape in the peach",
+     "Stay hidden forever",
+     "Scare the aunts away",
+     "Eat the whole peach"
+    ]
+   }
+  },
+  {
+   "label": "Chapters 14–19",
+   "upTo": "the end of chapter 19",
+   "qs": [
+    {
+     "q": "How does the peach start rolling?",
+     "type": "find",
+     "o": [
+      "The Centipede bites through the stem",
+      "The aunts push it",
+      "A storm blows it over",
+      "James cuts the branch"
+     ],
+     "a": 0,
+     "why": "Snip! And off it rolls."
+    },
+    {
+     "q": "What happens to the aunts?",
+     "type": "find",
+     "o": [
+      "The peach squashes them flat",
+      "They chase the peach to the sea",
+      "They fall into the sea",
+      "They run away to London"
+     ],
+     "a": 0,
+     "why": "Dahl doesn't make us feel sad about it!"
+    },
+    {
+     "q": "Dahl describes the aunts' end in a funny way rather than a sad way. Why?",
+     "type": "purpose",
+     "o": [
+      "The aunts were so cruel that readers feel they deserved it",
+      "He didn't know how to write sad scenes",
+      "He wanted readers to feel sorry for them",
+      "It shows the peach was dangerous"
+     ],
+     "a": 0,
+     "why": "Dahl often punishes his villains in silly ways so readers cheer.",
+     "trap": {
+      "2": "He clearly doesn't want sympathy for them."
+     },
+     "y6": true
+    },
+    {
+     "q": "When the peach lands in the sea, what problem do the travellers face first?",
+     "type": "find",
+     "o": [
+      "They have nothing to eat",
+      "They are cold",
+      "They can't swim",
+      "They are lost"
+     ],
+     "a": 0,
+     "why": "Until James realises they can eat the peach!"
+    },
+    {
+     "q": "What does James's solution about food show about him?",
+     "type": "infer",
+     "o": [
+      "He thinks clearly in a crisis",
+      "He is very hungry",
+      "He is bossy",
+      "He is lucky"
+     ],
+     "a": 0,
+     "why": "He stays calm and finds an answer the others missed.",
+     "trap": {
+      "3": "It's not luck; it's thinking."
+     }
+    }
+   ]
+  },
+  {
+   "label": "Chapters 20–25",
+   "upTo": "the end of chapter 25",
+   "qs": [
+    {
+     "q": "What danger attacks the peach at sea?",
+     "type": "find",
+     "o": [
+      "Sharks",
+      "Pirates",
+      "A whale",
+      "An octopus"
+     ],
+     "a": 0,
+     "why": "They take bites out of it!"
+    },
+    {
+     "q": "How does James plan to lift the peach out of the water?",
+     "type": "find",
+     "o": [
+      "Tie seagulls to the stem with silk and spider thread",
+      "Use the Centipede's legs as oars",
+      "Blow it with the wind",
+      "Ask a ship for help"
+     ],
+     "a": 0,
+     "why": "Hundreds of seagulls lift it up!"
+    },
+    {
+     "q": "Why is the Earthworm unhappy about the plan?",
+     "type": "infer",
+     "o": [
+      "He must be the bait to attract the seagulls",
+      "He hates heights",
+      "He can't spin thread",
+      "He wanted to be leader"
+     ],
+     "a": 0,
+     "why": "Seagulls love worms, so he's the lure!"
+    },
+    {
+     "q": "Which phrase best sums up James's role by this point?",
+     "type": "infer",
+     "o": [
+      "He has become the group's leader",
+      "He is still the youngest and least important",
+      "He is a prisoner of the creatures",
+      "He is trying to get home"
+     ],
+     "a": 0,
+     "why": "They now turn to him for ideas and he directs the plan.",
+     "trap": {
+      "1": "He IS the youngest, but they rely on him now."
+     },
+     "y6": true
+    },
+    {
+     "q": "Put these events in order.",
+     "type": "order",
+     "items": [
+      "Sharks attack the peach",
+      "James thinks of the seagull plan",
+      "The Earthworm is used as bait",
+      "The seagulls lift the peach"
+     ],
+     "why": "Sharks, plan, bait, lift."
+    }
+   ],
+   "predict": {
+    "q": "Where do you think the seagulls will take the peach?",
+    "o": [
+     "Somewhere far away across the ocean",
+     "Back home",
+     "To the moon",
+     "Nowhere, they'll fall in the sea"
+    ]
+   }
+  },
+  {
+   "label": "Chapters 26–30",
+   "upTo": "the end of chapter 30",
+   "qs": [
+    {
+     "q": "How does the Centipede fall off the peach?",
+     "type": "find",
+     "o": [
+      "He's dancing and showing off near the edge",
+      "The wind blows him",
+      "The Earthworm pushes him",
+      "A seagull grabs him"
+     ],
+     "a": 0,
+     "why": "Showing off catches up with him!"
+    },
+    {
+     "q": "Who rescues the Centipede?",
+     "type": "find",
+     "o": [
+      "James",
+      "Miss Spider",
+      "The Glow-worm",
+      "The Grasshopper"
+     ],
+     "a": 0,
+     "why": "James dives in after him."
+    },
+    {
+     "q": "What does James's rescue of the Centipede show, considering how the Centipede has acted?",
+     "type": "infer",
+     "o": [
+      "James is loyal even to someone who annoys others",
+      "James wants to be thanked",
+      "James didn't think about it",
+      "James likes the Centipede most"
+     ],
+     "a": 0,
+     "why": "The Centipede is rude and boastful, yet James risks himself to save him.",
+     "trap": {
+      "1": "Nothing suggests he wants thanks."
+     },
+     "y6": true
+    },
+    {
+     "q": "Who are the Cloud-Men?",
+     "type": "find",
+     "o": [
+      "Creatures who make the weather in the clouds",
+      "Angels",
+      "Pilots",
+      "Ghosts"
+     ],
+     "a": 0,
+     "why": "They make hail, snow and rainbows."
+    },
+    {
+     "q": "Why do the Cloud-Men attack?",
+     "type": "infer",
+     "o": [
+      "The Centipede insults them",
+      "They want the peach",
+      "They're always angry",
+      "James waves at them"
+     ],
+     "a": 0,
+     "why": "The Centipede can't keep his mouth shut!"
+    }
+   ],
+   "predict": {
+    "q": "How do you think the journey will end?",
+    "o": [
+     "They land in a big city",
+     "They fall back into the sea",
+     "They live in the clouds",
+     "They fly home to England"
+    ]
+   }
+  },
+  {
+   "label": "Chapters 31–39",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Why do people in New York panic when they see the peach?",
+     "type": "infer",
+     "o": [
+      "They think it's a bomb",
+      "They think it's a ghost",
+      "They hate fruit",
+      "They think it's falling apart"
+     ],
+     "a": 0,
+     "why": "A giant round thing in the sky during wartime fears."
+    },
+    {
+     "q": "Where does the peach land?",
+     "type": "find",
+     "o": [
+      "On the spike of the Empire State Building",
+      "In Central Park",
+      "In the ocean",
+      "On a ship"
+     ],
+     "a": 0,
+     "why": "Speared on top of the skyscraper!"
+    },
+    {
+     "q": "What happens to the creatures in New York?",
+     "type": "find",
+     "o": [
+      "They become famous and get good jobs",
+      "They are put in a zoo",
+      "They go back to England",
+      "They are sent to a museum"
+     ],
+     "a": 0,
+     "why": "The Centipede even sells boots!"
+    },
+    {
+     "q": "Where does James live at the end?",
+     "type": "find",
+     "o": [
+      "Inside the giant peach stone in Central Park",
+      "With a rich family",
+      "Back with his aunts' neighbours",
+      "In the Empire State Building"
+     ],
+     "a": 0,
+     "why": "Kids visit him every day."
+    },
+    {
+     "q": "How has James's life changed from the start of the book to the end?",
+     "type": "infer",
+     "o": [
+      "He goes from lonely and mistreated to loved and surrounded by friends",
+      "He goes from poor to rich",
+      "He goes from scared to angry",
+      "His life is the same but in a new city"
+     ],
+     "a": 0,
+     "why": "That change is the heart of the story.",
+     "trap": {
+      "1": "Partly true, but the bigger change is friendship and happiness."
+     },
+     "y6": true
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Which creature always complains that things will go wrong?",
+   "type": "infer",
+   "o": [
+    "The Earthworm",
+    "The Ladybird",
+    "The Grasshopper",
+    "Miss Spider"
+   ],
+   "a": 0,
+   "why": "He's a pessimist."
+  },
+  {
+   "q": "What is the main theme of the book?",
+   "type": "purpose",
+   "o": [
+    "Kindness and friendship can change a lonely life",
+    "Fruit is good for you",
+    "Never trust strangers",
+    "Bad things happen at sea"
+   ],
+   "a": 0,
+   "why": "James finds a family with the creatures.",
+   "trap": {
+    "2": "The old man is a stranger who HELPS him, so that's not the message."
+   },
+   "y6": true
+  },
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "James goes to live with his aunts",
+    "The peach squashes the aunts",
+    "The seagulls lift the peach",
+    "The peach lands on the Empire State Building"
+   ],
+   "why": "Aunts, squashed, lifted, landed."
+  },
+  {
+   "q": "Which word best describes the old man who gives James the magic?",
+   "type": "infer",
+   "o": [
+    "Mysterious",
+    "Cruel",
+    "Foolish",
+    "Greedy"
+   ],
+   "a": 0,
+   "why": "We never learn who he is."
+  },
+  {
+   "q": "Who 'wrote' the story, according to the ending?",
+   "type": "structure",
+   "o": [
+    "James, in his peach-stone house",
+    "The Centipede",
+    "Roald Dahl's aunt",
+    "The Cloud-Men"
+   ],
+   "a": 0,
+   "why": "Dahl hints that James wrote it down."
+  }
+ ]
 }

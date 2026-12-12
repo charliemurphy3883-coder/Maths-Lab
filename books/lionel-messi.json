@@ -11,70 +11,77 @@
    "upTo": "the part where Messi is a young boy playing in Argentina",
    "qs": [
     {
-     "q": "Where was Lionel Messi born?",
-     "type": "find",
+     "q": "Leo was much smaller than the other boys but still the best player. What does this tell us?",
+     "type": "infer",
      "o": [
-      "Rosario, Argentina",
-      "Barcelona, Spain",
-      "Buenos Aires, Argentina",
-      "Madrid, Spain"
+      "Skill and speed can matter more than size",
+      "Small players always win",
+      "The other boys were not trying",
+      "Size never matters in any sport"
      ],
      "a": 0,
-     "why": "Messi was born in Rosario, Argentina, in 1987.",
+     "why": "His talent beat bigger kids.",
      "trap": {
-      "1": "He moved to Barcelona later. He wasn't born there."
+      "3": "Too strong. Size can matter, but it isn't everything."
      }
     },
     {
-     "q": "Which family member first took Leo to play football and believed in him?",
-     "type": "find",
+     "q": "Leo's grandmother Celia pushed coaches to let him play with older boys. Which word best describes her?",
+     "type": "infer",
      "o": [
-      "His grandmother",
-      "His teacher",
-      "His uncle in Spain",
-      "His big sister"
+      "Determined",
+      "Bossy",
+      "Worried",
+      "Strict"
      ],
      "a": 0,
-     "why": "His grandmother Celia took him to training and pushed the coaches to let him play. He points to the sky for her when he scores."
-    },
-    {
-     "q": "What problem did Leo have as a young boy?",
-     "type": "find",
-     "o": [
-      "He wasn't growing properly",
-      "He was scared of the ball",
-      "He couldn't run fast",
-      "He had a broken leg"
-     ],
-     "a": 0,
-     "why": "Doctors found he had a growth hormone problem, so he was much smaller than other kids.",
+     "why": "She believed in him and wouldn't take no for an answer.",
      "trap": {
-      "2": "The opposite! He was tiny but very fast."
+      "1": "She was pushy, but for a good reason. 'Determined' is the better fit."
      }
     },
     {
-     "q": "Leo's nickname is 'La Pulga'. What do you think it means?",
+     "q": "Why does Messi point to the sky when he scores?",
+     "type": "infer",
+     "o": [
+      "To honour his grandmother, who died when he was young",
+      "To ask for a pass",
+      "To thank the fans",
+      "Because it's a team rule"
+     ],
+     "a": 0,
+     "why": "He dedicates goals to Celia."
+    },
+    {
+     "q": "The doctors said Leo had a growth hormone problem. Why might the author tell us this early in the book?",
+     "type": "purpose",
+     "o": [
+      "It sets up a challenge he must overcome, making his success more impressive",
+      "To teach readers about medicine",
+      "To explain why he played for Argentina",
+      "To show he was often sick"
+     ],
+     "a": 0,
+     "why": "Biographies often start with a struggle so the ending feels like a triumph.",
+     "trap": {
+      "1": "It does give some facts, but the main purpose is the story of overcoming."
+     },
+     "y6": true
+    },
+    {
+     "q": "What does 'La Pulga' (The Flea) suggest about how people saw Leo?",
      "type": "word",
      "o": [
-      "The Flea",
-      "The King",
-      "The Rocket",
-      "The Wizard"
+      "Small, quick and hard to catch",
+      "Annoying to play against",
+      "Weak and easy to stop",
+      "Jumpy and nervous"
      ],
      "a": 0,
-     "why": "'La Pulga' means 'The Flea', because he was small and quick."
-    },
-    {
-     "q": "Which local club did Leo play for as a boy?",
-     "type": "find",
-     "o": [
-      "Newell's Old Boys",
-      "Real Madrid",
-      "Boca Juniors",
-      "Manchester United"
-     ],
-     "a": 0,
-     "why": "He played for Newell's Old Boys in Rosario."
+     "why": "A flea is tiny and fast!",
+     "trap": {
+      "1": "Defenders might agree, but the nickname is about size and speed."
+     }
     }
    ],
    "predict": {
@@ -92,70 +99,62 @@
    "upTo": "the part where Messi joins Barcelona's first team",
    "qs": [
     {
-     "q": "Why did Leo's family move to Spain?",
+     "q": "Why did the Messi family take the risk of moving to Spain?",
      "type": "infer",
      "o": [
-      "Barcelona offered to pay for his treatment if he joined them",
-      "They wanted a holiday",
-      "His dad got a job in a shop",
-      "Argentina was too cold"
+      "Barcelona would pay for Leo's treatment and give him a future",
+      "They wanted a new adventure",
+      "Argentina had no good clubs",
+      "Leo was bored at home"
      ],
      "a": 0,
-     "why": "Barcelona agreed to pay for his growth treatment if he joined their youth academy.",
+     "why": "Treatment AND a chance to become a pro.",
      "trap": {
-      "1": "They moved for good, not for a holiday."
+      "1": "It was a hard choice, not just an adventure."
      }
     },
     {
-     "q": "What did a Barcelona official famously write Leo's first contract on?",
-     "type": "find",
+     "q": "A Barcelona official signed Leo on a paper napkin. What does this show?",
+     "type": "infer",
      "o": [
-      "A paper napkin",
-      "A football",
-      "A train ticket",
-      "A school book"
+      "He was afraid another club would sign Leo first",
+      "He always signed players on napkins",
+      "He didn't take Leo seriously",
+      "There was no paper in Spain"
      ],
      "a": 0,
-     "why": "Carles Rexach was so keen to sign him that he wrote the deal on a paper napkin."
-    },
-    {
-     "q": "How old was Leo when he moved to Barcelona?",
-     "type": "find",
-     "o": [
-      "About 13",
-      "About 5",
-      "About 18",
-      "About 25"
-     ],
-     "a": 0,
-     "why": "He was about 13 years old."
-    },
-    {
-     "q": "What was Barcelona's youth academy called?",
-     "type": "find",
-     "o": [
-      "La Masia",
-      "The Camp Nou",
-      "The Bernabéu",
-      "The Academy of Stars"
-     ],
-     "a": 0,
-     "why": "La Masia is Barcelona's famous academy. The Camp Nou is the stadium.",
+     "why": "He was so keen he grabbed the nearest thing!",
      "trap": {
-      "1": "The Camp Nou is Barcelona's stadium, not the academy."
+      "2": "The opposite: he took Leo VERY seriously."
      }
     },
     {
-     "q": "Why might moving to a new country at 13 have been hard for Leo?",
+     "q": "Leo was very shy when he arrived at La Masia. How might this have made his early days harder than they were for other boys?",
      "type": "infer",
      "o": [
-      "He missed his family, friends and home",
-      "He didn't like football any more",
-      "He had to stop going to school",
-      "He couldn't find a ball"
+      "He found it hard to make friends far from home, so he was lonely",
+      "He couldn't understand football in Spain",
+      "The coaches ignored shy players",
+      "He wasn't allowed to play"
      ],
      "a": 0,
-     "why": "Some of his family went back to Argentina and he was a shy boy far from home."
+     "why": "Shyness plus homesickness made it tough.",
+     "trap": {
+      "2": "Nothing suggests coaches ignored him."
+     },
+     "y6": true
+    },
+    {
+     "q": "Which sentence is an OPINION, not a fact?",
+     "type": "structure",
+     "o": [
+      "Messi is the most exciting player ever to watch",
+      "Messi joined Barcelona as a teenager",
+      "Messi was born in Rosario",
+      "Messi played for Newell's Old Boys"
+     ],
+     "a": 0,
+     "why": "'Most exciting' is a judgement. People can disagree."
     },
     {
      "q": "Put these events in order.",
@@ -164,9 +163,9 @@
       "Leo plays for Newell's Old Boys",
       "Doctors find he isn't growing properly",
       "Barcelona sign him on a napkin",
-      "He joins La Masia"
+      "He makes his first-team debut"
      ],
-     "why": "Newell's, then the growth problem, then Barcelona, then La Masia."
+     "why": "Newell's, growth problem, napkin, debut."
     }
    ],
    "predict": {
@@ -184,66 +183,58 @@
    "upTo": "the part where Messi leaves Barcelona",
    "qs": [
     {
-     "q": "Which player passed to Leo for his first Barcelona goal?",
-     "type": "find",
-     "o": [
-      "Ronaldinho",
-      "Cristiano Ronaldo",
-      "Neymar",
-      "Maradona"
-     ],
-     "a": 0,
-     "why": "Ronaldinho, Barcelona's star at the time, set up Leo's first goal in 2005."
-    },
-    {
-     "q": "What is the Ballon d'Or?",
-     "type": "word",
-     "o": [
-      "An award for the best player in the world",
-      "A type of football boot",
-      "A famous stadium",
-      "A football trophy for teams"
-     ],
-     "a": 0,
-     "why": "The Ballon d'Or is the award for the world's best player. Messi has won it a record eight times."
-    },
-    {
-     "q": "How many Ballon d'Or awards has Messi won?",
-     "type": "find",
-     "o": [
-      "8",
-      "3",
-      "5",
-      "1"
-     ],
-     "a": 0,
-     "why": "He's won a record eight, more than anyone else."
-    },
-    {
-     "q": "Why was Leo's goal against Getafe in 2007 so famous?",
+     "q": "Ronaldinho helped Leo with his first goal and looked after him. What does this tell us about Ronaldinho?",
      "type": "infer",
      "o": [
-      "He dribbled past lots of players, like Maradona once did",
-      "It was his first ever goal",
-      "He scored with his head from halfway",
-      "He scored it as goalkeeper"
+      "He was generous to a young teammate",
+      "He wanted to be famous",
+      "He didn't like scoring",
+      "He was Leo's coach"
      ],
      "a": 0,
-     "why": "He ran from his own half past several players, almost exactly like Maradona's famous 1986 goal."
+     "why": "Big stars don't always help newcomers."
     },
     {
-     "q": "Why did Messi leave Barcelona in 2021?",
-     "type": "find",
+     "q": "Messi has won a record eight Ballon d'Or awards. What does 'record' mean here?",
+     "type": "word",
      "o": [
-      "The club couldn't afford to keep him",
-      "He wanted to retire",
-      "He got into trouble",
-      "He wanted to play cricket"
+      "More than anyone else has ever won",
+      "A music album",
+      "A written list",
+      "A video of the match"
      ],
      "a": 0,
-     "why": "Barcelona had money problems and couldn't sign his new contract, so he moved to Paris Saint-Germain.",
+     "why": "A record is the best ever achieved."
+    },
+    {
+     "q": "Messi stayed at Barcelona for most of his career when other clubs offered more money. What does this MOST LIKELY show?",
+     "type": "infer",
+     "o": [
+      "He felt loyal to the club that helped him",
+      "He didn't know about the offers",
+      "He didn't like travelling",
+      "Barcelona forced him to stay"
+     ],
+     "a": 0,
+     "why": "Barcelona gave him his chance and paid for his treatment.",
      "trap": {
-      "1": "He kept playing for many more years."
+      "3": "He signed contracts, but nothing suggests force."
+     },
+     "y6": true
+    },
+    {
+     "q": "Why was leaving Barcelona in 2021 emotional for Messi?",
+     "type": "infer",
+     "o": [
+      "It had been his home since he was 13",
+      "He didn't want to play any more",
+      "He was angry at the fans",
+      "He was moving back to Argentina"
+     ],
+     "a": 0,
+     "why": "He cried at his farewell.",
+     "trap": {
+      "3": "He moved to Paris, not Argentina."
      }
     }
    ]
@@ -253,84 +244,64 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which country did Messi win the 2022 World Cup with?",
-     "type": "find",
+     "q": "Why did winning the 2022 World Cup mean so much to Messi?",
+     "type": "infer",
      "o": [
-      "Argentina",
-      "Spain",
-      "France",
-      "Brazil"
+      "He had come close before and it was the one big trophy he was missing",
+      "It was his first trophy ever",
+      "He scored every goal",
+      "It was in Argentina"
      ],
      "a": 0,
-     "why": "Argentina beat France in the final in Qatar."
-    },
-    {
-     "q": "Who did Argentina beat in the 2022 World Cup final?",
-     "type": "find",
-     "o": [
-      "France",
-      "Brazil",
-      "Germany",
-      "England"
-     ],
-     "a": 0,
-     "why": "They beat France on penalties after an amazing 3–3 draw."
-    },
-    {
-     "q": "Which American club did Messi join in 2023?",
-     "type": "find",
-     "o": [
-      "Inter Miami",
-      "LA Galaxy",
-      "New York Yankees",
-      "Chicago Bulls"
-     ],
-     "a": 0,
-     "why": "He joined Inter Miami in the USA.",
+     "why": "He lost the 2014 final. Finally!",
      "trap": {
-      "2": "That's a baseball team!"
+      "1": "He'd won lots of trophies already."
      }
     },
     {
-     "q": "What does Messi's story teach us most?",
-     "type": "purpose",
+     "q": "The final against France finished 3–3. What does that suggest about the match?",
+     "type": "infer",
      "o": [
-      "Keep working hard even when things are tough",
-      "Being tall is the most important thing",
-      "Only lucky people succeed",
-      "Give up when you're small"
+      "It was very close and exciting",
+      "Argentina won easily",
+      "France played badly",
+      "It was boring"
      ],
      "a": 0,
-     "why": "He was told he was too small, but he kept going and became one of the greatest ever."
+     "why": "It went to penalties!"
     },
     {
-     "q": "What kind of book is this?",
-     "type": "structure",
+     "q": "Some people say the story of Messi is about talent; others say it's about hard work. Which is best supported by the whole book?",
+     "type": "infer",
      "o": [
-      "A biography: the true story of a real person's life",
-      "A made-up adventure story",
-      "A poem",
-      "A football rule book"
+      "Both: he was gifted, but he also had to overcome setbacks and keep working",
+      "Only talent, because he was born great",
+      "Only luck, because Barcelona found him",
+      "Only money, because he was paid well"
      ],
      "a": 0,
-     "why": "It tells the true story of Messi's life, in order."
+     "why": "The book shows his gift AND his struggles.",
+     "trap": {
+      "1": "The book shows he had to fight through problems too."
+     },
+     "y6": true
+    },
+    {
+     "q": "How is this book mostly organised?",
+     "type": "structure",
+     "o": [
+      "In time order, from childhood to now",
+      "By topic, like skills and trophies",
+      "As a list of facts",
+      "As interviews with his friends"
+     ],
+     "a": 0,
+     "why": "Biographies usually go in time order."
     }
    ]
   }
  ],
  "final": [
-  {
-   "q": "Why did Messi point to the sky after scoring?",
-   "type": "infer",
-   "o": [
-    "To remember his grandmother",
-    "To ask for the ball",
-    "To show he wanted a header",
-    "To say it was raining"
-   ],
-   "a": 0,
-   "why": "He dedicates goals to his grandmother Celia, who believed in him."
-  },
   {
    "q": "Put these events in order.",
    "type": "order",
@@ -340,43 +311,53 @@
     "Wins his first Ballon d'Or",
     "Wins the World Cup with Argentina"
    ],
-   "why": "Rosario, Barcelona, the Ballon d'Or (2009), then the World Cup (2022)."
+   "why": "Rosario, Barcelona, Ballon d'Or (2009), World Cup (2022)."
   },
   {
-   "q": "Which word best describes Messi in this book?",
+   "q": "Which word best describes Messi throughout the book?",
    "type": "infer",
    "o": [
     "Determined",
-    "Lazy",
-    "Unlucky",
-    "Grumpy"
+    "Confident",
+    "Lucky",
+    "Fearless"
    ],
    "a": 0,
-   "why": "He never gave up, even when people said he was too small."
+   "why": "He kept going through every setback.",
+   "trap": {
+    "1": "He was actually quite shy, not loudly confident."
+   }
   },
   {
-   "q": "What was surprising about Leo's size?",
-   "type": "find",
+   "q": "Why do you think the author chose Messi's story for young readers?",
+   "type": "purpose",
    "o": [
-    "He was tiny but became one of the best players ever",
-    "He was the tallest in his team",
-    "He was too big for his boots",
-    "He was the same size as everyone"
+    "To inspire kids who are told they're 'too small' or 'not good enough'",
+    "To teach the rules of football",
+    "To sell football boots",
+    "To compare him with Ronaldo"
    ],
    "a": 0,
-   "why": "Doctors said he wasn't growing, but his skill made him a superstar."
+   "why": "His story shows how setbacks can be beaten.",
+   "trap": {
+    "3": "The book is about Messi's own journey."
+   },
+   "y6": true
   },
   {
-   "q": "Which clubs has Messi played for, in order?",
-   "type": "find",
+   "q": "What does 'biography' mean?",
+   "type": "word",
    "o": [
-    "Barcelona, PSG, Inter Miami",
-    "Inter Miami, PSG, Barcelona",
-    "PSG, Barcelona, Inter Miami",
-    "Real Madrid, PSG, Barcelona"
+    "A true story of someone's life written by another person",
+    "A story you write about yourself",
+    "A made-up story",
+    "A science book about living things"
    ],
    "a": 0,
-   "why": "Barcelona, then Paris Saint-Germain, then Inter Miami."
+   "why": "An autobiography is written by the person themself.",
+   "trap": {
+    "1": "That's an AUTObiography."
+   }
   }
  ]
 }

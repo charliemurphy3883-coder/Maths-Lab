@@ -311,7 +311,7 @@
 
   /* ---------- learner model ---------- */
   function newReadState() {
-    return { level: 1, done: {}, recent: [], types: {}, ev: { tries: 0, ok: 0 }, tooFast: 0, books: {}, packs: [], predictions: {}, history: [], reading: {}, remote: null, stones: 0, marvelSeen: {}, marvelRounds: 0 };
+    return { level: 2, y5: 1, done: {}, recent: [], types: {}, ev: { tries: 0, ok: 0 }, tooFast: 0, books: {}, packs: [], predictions: {}, history: [], reading: {}, remote: null, stones: 0, marvelSeen: {}, marvelRounds: 0 };
   }
   function nextPassage(R) {
     const pool = PASSAGES.filter(p => p.level === R.level);

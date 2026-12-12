@@ -289,7 +289,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v3.5 · 12 Dec";
+  const APP_VERSION = "v3.6 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -908,7 +908,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
   const RL = window.ReadingLab;
   if (!S.read) S.read = RL.newReadState();
   { const d = RL.newReadState(); for (const k in d) if (S.read[k] == null) S.read[k] = d[k]; }
-  const RD = () => { if (!S.read) S.read = RL.newReadState(); return S.read; };
+  const RD = () => { if (!S.read) S.read = RL.newReadState(); if (!S.read.y5) { S.read.y5 = 1; if (S.read.level < 2) S.read.level = 2; } return S.read; };
   const TYPE_COL = { find: "#2f6bff", infer: "#8b5cf6", word: "#ff8a3d", purpose: "#ff4fa3", structure: "#12c2c9", order: "#1fc46b" };
   const wc = s => String(s).trim().split(/\s+/).length;
   const pWords = p => wc(p.paras.flat().join(" "));
@@ -1203,7 +1203,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
       }
     }
     const tip = (RL.TYPES[qd.type] || {}).tip;
-    return `<div class="row between">${typeChip(qd.type)}<span class="row" style="gap:6px">${qd.review ? `<span class="chip">🧠 Remember back: ${esc(qd.review)}</span>` : ""}<span class="chip">${rr.qi + 1} of ${n}</span></span></div>
+    return `<div class="row between"><span class="row" style="gap:6px">${typeChip(qd.type)}${qd.y6 ? `<span class="chip" style="background:#ffd23f;color:#24164f">⭐ Year 6 challenge</span>` : ""}</span><span class="row" style="gap:6px">${qd.review ? `<span class="chip">🧠 Remember back: ${esc(qd.review)}</span>` : ""}<span class="chip">${rr.qi + 1} of ${n}</span></span></div>
       <div class="prompt" style="font-size:1.35rem">${md(qd.q)}</div>
       ${body}${fb}
       ${q.phase === "result" ? `<button class="btn ${q.credit === 1 ? "green" : "blue"} big" id="rnext">${rr.qi + 1 >= n ? (rr.predict ? "One more thing 🔮" : "See my results 🏆") : "Next question ➜"}</button>`
@@ -1266,7 +1266,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
   function finishQ(credit, evOk) {
     const q = rr.q, qd = q.qd, lvl = rr.level || 1;
     if (rr.kind === "marvel") RD().marvelSeen[qd.idx] = 1; else RL.recordQuestion(RD(), qd.type, credit > 0, evOk);
-    const full = 10 + 5 * lvl - (q.elimErr ? 3 : 0);
+    const full = 10 + 5 * lvl + (qd.y6 ? 5 : 0) - (q.elimErr ? 3 : 0);
     const pts = credit === 1 ? full : credit === 0.5 ? Math.round(full / 2) : 0;
     S.points += pts; rr.pts += pts; rr.results.push(credit);
     if (evOk != null) { rr.proofTries++; if (evOk) rr.proofs++; }
