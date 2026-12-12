@@ -101,6 +101,83 @@ h1{font-size:2.3rem} h2{font-size:1.5rem} h3{font-size:1.2rem}
 .prompt{font-size:1.6rem;font-weight:600;line-height:1.3;flex:1;min-width:0}
 .prompt b{color:var(--purple)}
 .nw{white-space:nowrap}
+/* reading */
+/* library */
+.library{gap:14px}
+.shelf{display:grid;gap:8px}
+.shelf h3{font-size:1.15rem}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px;-webkit-overflow-scrolling:touch;border-bottom:8px solid #e9dcc8;border-radius:0 0 6px 6px;scrollbar-width:thin}
+.bk{position:relative;flex:none;width:118px;display:grid;gap:6px;scroll-snap-align:start;text-align:left}
+.bk.big{width:160px}
+.cover{position:relative;display:grid;align-content:space-between;width:100%;aspect-ratio:2/3;border-radius:6px 12px 12px 6px;overflow:hidden;background:#ddd;box-shadow:0 6px 12px rgba(36,22,79,.25), inset 6px 0 0 rgba(0,0,0,.18);transition:transform .15s}
+.bk:active .cover{transform:scale(.96)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .cv-fallback{display:none}
+.cover.noimg{background:#8b5cf6;color:#fff;padding:10px;font-weight:700}
+.cover.noimg .cv-fallback{display:block}
+.cover.gen{background:linear-gradient(160deg,color-mix(in srgb,var(--bc) 78%,#fff),var(--bc) 60%,color-mix(in srgb,var(--bc) 70%,#000));color:#fff;padding:10px 8px 10px 14px}
+.cv-series{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.9;line-height:1.2}
+.cv-icon{font-size:2.2rem;line-height:1;justify-self:center}
+.cover.big .cv-icon{font-size:3rem}
+.cv-title{font-weight:700;font-size:.95rem;line-height:1.12;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.cover.big .cv-title{font-size:1.15rem}
+.cv-author{font-size:.7rem;opacity:.9}
+.bk-title{font-size:.82rem;font-weight:600;line-height:1.15;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ribbon{position:absolute;top:-6px;right:8px;font-size:1.6rem;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.qbadge{position:absolute;left:6px;top:6px;background:#fff;color:var(--ink);border-radius:999px;padding:2px 8px;font-size:.7rem;font-weight:700;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.bk .bar{height:6px}
+.bookdetail{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
+.bookdetail .cover{width:150px}
+@media (max-width:480px){.bookdetail{grid-template-columns:110px minmax(0,1fr)}.bookdetail .cover{width:110px}}
+.bookside .cover{width:180px}
+.marvel-card{background:linear-gradient(135deg,#1d1030,#4a1240 55%,#c8102e);color:#fff}
+.marvel-side{background:linear-gradient(160deg,#1d1030,#4a1240);color:#fff}
+.marvel-side .muted{color:rgba(255,255,255,.8)}
+.stones{display:flex;gap:10px;flex-wrap:wrap}
+.stone{display:grid;justify-items:center;gap:4px}
+.stone i{width:38px;height:38px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.35);display:block}
+.stone.on i{background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--sc) 40%,color-mix(in srgb,var(--sc) 60%,#000));border-color:#fff;box-shadow:0 0 16px var(--sc)}
+.stone small{font-size:.7rem;font-weight:700;opacity:.9}
+.card:not(.marvel-card):not(.marvel-side) .stone i{background:#eee;border-color:#ccc}
+.card:not(.marvel-card):not(.marvel-side) .stone.on i{background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--sc) 40%,color-mix(in srgb,var(--sc) 60%,#000));box-shadow:0 0 12px var(--sc)}
+
+.read-mission{background:linear-gradient(135deg,#a7f3d0,#5eead4 55%,#38bdf8);color:var(--ink)}
+.bookicon{font-size:4rem;line-height:1;flex:none}
+.prog i.half{background:var(--yellow)}
+.rbody{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}
+.passage{font-size:1.22rem;line-height:1.65;max-height:calc(100vh - 140px);overflow:auto}
+.passage p{margin:0}
+.passage p.stanza{font-style:italic}
+.sent{border-radius:6px;padding:1px 2px;transition:background .2s}
+.passage.proving .sent{background:#fff4c2;box-shadow:inset 0 -3px 0 #ffc93c;cursor:pointer}
+.passage.proving .sent:active{background:#ffe27a}
+.sent.ev{background:#c9f7dd;box-shadow:inset 0 -3px 0 var(--green)}
+.sent.miss{background:#ffe0e1;box-shadow:inset 0 -3px 0 var(--red)}
+@media (max-width:820px){.rbody{grid-template-columns:minmax(0,1fr)}.passage{max-height:44vh}}
+.rpanel{gap:12px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:8px;align-items:stretch}
+.opt .choose{flex:1;text-align:left;background:#fff;border:3px solid var(--line);border-radius:16px;padding:12px 14px;font-size:1.1rem;font-weight:600;min-height:58px;box-shadow:0 4px 0 rgba(36,22,79,.1);display:flex;gap:10px;align-items:center}
+.opt .choose:disabled{color:var(--ink)}
+.opt .choose.sel{border-color:var(--purple);background:#f3efff}
+.opt .choose.right{border-color:var(--green);background:#d9f9e7}
+.opt .choose.wrong{border-color:var(--red);background:#ffe3e4}
+.opt.crossed .choose{text-decoration:line-through;opacity:.4}
+.xbtn{width:58px;flex:none;border-radius:16px;background:#ffe1e3;color:var(--red);font-size:1.4rem;font-weight:700;box-shadow:0 4px 0 rgba(36,22,79,.1)}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--purple);color:#fff;font-weight:700;flex:none}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.book,.bigbook{position:relative;display:grid;gap:6px;align-content:start;text-align:left;padding:14px 12px 12px 22px;border-radius:10px 16px 16px 10px;background:var(--bc);color:#fff;min-height:170px;box-shadow:0 6px 0 rgba(36,22,79,.2)}
+.book .spine,.bigbook .spine{position:absolute;left:0;top:0;bottom:0;width:10px;border-radius:10px 0 0 10px;background:rgba(0,0,0,.25)}
+.btitle{font-weight:700;font-size:1.1rem;line-height:1.15}
+.bauthor{font-size:.85rem;opacity:.9}
+.book .bar{background:rgba(255,255,255,.35)} .book .bar i{background:#fff}
+.bigbook{min-height:200px;max-width:220px}
+.secs{display:grid;gap:8px}
+.secrow{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--soft)}
+.secrow .grow{flex:1;display:grid;min-width:0}
+.secrow.next{background:#d9f9e7}
+.secrow.locked{opacity:.55}
+
 .ver{position:fixed;top:calc(8px + env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));z-index:4;background:rgba(255,255,255,.92);color:var(--ink);font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px;box-shadow:0 3px 0 rgba(36,22,79,.15);pointer-events:none}
 .speak{background:var(--teal);color:#fff;border-radius:16px;padding:8px 14px;font-weight:700;box-shadow:0 4px 0 #0b8f95;display:inline-flex;gap:6px;align-items:center}
 .speak svg{width:22px;height:22px}
@@ -199,7 +276,8 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <main class="app" id="app"></main>
 <nav class="tabs" id="tabs" aria-label="Sections">
   <button data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
-  <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 12h4"/></svg>Learn</button>
+  <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 12h4"/></svg>Maths</button>
+  <button data-tab="read"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg>Reading</button>
   <button data-tab="trophies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Trophies</button>
   <button data-tab="parents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg>Grown-ups</button>
 </nav>
@@ -207,10 +285,11 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <canvas id="confetti" hidden></canvas>
 <script src="engine.js"></script>
 <script src="pad.js"></script>
+<script src="reading.js"></script>
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v2.7 · 21 Nov";
+  const APP_VERSION = "v3.1 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -379,7 +458,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
       <section class="card mission">
         <div class="row between" style="flex-wrap:nowrap">
           <div style="display:grid;gap:8px;min-width:0">
-            <span style="font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem">Today's mission</span>
+            <span style="font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem">Today's maths mission</span>
             <h2 style="font-size:2rem">${d && d.done ? "Mission complete!" : `${n} maths problems`}</h2>
             <p style="margin:0;font-size:1.1rem">${missionText}</p>
             ${d && d.done ? `<div class="stars">${[1, 2, 3].map(i => starSvg(i <= (d.stars || 0))).join("")}</div>` : ""}
@@ -388,6 +467,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
         </div>
         <div>${missionBtn}</div>
       </section>
+      ${readingCardHtml()}
       <div class="grid2">
         <section class="card">
           <h3>🔥 This week</h3>
@@ -412,7 +492,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
   /* ---------- LEARN ---------- */
   function renderLearn() {
     const strands = [...new Set(M.SKILLS.map(s => s.strand))];
-    $("#app").innerHTML = `<div class="hero"><div class="mascot-wrap">${mascot("wow", "bob")}</div><div style="display:grid;gap:8px"><h1 class="white">Learn</h1><div class="bubble">Pick a skill. I'll show you how it works, then you have a go!</div></div></div>` +
+    $("#app").innerHTML = `<div class="hero"><div class="mascot-wrap">${mascot("wow", "bob")}</div><div style="display:grid;gap:8px"><h1 class="white">Maths</h1><div class="bubble">Pick a skill. I'll show you how it works, then you have a go!</div></div></div>` +
       strands.map(str => `<section class="card"><h3 style="color:${STRAND_COL[str]}">${str}</h3><div>${M.SKILLS.filter(s => s.strand === str).map(s => { const st = S.skills[s.id]; return `<div class="skillrow"><span class="dot" style="background:${STRAND_COL[str]}">${s.name[0]}</span><div class="grow"><b>${s.name}</b><div class="bar"><i style="width:${Math.max(3, st.mastery)}%"></i></div></div>${yearChip(st.level)}<button class="btn yellow" data-lesson="${s.id}">Learn</button><button class="btn green" data-practise="${s.id}">Practise</button></div>`; }).join("")}</div></section>`).join("");
     document.querySelectorAll(".mascot-wrap svg").forEach(s => { s.style.width = "110px"; s.style.height = "110px"; });
   }
@@ -451,6 +531,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
       </div>
       <section class="card"><h3>Badges · ${got} of ${M.BADGES.length}</h3>
       <div class="badges">${M.BADGES.map((b, i) => `<div class="badge ${S.badges[b.id] ? "" : "locked"}">${badgeSvg(i)}<b>${b.name}</b><small>${b.desc}</small>${S.badges[b.id] ? `<small>Won ${new Date(S.badges[b.id]).toLocaleDateString("en-AU", { day: "numeric", month: "short" })}</small>` : ""}</div>`).join("")}</div></section>
+      ${readBadgesHtml()}
       <section class="card"><h3>Ranks</h3><div class="row">${M.RANKS.map((r, i) => `<span class="chip" style="${S.points >= r[0] ? `background:${COLORS[i % COLORS.length]};color:#fff` : ""}">${r[1]} · ${r[0].toLocaleString("en-AU")}</span>`).join("")}</div></section>`;
     document.querySelectorAll(".hero > svg").forEach(s => { s.style.width = "110px"; s.style.height = "110px"; s.style.flex = "none"; });
   }
@@ -484,12 +565,13 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
         <div class="tw"><table><thead><tr><th>Outcome</th><th>Skill</th><th>Level</th><th>Mastery</th><th>Accuracy</th><th>Status</th></tr></thead><tbody>
         ${rep.map(r => `<tr><td class="code">${r.code}</td><td>${r.name}</td><td>${yearChip(r.level)}</td><td style="min-width:110px"><div class="bar"><i style="width:${Math.max(3, r.mastery)}%"></i></div></td><td>${r.acc == null ? "–" : r.acc + "%"}</td><td>${r.status}</td></tr>`).join("")}
         </tbody></table></div></section>
+      ${readingReportHtml()}
       <section class="card"><h3>Sound</h3>
         <div class="toggle"><span>Read questions out loud</span><button class="switch" role="switch" id="tVoice" aria-checked="${S.voice}" aria-label="Read questions out loud"></button></div>
         <div class="toggle"><span>Sound effects</span><button class="switch" role="switch" id="tSound" aria-checked="${S.sound}" aria-label="Sound effects"></button></div>
         <label class="muted">Voice<select id="voicePick" style="width:100%;border:2px solid var(--line);background:var(--soft);border-radius:14px;padding:10px 12px;font:inherit;color:inherit"></select></label>
         <button class="btn" id="testVoice">Test the voice</button>
-        <p class="muted" style="margin:0;font-size:.9rem">Voices marked Premium or Enhanced sound the most natural. To get them on the iPad: Settings → Accessibility → Spoken Content → Voices → English → pick a voice (e.g. Karen or Lee, Australia) → download the Enhanced or Premium version. Then reopen this app and choose it here.</p>
+        <p class="muted" style="margin:0;font-size:.9rem">Voices marked Premium or Enhanced sound the most natural. To get them on the iPad: Settings → Accessibility → Read & Speak → Voices → English → pick a voice (e.g. Karen or Lee, Australia) → download the Enhanced or Premium version. Then reopen this app and choose it here.</p>
       </section>
       <section class="card"><h3>Settings</h3>
         <label class="muted">Name<input type="text" id="setName" value="${esc(S.name)}"></label>
@@ -506,6 +588,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
       </section>`;
     const sw = (id, k) => { const b = $(id); b.onclick = () => { S[k] = !S[k]; b.setAttribute("aria-checked", S[k]); save(); if (!S.voice) hush(); }; };
     sw("#tVoice", "voice"); sw("#tSound", "sound");
+    bindReadingReport();
     const vp = $("#voicePick"), fillVoices = () => { const vs = englishVoices(); vp.innerHTML = `<option value="__system" ${S.voiceName === "__system" ? "selected" : ""}>iPad default voice (the one ticked in Settings)</option>` + (vs.length ? vs.map(v => `<option value="${esc(v.name)}" ${voice && v.name === voice.name ? "selected" : ""}>${esc(v.name)} (${esc(v.lang)})${/premium/i.test(v.name + v.voiceURI) ? " ★ Premium" : /enhanced/i.test(v.name + v.voiceURI) ? " ★ Enhanced" : ""}</option>`).join("") : ""); };
     fillVoices(); if ("speechSynthesis" in window) speechSynthesis.addEventListener("voiceschanged", fillVoices);
     vp.onchange = () => { S.voiceName = vp.value; save(); pickVoice(); say(`Hi ${S.name}! I'm your new voice. What is 3 times 4?`); };
@@ -820,10 +903,503 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
     else if (e.key === "Enter") { e.preventDefault(); if (cur.state === "right" || cur.state === "wrong") advance(); else submit(); }
   });
 
+/* ================= READING (UI) =================
+   Inserted into the main app script; uses its helpers ($, esc, md, S, save, modal, toast, sfx, say, hush, confetti, bigTick, mascot, starSvg, badgeSvg, render, audio, M). */
+  const RL = window.ReadingLab;
+  if (!S.read) S.read = RL.newReadState();
+  { const d = RL.newReadState(); for (const k in d) if (S.read[k] == null) S.read[k] = d[k]; }
+  const RD = () => { if (!S.read) S.read = RL.newReadState(); return S.read; };
+  const TYPE_COL = { find: "#2f6bff", infer: "#8b5cf6", word: "#ff8a3d", purpose: "#ff4fa3", structure: "#12c2c9", order: "#1fc46b" };
+  const wc = s => String(s).trim().split(/\s+/).length;
+  const pWords = p => wc(p.paras.flat().join(" "));
+  const readYear = l => `<span class="chip y${l}">${RL.YEAR[l]}</span>`;
+  const typeChip = t => t === "marvel" ? `<span class="chip" style="background:#c8102e;color:#fff">🦸 Marvel fun fact</span>` : `<span class="chip" style="background:${TYPE_COL[t] || "#8b5cf6"};color:#fff">${esc((RL.TYPES[t] || {}).name || t)}</span>`;
+  const shuffleIdx = n => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const READ_PRAISE = ["Well done!", "Great reading!", "Spot on!", "Brilliant!", "You found it!", "Super detective!"];
+
+  function readToday() {
+    const t = M.today(), r = RD();
+    if (!r.today || r.today.date !== t) { r.today = { date: t, pid: RL.nextPassage(r).id, done: false }; save(); }
+    return r.today;
+  }
+  function readingCardHtml() {
+    const td = readToday(), p = RL.PASSAGES.find(x => x.id === td.pid);
+    return `<section class="card mission read-mission">
+      <div class="row between" style="flex-wrap:nowrap">
+        <div style="display:grid;gap:8px;min-width:0">
+          <span style="font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem">Today's reading mission</span>
+          <h2 style="font-size:1.8rem">${td.done ? "Reading done!" : esc(p.title)}</h2>
+          <p style="margin:0;font-size:1.1rem">${td.done ? `You scored ${td.pct}% on "${esc(p.title)}".` : `${esc(p.kind)} · ${p.qs.length} questions · read it, then prove your answers.`}</p>
+        </div>
+        <div class="bookicon" aria-hidden="true">📖</div>
+      </div>
+      <div class="row">${td.done ? `<button class="btn big purple" data-readtab>More reading 📚</button>` : `<button class="btn big purple" data-readpid="${p.id}" data-daily="1">Start reading 📖</button>`}</div>
+    </section>`;
+  }
+
+  /* ---------- Reading tab ---------- */
+  function renderReading() {
+    const r = RD();
+    const types = Object.keys(RL.TYPES).filter(t => t !== "order");
+    const list = RL.PASSAGES.filter(p => p.level <= r.level);
+    $("#app").innerHTML = `
+      <div class="hero"><div class="mascot-wrap">${mascot("happy", "bob")}</div><div style="display:grid;gap:8px"><h1 class="white">Reading</h1><div class="bubble">Read carefully, then PROVE your answers. No rushing, detective!</div></div></div>
+      <div class="row hud"><span class="chip">📚 Reading level: ${RL.YEAR[r.level]}</span><span class="chip">🔎 Proofs: ${r.ev.ok}</span><span class="chip">📖 Passages: ${Object.keys(r.done).length}</span></div>
+      ${readingCardHtml()}
+      ${libraryHtml()}
+      ${marvelCardHtml()}
+      <section class="card">
+        <h3>🧠 My reading skills</h3>
+        <div>${types.map(t => { const s = r.types[t] || { n: 0, ok: 0 }, pct = s.n ? Math.round(100 * s.ok / s.n) : 0; return `<div class="skillrow"><span class="dot" style="background:${TYPE_COL[t]}">${RL.TYPES[t].name[0]}</span><div class="grow"><b>${RL.TYPES[t].name}</b><div class="bar"><i style="width:${Math.max(3, pct)}%;background:${TYPE_COL[t]}"></i></div></div><span class="chip">${s.n ? pct + "%" : "–"}</span></div>`; }).join("")}</div>
+      </section>
+      <section class="card">
+        <h3>📄 More passages</h3>
+        <div>${list.map(p => { const d = r.done[p.id]; return `<div class="skillrow"><span class="dot" style="background:${p.kind === "Story" ? "#ff8a3d" : p.kind === "Poem" ? "#ff4fa3" : p.kind === "Persuasive" ? "#8b5cf6" : "#2f6bff"}">${p.kind[0]}</span><div class="grow"><b>${esc(p.title)}</b><span class="muted" style="font-size:.9rem">${esc(p.kind)} · ${p.qs.length} questions${d ? ` · best ${d.pct}%` : ""}</span></div>${readYear(p.level)}<button class="btn green" data-readpid="${p.id}">${d ? "Read again" : "Read"}</button></div>`; }).join("")}</div>
+      </section>`;
+    document.querySelectorAll(".mascot-wrap svg").forEach(s => { s.style.width = "110px"; s.style.height = "110px"; });
+    const pm = $("#playMarvel"); if (pm) pm.onclick = () => { audio(); startMarvel(); };
+    syncBooks(false);
+    if (!r.seenIntro) {
+      r.seenIntro = true; save();
+      setTimeout(() => modal(`<div class="row" style="flex-wrap:nowrap;align-items:flex-start">${mascot("wow")}<div><h2>Welcome to Reading!</h2><p style="margin:6px 0 0">Good readers don't rush. Here's how it works:</p></div></div>
+        <ul class="lesson"><li><b>Read first.</b> The questions unlock after you've had time to read the whole text.</li><li><b>Prove it 🔎</b> When you get an answer right, tap the sentence in the text that proves it. Right answer + right proof = full points.</li><li><b>Cross out ✗</b> On tricky questions, cross out 2 answers you KNOW are wrong before you choose.</li><li><b>Watch for traps!</b> Some answers use words from the text but don't answer the question. Read every answer before you pick.</li><li><b>Too fast?</b> If you answer super quickly, I'll ask you to read it again.</li></ul>
+        <button class="btn purple big" data-close>Got it! 📖</button>`, mm => mm.querySelectorAll(".mascot").forEach(s => { s.style.width = "80px"; s.style.height = "80px"; s.style.flex = "none"; })), 250);
+    }
+  }
+  /* ---------- library: covers, shelves, GitHub books folder ---------- */
+  const SERIES_ORDER = ["Diary of a Wimpy Kid", "Roald Dahl", "David Walliams", "Marvel", "Sport", "Horrible Histories", "Adventure", "New books"];
+  const hasQuiz = b => Array.isArray(b.sections) && b.sections.length > 0;
+  function libraryBooks() {
+    const r = RD(), map = new Map();
+    RL.LIBRARY.forEach(b => map.set(b.id, { ...b }));
+    RL.BOOKS.forEach(b => map.set(b.id, { ...(map.get(b.id) || {}), ...b }));
+    ((r.remote && r.remote.items) || []).forEach(b => map.set(b.id, { ...(map.get(b.id) || {}), ...b }));
+    (r.packs || []).forEach(p => map.set(p.id, { ...(map.get(p.id) || {}), ...p }));
+    const covers = (r.remote && r.remote.covers) || {};
+    return [...map.values()].map(b => ({ ...b, coverUrl: covers[b.id] || b.coverUrl || null, isReading: r.reading[b.id] != null ? r.reading[b.id] : !!b.reading }));
+  }
+  const findBook = id => libraryBooks().find(x => x.id === id);
+  function coverHtml(b, big) {
+    if (b.coverUrl) return `<span class="cover ${big ? "big" : ""}"><img src="${esc(b.coverUrl)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="cv-fallback">${esc(b.title)}</span></span>`;
+    return `<span class="cover gen ${big ? "big" : ""}" style="--bc:${esc(b.color || "#8b5cf6")}"><span class="cv-series">${esc(b.series || "")}${b.num ? ` · ${b.num}` : ""}</span><span class="cv-icon">${esc(b.icon || "📖")}</span><span class="cv-title">${esc(b.title)}</span><span class="cv-author">${esc(b.author || "")}</span></span>`;
+  }
+  function bookProgress(b) {
+    const st = RD().books[b.id] || {}, secs = st.secs || {};
+    const n = hasQuiz(b) ? b.sections.length : 0;
+    const done = hasQuiz(b) ? b.sections.filter((_, i) => secs[i] != null).length : 0;
+    return { st, secs, done, total: n + (b.final ? 1 : 0), finished: !!st.done };
+  }
+  function bookTile(b, big) {
+    const pr = bookProgress(b), d = pr.done + (pr.st.final != null ? 1 : 0);
+    return `<button class="bk ${big ? "big" : ""}" data-book="${esc(b.id)}" aria-label="${esc(b.title)}">
+      ${coverHtml(b, big)}
+      ${b.isReading ? `<span class="ribbon" title="Reading now">🔖</span>` : ""}
+      ${hasQuiz(b) ? `<span class="qbadge">${pr.finished ? "🏆" : "🧠 Quiz"}</span>` : ""}
+      ${hasQuiz(b) ? `<span class="bar"><i style="width:${Math.max(3, Math.round(100 * d / pr.total))}%"></i></span>` : ""}
+      <span class="bk-title">${esc(b.title)}</span>
+    </button>`;
+  }
+  function shelfHtml(title, books, big) {
+    if (!books.length) return "";
+    return `<div class="shelf"><h3>${title}</h3><div class="carousel ${big ? "big" : ""}">${books.map(b => bookTile(b, big)).join("")}</div></div>`;
+  }
+  function libraryHtml() {
+    const all = libraryBooks();
+    const reading = all.filter(b => b.isReading);
+    const quizzes = all.filter(b => hasQuiz(b) && !b.isReading);
+    const groups = {};
+    all.forEach(b => { const s = SERIES_ORDER.includes(b.series) ? b.series : "New books"; (groups[s] = groups[s] || []).push(b); });
+    if (groups["Diary of a Wimpy Kid"]) groups["Diary of a Wimpy Kid"].sort((a, b) => (a.num || 0) - (b.num || 0));
+    return `<section class="card library">
+      <div class="row between"><h2>📚 My library</h2><span class="muted">${all.length} books</span></div>
+      ${reading.length ? shelfHtml("🔖 Reading now", reading, true) : `<p class="muted" style="margin:0">Tap a book and press <b>I'm reading this</b> to put it on your Reading now shelf.</p>`}
+      ${shelfHtml("🧠 Books with quizzes", quizzes)}
+      ${SERIES_ORDER.map(s => groups[s] ? shelfHtml(esc(s), groups[s]) : "").join("")}
+    </section>`;
+  }
+  function openBook(id) {
+    const b = findBook(id); if (!b) return;
+    const pr = bookProgress(b);
+    let quiz = "";
+    if (hasQuiz(b)) {
+      const firstUndone = b.sections.findIndex((_, i) => pr.secs[i] == null);
+      const rows = b.sections.map((s, i) => {
+        if (pr.secs[i] != null) return `<div class="secrow done"><span>✅</span><div class="grow"><b>${esc(s.label)}</b><span class="muted">Scored ${pr.secs[i]}%</span></div><button class="btn" data-bookquiz="${esc(b.id)}" data-sec="${i}">Redo</button></div>`;
+        if (i === firstUndone) return `<div class="secrow next"><span>📖</span><div class="grow"><b>${esc(s.label)}</b><span class="muted">Finished reading up to ${esc(s.upTo || s.label)}?</span></div><button class="btn green" data-bookquiz="${esc(b.id)}" data-sec="${i}">I've finished it! Quiz me</button></div>`;
+        return `<div class="secrow locked"><span>🔒</span><div class="grow"><b>${esc(s.label)}</b><span class="muted">Keep reading!</span></div></div>`;
+      }).join("");
+      const finalRow = b.final ? (firstUndone === -1 ? `<div class="secrow next"><span>🏆</span><div class="grow"><b>Final boss quiz: the whole book</b><span class="muted">${pr.st.final != null ? `Scored ${pr.st.final}%` : "Questions from the whole book"}</span></div><button class="btn pink" data-bookquiz="${esc(b.id)}" data-sec="final">${pr.st.final != null ? "Redo" : "Take it!"}</button></div>` : `<div class="secrow locked"><span>🏆</span><div class="grow"><b>Final boss quiz</b><span class="muted">Unlocks when you finish the book</span></div></div>`) : "";
+      quiz = `<div class="secs">${rows}${finalRow}</div>`;
+    } else quiz = `<div class="fb try"><b>No quiz for this book yet.</b><span>Ask a grown-up to make one. Then you'll get quizzes as you finish each part.</span></div>`;
+    modal(`<div class="bookdetail">${coverHtml(b, true)}<div style="display:grid;gap:8px;align-content:start;min-width:0"><h2>${esc(b.title)}</h2><p class="muted" style="margin:0">${esc(b.author || "")}${b.series && b.series !== b.author ? ` · ${esc(b.series)}` : ""}</p>
+      <button class="btn ${b.isReading ? "" : "yellow"}" data-toggleread="${esc(b.id)}">${b.isReading ? "✓ On my Reading now shelf" : "🔖 I'm reading this"}</button></div></div>
+      ${quiz}<button class="btn" data-close>Close</button>`);
+  }
+  const REPO = (() => { const m = location.hostname.match(/^([^.]+)\.github\.io$/i); const seg = location.pathname.split("/").filter(Boolean)[0]; return m && seg && !/\.html?$/i.test(seg) ? { owner: m[1], repo: seg } : null; })();
+  const titleFromFile = s => s.replace(/[_]+/g, " ").replace(/\s+/g, " ").trim().replace(/\b\w/g, c => c.toUpperCase());
+  let syncing = false;
+  async function syncBooks(force) {
+    const r = RD();
+    if (!REPO || syncing) return "Book updates only work on the live app.";
+    if (!force && r.remote && Date.now() - r.remote.at < 30 * 60e3) return "Up to date.";
+    syncing = true;
+    try {
+      const res = await fetch(`https://api.github.com/repos/${REPO.owner}/${REPO.repo}/contents/books`, { headers: { Accept: "application/vnd.github+json" }, cache: "no-store" });
+      if (res.status === 404) { r.remote = { at: Date.now(), items: [], covers: {} }; save(); return "No books folder on GitHub yet."; }
+      if (!res.ok) return res.status === 403 ? "GitHub says to wait a bit. Try again in an hour." : "Couldn't reach GitHub.";
+      const files = (await res.json()).filter(f => f.type === "file");
+      const items = [], covers = {};
+      for (const f of files.filter(f => /\.json$/i.test(f.name))) {
+        try { const p = await (await fetch(`books/${encodeURIComponent(f.name)}?v=${f.sha.slice(0, 8)}`, { cache: "no-store" })).json(); if (p && p.id && p.title && !RL.validatePack(p).filter(e => !/No sections/.test(e)).length) items.push(p); } catch (e) { /* Pages may still be publishing it */ }
+      }
+      const known = libraryBooks().concat(items);
+      for (const f of files.filter(f => /\.(jpe?g|png|webp|gif|heic)$/i.test(f.name))) {
+        const base = f.name.replace(/\.[^.]+$/, ""), title = base.split(/\s+-\s+/)[0], author = base.split(/\s+-\s+/)[1] || "";
+        const id = RL.slug(base), tid = RL.slug(title);
+        const url = `books/${encodeURIComponent(f.name)}?v=${f.sha.slice(0, 8)}`;
+        const match = known.find(b => b.id === id || b.id === tid || RL.slug(b.title) === tid);
+        if (match) covers[match.id] = url;
+        else { items.push({ id: tid, title: titleFromFile(title), author: titleFromFile(author), series: "New books", color: RL.STONES[tid.length % 6][1], icon: "📖" }); covers[tid] = url; }
+      }
+      const before = new Set(((r.remote && r.remote.items) || []).map(i => i.id)), hadRemote = !!r.remote;
+      r.remote = { at: Date.now(), items, covers };
+      save();
+      const added = items.filter(i => !before.has(i.id));
+      if (hadRemote && added.length) toast(`📚 New in your library: ${added[0].title}${added.length > 1 ? ` + ${added.length - 1} more` : ""}`);
+      if ($("#qscreen").hidden && !document.querySelector(".modal") && (tab === "read" || tab === "home")) render();
+      return `Found ${items.length} book file${items.length === 1 ? "" : "s"} and ${Object.keys(covers).length} cover photo${Object.keys(covers).length === 1 ? "" : "s"}.`;
+    } catch (e) { return "Couldn't reach GitHub. Check the internet connection."; }
+    finally { syncing = false; }
+  }
+  function stonesHtml(n) { return `<div class="stones">${RL.STONES.map(([name, col], i) => `<span class="stone ${i < n ? "on" : ""}" style="--sc:${col}" title="${name} Stone"><i></i><small>${name}</small></span>`).join("")}</div>`; }
+  function marvelCardHtml() {
+    const r = RD();
+    return `<section class="card marvel-card">
+      <div class="row between" style="flex-wrap:nowrap"><div style="display:grid;gap:6px;min-width:0"><span style="font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem">Special challenge</span><h2 style="font-size:1.8rem">🦸 Marvel Mega Quiz</h2><p style="margin:0">10 fun-fact questions about the Marvel films. Score 8 or more to win the next Infinity Stone!</p></div></div>
+      ${stonesHtml(r.stones)}
+      <div class="row"><button class="btn big yellow" id="playMarvel">${r.stones >= 6 ? "Play again ⚡" : "Play ⚡"}</button><span style="font-weight:700">${r.stones}/6 stones</span></div>
+    </section>`;
+  }
+  function startMarvel() {
+    const r = RD(), bank = RL.MARVEL.map((q, i) => ({ ...q, type: "marvel", idx: i }));
+    const unseen = bank.filter(q => !r.marvelSeen[q.idx]), seen = bank.filter(q => r.marvelSeen[q.idx]);
+    const pick = arr => shuffleIdx(arr.length).map(k => arr[k]);
+    const qs = pick(unseen).concat(pick(seen)).slice(0, 10);
+    rr = { kind: "marvel", qs, qi: 0, phase: "ask", results: [], pts: 0, proofs: 0, proofTries: 0, rushed: 0, newBadges: [], level: r.level };
+    openR(); setupQ();
+  }
+  /* ---------- running a passage or book quiz ---------- */
+  let rr = null, rtick = null;
+  function startPassage(pid, daily) {
+    const p = RL.PASSAGES.find(x => x.id === pid); if (!p) return;
+    rr = { kind: "passage", p, daily: !!daily, qs: p.qs, qi: 0, phase: "reading", t0: Date.now(), minRead: Math.max(15, Math.round(pWords(p) / 3.5)), results: [], pts: 0, proofs: 0, proofTries: 0, rushed: 0, newBadges: [], level: p.level };
+    openR();
+  }
+  function startBookQuiz(bookId, sec) {
+    const r = RD(), b = findBook(bookId); if (!b || !hasQuiz(b)) return;
+    document.querySelectorAll(".modal").forEach(m => m.remove());
+    const isFinal = sec === "final", si = isFinal ? -1 : +sec;
+    let qs = (isFinal ? b.final : b.sections[si].qs).map(q => ({ ...q }));
+    if (!isFinal && si > 0) { // memory: bring back 2 questions from earlier sections
+      const pool = b.sections.slice(0, si).flatMap(s => s.qs.map(q => ({ ...q, review: s.label })));
+      shuffleIdx(pool.length).slice(0, 2).forEach(k => qs.push(pool[k]));
+    }
+    const prevPred = !isFinal && si > 0 && r.predictions[bookId] && r.predictions[bookId][si - 1] && r.predictions[bookId][si - 1].checked == null ? r.predictions[bookId][si - 1] : null;
+    rr = { kind: "book", b, sec: isFinal ? "final" : si, qs, qi: 0, phase: prevPred ? "checkpred" : "ask", prevPred, predict: !isFinal && b.sections[si].predict ? b.sections[si].predict : null, results: [], pts: 0, proofs: 0, proofTries: 0, rushed: 0, newBadges: [], level: r.level };
+    openR();
+    if (!prevPred) setupQ();
+  }
+  function openR() { audio(); $("#qscreen").hidden = false; document.body.style.overflow = "hidden"; if (rr.phase === "reading") drawR(); clearInterval(rtick); rtick = setInterval(rTick, 1000); if (rr.phase !== "ask") drawR(); }
+  function closeR() { clearInterval(rtick); hush(); $("#qscreen").hidden = true; document.body.style.overflow = ""; rr = null; save(); render(); }
+  function setupQ() {
+    const qd = rr.qs[rr.qi];
+    const n = qd.type === "order" ? qd.items.length : qd.o.length;
+    rr.q = { qd, order: shuffleIdx(n), crossed: [], sel: null, seq: [], shownAt: Date.now(), lockUntil: 0, warned: false, proofMiss: [], phase: "ask", msg: "", elimErr: 0, need: qd.elim && qd.type !== "order" ? 2 : 0 };
+    rr.phase = "ask";
+    const qWords = wc(qd.q) + (qd.type === "order" ? qd.items.join(" ") : qd.o.join(" ")).split(/\s+/).length;
+    rr.q.minQ = Math.min(12, 3 + qWords / 5);
+    drawR();
+  }
+  function rTick() {
+    if (!rr) return;
+    if (rr.phase === "reading") {
+      const left = Math.max(0, Math.ceil(rr.minRead - (Date.now() - rr.t0) / 1000));
+      const b = $("#doneReading"), bar = $("#rbar");
+      if (bar) bar.style.width = `${Math.min(100, 100 * (1 - left / rr.minRead))}%`;
+      if (b) { b.disabled = left > 0; b.textContent = left > 0 ? `Keep reading… ${left}s` : "I've read it! Show me the questions ➜"; }
+    } else if (rr.q && rr.q.lockUntil) {
+      const b = $("#rcheck"); const left = Math.ceil((rr.q.lockUntil - Date.now()) / 1000);
+      if (b) { if (left > 0) { b.disabled = true; b.textContent = `Read it again… ${left}s`; } else { rr.q.lockUntil = 0; drawR(); } }
+    }
+  }
+  function passageHtml(p) {
+    const showEv = rr.q && rr.q.phase === "result" && rr.q.qd.ev;
+    const evSet = new Set((showEv ? rr.q.qd.ev : []).map(x => x.join(".")));
+    const miss = new Set(rr.q ? rr.q.proofMiss : []);
+    const proving = rr.q && rr.q.phase === "prove";
+    const poem = p.kind === "Poem";
+    return `<section class="card passage ${proving ? "proving" : ""}" id="passage">
+      <div class="row between"><span class="chip">${esc(p.kind)}</span>${readYear(p.level)}</div>
+      <h2>${esc(p.title)}</h2>
+      ${p.paras.map((para, pi) => `<p class="${poem ? "stanza" : ""}">${para.map((s, si) => `<span class="sent ${evSet.has(pi + "." + si) ? "ev" : ""} ${miss.has(pi + "." + si) ? "miss" : ""}" data-p="${pi}" data-s="${si}">${esc(s)}</span>`).join(poem ? "<br>" : " ")}</p>`).join("")}
+    </section>`;
+  }
+  function bookSideHtml() {
+    if (rr.kind === "marvel") return `<section class="card passage marvel-side"><h2>🦸 Marvel Mega Quiz</h2><p style="margin:0">Score 8 or more out of 10 to win the next Infinity Stone.</p>${stonesHtml(RD().stones)}<p class="muted" style="margin:0">Read every answer carefully. Even superheroes slow down to think!</p></section>`;
+    const b = rr.b, label = rr.sec === "final" ? "The whole book" : b.sections[rr.sec].label;
+    return `<section class="card passage bookside">
+      ${coverHtml(b, true)}
+      <h3>${esc(label)}</h3>
+      <p class="muted" style="margin:0">Think back to what you read. Picture the scenes in your head before you answer.</p>
+    </section>`;
+  }
+  function optHtml(qd, i, q) {
+    const crossed = q.crossed.includes(i), ans = q.phase === "result" || q.phase === "prove";
+    let cls = q.sel === i ? "sel" : "";
+    if (q.phase === "result") { if (i === qd.a) cls = "right"; else if (q.sel === i) cls = "wrong"; }
+    if (q.phase === "prove" && i === qd.a) cls = "right";
+    const canChoose = !ans && q.crossed.length >= q.need && !crossed;
+    return `<div class="opt ${crossed ? "crossed" : ""}"><button class="choose ${cls}" data-opt="${i}" ${canChoose ? "" : "disabled"}>${md(qd.o[i])}</button>${!ans && q.need && q.crossed.length < q.need && !crossed ? `<button class="xbtn" data-cross="${i}" aria-label="Cross out">✗</button>` : ""}</div>`;
+  }
+  function panelHtml() {
+    if (rr.phase === "reading") {
+      return `<div class="qhead">${mascot("think")}<div><h3>Read the whole text first</h3><p class="muted" style="margin:4px 0 0">Read every sentence carefully. The questions unlock when the bar is full. You can look back at the text while you answer.</p></div></div>
+        <div class="bar" style="height:18px"><i id="rbar" style="width:0%;background:linear-gradient(90deg,#ffc93c,#ff8a3d)"></i></div>
+        <button class="btn green big" id="doneReading" disabled>Keep reading…</button>`;
+    }
+    if (rr.phase === "checkpred") {
+      const pp = rr.prevPred;
+      return `<div class="qhead">${mascot("wow")}<div><h3>🔮 Prediction check!</h3><p style="margin:4px 0 0">Last time you predicted: <b>${esc(pp.text)}</b></p></div></div><p style="margin:0">Now that you've read on… were you right?</p>
+        <div class="row"><button class="btn green" data-predcheck="yes">Yes!</button><button class="btn yellow" data-predcheck="sort">Sort of</button><button class="btn" data-predcheck="no">Not at all</button></div>`;
+    }
+    if (rr.phase === "predict") {
+      const pd = rr.predict;
+      return `<div class="qhead">${mascot("think")}<div><h3>🔮 Make a prediction</h3><p style="margin:4px 0 0">${md(pd.q)}</p></div></div>
+        <div class="opts">${pd.o.map((o, i) => `<div class="opt"><button class="choose" data-pred="${i}">${md(o)}</button></div>`).join("")}</div>
+        <p class="muted" style="margin:0">There's no wrong answer. We'll check it after you read the next part!</p>`;
+    }
+    const q = rr.q, qd = q.qd;
+    let body;
+    if (qd.type === "order") {
+      const placed = q.seq;
+      body = `<p class="muted" style="margin:0">Tap the events in the order they happened.</p>
+        <div class="opts">${q.order.map(i => { const k = placed.indexOf(i); let cls = k >= 0 ? "sel" : ""; if (q.phase === "result") cls = q.credit === 1 ? "right" : (placed[k] === qd.items.indexOf(qd.items[i]) && k === i ? "right" : ""); return `<div class="opt"><button class="choose ${cls}" data-seq="${i}" ${q.phase === "result" || k >= 0 ? "disabled" : ""}>${k >= 0 ? `<span class="num">${k + 1}</span>` : ""}${md(qd.items[i])}</button></div>`; }).join("")}</div>
+        ${q.phase === "result" && q.credit !== 1 ? `<div class="steps"><b>The right order:</b><ol>${qd.items.map(x => `<li>${md(x)}</li>`).join("")}</ol></div>` : ""}
+        ${q.phase === "ask" && placed.length ? `<button class="btn" id="seqReset">Start again</button>` : ""}`;
+    } else {
+      body = `${q.need && q.crossed.length < q.need && q.phase === "ask" ? `<div class="fb try"><b>✗ First, cross out ${q.need - q.crossed.length} answer${q.need - q.crossed.length > 1 ? "s" : ""} you KNOW ${q.need - q.crossed.length > 1 ? "are" : "is"} wrong.</b></div>` : ""}
+        <div class="opts">${q.order.map(i => optHtml(qd, i, q)).join("")}</div>`;
+    }
+    const n = rr.qs.length;
+    let fb = "";
+    if (q.msg) fb += `<div class="fb try">${q.msg}</div>`;
+    if (q.phase === "prove") fb += `<div class="fb good"><h3>✅ Correct! Now PROVE it 🔎</h3><span>Tap the sentence in the text that shows you're right.</span></div>`;
+    if (q.phase === "result") {
+      if (q.credit === 1) fb += `<div class="fb good"><h3>${esc(q.praise)} +${q.pts} points</h3>${qd.why ? `<span>${qd.type === "marvel" ? "🦸 <b>Fun fact:</b> " : ""}${md(qd.why)}</span>` : ""}${q.evOk ? `<span>🔎 Great proof. That's the sentence!</span>` : ""}</div>`;
+      else if (q.credit === 0.5) fb += `<div class="fb try"><h3>Right answer, but not the best proof. +${q.pts} points</h3><span>The green sentence is the proof. ${qd.why ? md(qd.why) : ""}</span></div>`;
+      else {
+        const trap = qd.trap && q.sel != null && qd.trap[q.sel];
+        fb += `<div class="fb bad"><h3>${qd.type === "order" ? "Not quite the right order" : `The answer is: ${md(qd.o[qd.a])}`}</h3>${trap ? `<span>🪤 <b>Why "${md(qd.o[q.sel])}" was a trap:</b> ${md(trap)}</span>` : ""}${qd.why ? `<span>${qd.type === "marvel" ? "🦸 <b>Fun fact:</b> " : ""}${md(qd.why)}</span>` : ""}${qd.ev ? `<span>The proof is highlighted in green.</span>` : ""}</div>`;
+      }
+    }
+    const tip = (RL.TYPES[qd.type] || {}).tip;
+    return `<div class="row between">${typeChip(qd.type)}<span class="row" style="gap:6px">${qd.review ? `<span class="chip">🧠 Remember back: ${esc(qd.review)}</span>` : ""}<span class="chip">${rr.qi + 1} of ${n}</span></span></div>
+      <div class="prompt" style="font-size:1.35rem">${md(qd.q)}</div>
+      ${body}${fb}
+      ${q.phase === "result" ? `<button class="btn ${q.credit === 1 ? "green" : "blue"} big" id="rnext">${rr.qi + 1 >= n ? (rr.predict ? "One more thing 🔮" : "See my results 🏆") : "Next question ➜"}</button>`
+        : q.phase === "ask" ? `<div class="row"><button class="btn green big" id="rcheck" ${(qd.type === "order" ? q.seq.length < qd.items.length : q.sel == null) ? "disabled" : ""}>Check ✓</button>${tip ? `<button class="btn yellow" id="rtip">💡 Tip</button>` : ""}</div>` : ""}`;
+  }
+  function drawR() {
+    if (!rr) return;
+    const segs = rr.qs.map((_, i) => `<i class="${i < rr.results.length ? (rr.results[i] === 1 ? "ok" : rr.results[i] > 0 ? "half" : "no") : i === rr.qi && rr.phase !== "reading" ? "cur" : ""}"></i>`).join("");
+    const scrollTop = $("#passage") ? $("#passage").scrollTop : 0;
+    $("#qscreen").innerHTML = `<div class="qwrap rwrap">
+      <div class="qtop"><button class="round" id="rclose" aria-label="Exit">✕</button><div class="prog">${segs}</div><span class="timer">⭐ ${rr.pts}</span></div>
+      <div class="rbody">${rr.kind === "passage" ? passageHtml(rr.p) : bookSideHtml()}<section class="card rpanel">${panelHtml()}</section></div>
+    </div>`;
+    if ($("#passage")) $("#passage").scrollTop = scrollTop;
+    document.querySelectorAll("#qscreen .qhead .mascot").forEach(s => { s.style.width = "64px"; s.style.height = "64px"; s.style.flex = "none"; });
+    $("#rclose").onclick = closeR;
+    const dr = $("#doneReading"); if (dr) { dr.onclick = () => { sfx("tap"); setupQ(); }; rTick(); }
+    document.querySelectorAll("[data-opt]").forEach(b => b.onclick = () => { sfx("tap"); rr.q.sel = +b.dataset.opt; rr.q.msg = ""; drawR(); });
+    document.querySelectorAll("[data-cross]").forEach(b => b.onclick = () => crossOut(+b.dataset.cross));
+    document.querySelectorAll("[data-seq]").forEach(b => b.onclick = () => { sfx("tap"); rr.q.seq.push(+b.dataset.seq); drawR(); });
+    const sr = $("#seqReset"); if (sr) sr.onclick = () => { rr.q.seq = []; drawR(); };
+    const ck = $("#rcheck"); if (ck) { ck.onclick = checkR; if (rr.q.lockUntil) rTick(); }
+    const tp = $("#rtip"); if (tp) tp.onclick = () => { rr.q.msg = `💡 ${esc(RL.TYPES[rr.q.qd.type].tip)}`; drawR(); };
+    const nx = $("#rnext"); if (nx) nx.onclick = nextR;
+    if (rr.q && rr.q.phase === "prove") document.querySelectorAll("#passage .sent").forEach(s => s.onclick = () => proveTap(+s.dataset.p, +s.dataset.s));
+    document.querySelectorAll("[data-predcheck]").forEach(b => b.onclick = () => { rr.prevPred.checked = b.dataset.predcheck; save(); sfx(b.dataset.predcheck === "yes" ? "right" : "tap"); if (b.dataset.predcheck === "yes") { confetti(80); say("Great prediction!"); } setupQ(); });
+    document.querySelectorAll("[data-pred]").forEach(b => b.onclick = () => { const r = RD(); (r.predictions[rr.b.id] = r.predictions[rr.b.id] || {})[rr.sec] = { text: rr.predict.o[+b.dataset.pred] }; save(); sfx("hint"); say("Nice prediction. We'll check it next time!"); finishRun(); });
+  }
+  function crossOut(i) {
+    const q = rr.q;
+    if (i === q.qd.a) { q.elimErr++; q.msg = "😬 Careful! That one might be the RIGHT answer. Read it again."; sfx("wrong"); say("Careful! Read that one again."); drawR(); const o = document.querySelector(`[data-opt="${i}"]`); if (o) { o.classList.add("shake"); } return; }
+    q.crossed.push(i); sfx("tap");
+    q.msg = q.crossed.length >= q.need ? "Good. Now pick the best answer from what's left." : "";
+    drawR();
+  }
+  function checkR() {
+    const q = rr.q, qd = q.qd;
+    if (q.lockUntil > Date.now()) return;
+    const el = (Date.now() - q.shownAt) / 1000;
+    if (el < q.minQ && !q.warned) {
+      q.warned = true; rr.rushed++; RD().tooFast++; q.lockUntil = Date.now() + 5000;
+      q.msg = "⏱ <b>Whoa, that was quick!</b> Read the question and EVERY answer again, slowly. Traps hide in quick answers.";
+      sfx("wrong"); say("Whoa, slow down! Read the question and every answer again."); save(); drawR(); return;
+    }
+    if (qd.type === "order") { const ok = q.seq.every((v, k) => v === k); return finishQ(ok ? 1 : 0, null); }
+    if (q.sel === qd.a) {
+      if (qd.ev && rr.kind === "passage") { q.phase = "prove"; q.msg = ""; sfx("hint"); say("Correct! Now prove it. Tap the sentence that shows you're right."); drawR(); const ps = $("#passage"); if (ps && window.innerWidth <= 820) ps.scrollIntoView({ behavior: "smooth" }); return; }
+      return finishQ(1, null);
+    }
+    finishQ(0, null);
+  }
+  function proveTap(p, s) {
+    const q = rr.q, key = p + "." + s;
+    if ((q.qd.ev || []).some(e => e[0] === p && e[1] === s)) return finishQ(1, true);
+    if (q.proofMiss.includes(key)) return;
+    q.proofMiss.push(key);
+    if (q.proofMiss.length === 1) { q.msg = "🔎 That sentence doesn't prove it. Look for the one that shows the answer is true. One more try!"; sfx("wrong"); say("That sentence doesn't prove it. One more try."); drawR(); return; }
+    finishQ(0.5, false);
+  }
+  function finishQ(credit, evOk) {
+    const q = rr.q, qd = q.qd, lvl = rr.level || 1;
+    if (rr.kind === "marvel") RD().marvelSeen[qd.idx] = 1; else RL.recordQuestion(RD(), qd.type, credit > 0, evOk);
+    const full = 10 + 5 * lvl - (q.elimErr ? 3 : 0);
+    const pts = credit === 1 ? full : credit === 0.5 ? Math.round(full / 2) : 0;
+    S.points += pts; rr.pts += pts; rr.results.push(credit);
+    if (evOk != null) { rr.proofTries++; if (evOk) rr.proofs++; }
+    Object.assign(q, { phase: "result", credit, evOk, pts, msg: "", praise: rr.kind === "marvel" ? rnd(["Hero move!", "Avengers assemble!", "Spot on!", "Marvel master!"]) : rnd(READ_PRAISE) });
+    if (credit === 1) { sfx("right"); bigTick(); confetti(90); say(q.praise); }
+    else if (credit === 0.5) { sfx("hint"); say("Right answer! But the proof was a different sentence. It's highlighted in green."); }
+    else { sfx("wrong"); say("Good try. Let's see why."); }
+    rr.newBadges.push(...checkReadBadges({}));
+    save(); drawR();
+  }
+  function nextR() {
+    hush(); rr.qi++;
+    if (rr.qi < rr.qs.length) return setupQ();
+    if (rr.predict) { rr.phase = "predict"; rr.q = null; return drawR(); }
+    finishRun();
+  }
+  function finishRun() {
+    clearInterval(rtick);
+    const r = RD(), n = rr.results.length, sum = rr.results.reduce((a, b) => a + b, 0);
+    const pct = n ? Math.round(100 * sum / n) : 0;
+    let event = null, bookDone = false;
+    if (rr.kind === "passage") {
+      event = RL.finishPassage(r, rr.p.id, pct, M.today());
+      if (rr.daily && r.today && r.today.pid === rr.p.id) { r.today.done = true; r.today.pct = pct; }
+    } else if (rr.kind === "marvel") {
+      r.marvelRounds++;
+      if (pct >= 80 && r.stones < 6) { r.stones++; rr.wonStone = RL.STONES[r.stones - 1]; }
+    } else {
+      const st = r.books[rr.b.id] = r.books[rr.b.id] || { secs: {} };
+      if (rr.sec === "final") { st.final = pct; st.done = true; bookDone = true; } else st.secs[rr.sec] = pct;
+      if (!rr.b.final && rr.b.sections.every((_, i) => st.secs[i] != null)) { st.done = true; bookDone = true; }
+    }
+    rr.newBadges.push(...checkReadBadges({ finished: true, perfect: rr.kind !== "marvel" && pct === 100, rushed: rr.kind === "marvel" ? 1 : rr.rushed, levelup: event && event.type === "levelup", bookDone, marvel: rr.kind === "marvel" }));
+    save();
+    const stars = pct >= 90 ? 3 : pct >= 70 ? 2 : 1, great = pct >= 70;
+    const title = rr.kind === "passage" ? "Passage complete!" : rr.kind === "marvel" ? (rr.wonStone ? `You won the ${rr.wonStone[0]} Stone!` : "Marvel quiz done!") : rr.sec === "final" ? "Book finished! 🏆" : "Chapter quiz done!";
+    $("#qscreen").innerHTML = `<div class="qwrap" style="max-width:660px">
+      <section class="card" style="text-align:center;justify-items:center">
+        ${mascot(great ? "wow" : "happy", "bob")}
+        <h1>${title}</h1>
+        <div class="stars" style="transform:scale(1.7);margin:12px 0">${[1, 2, 3].map(i => starSvg(i <= stars)).join("")}</div>
+        <div class="row" style="justify-content:center;gap:28px">
+          <div><div class="big-num" style="color:var(--green)">${pct}%</div><span class="muted">score</span></div>
+          ${rr.proofTries ? `<div><div class="big-num" style="color:var(--purple)">${rr.proofs}/${rr.proofTries}</div><span class="muted">proofs 🔎</span></div>` : ""}
+          <div><div class="big-num" style="color:var(--orange)">+${rr.pts}</div><span class="muted">points</span></div>
+        </div>
+        ${rr.rushed ? `<p style="margin:0">⏱ You rushed ${rr.rushed} time${rr.rushed > 1 ? "s" : ""}. Slow down next time for more points!</p>` : `<p style="margin:0">🐢 No rushing. That's how good readers do it!</p>`}
+        ${rr.kind === "marvel" ? stonesHtml(r.stones) + (rr.wonStone ? "" : `<p style="margin:0">Get 8 or more right to win the next stone. You can do it!</p>`) : ""}
+        ${event ? `<span class="chip y${event.level}">${event.type === "levelup" ? "⬆ Reading level up!" : "Reading level"} → ${RL.YEAR[event.level]}</span>` : ""}
+        ${rr.newBadges.length ? `<div class="badges" style="width:100%">${rr.newBadges.map(b => `<div class="badge">${badgeSvg(RL.READ_BADGES.indexOf(b) + 3)}<b>${b.name}</b><small>${b.desc}</small></div>`).join("")}</div>` : ""}
+        <div class="row" style="justify-content:center"><button class="btn blue big" id="rhome">Back home</button><button class="btn purple big" id="rmore">More reading 📚</button></div>
+      </section></div>`;
+    document.querySelectorAll("#qscreen .mascot").forEach(s => { s.style.width = "120px"; s.style.height = "120px"; });
+    sfx("finish"); if (great) { confetti(200); setTimeout(() => confetti(140), 700); }
+    say(`${title.replace("🏆", "")} You scored ${pct} percent. ${great ? "Awesome reading!" : "Good effort. Slow down and prove your answers next time!"}`);
+    $("#rhome").onclick = () => { tab = "home"; closeR(); };
+    $("#rmore").onclick = () => { tab = "read"; closeR(); };
+  }
+  function checkReadBadges(x) {
+    const r = RD(), ids = [];
+    if (Object.keys(r.done).length || (x.finished && !x.marvel)) ids.push("r_first");
+    if (r.ev.ok >= 10) ids.push("r_detective");
+    if (r.ev.ok >= 50) ids.push("r_sherlock");
+    if (x.perfect) ids.push("r_perfect");
+    if (x.finished && x.rushed === 0) ids.push("r_steady");
+    if (x.levelup) ids.push("r_level");
+    if (x.bookDone) ids.push("r_book");
+    const passed = Object.values(r.books).reduce((a, b) => a + Object.values(b.secs || {}).filter(p => p >= 60).length, 0);
+    if (passed >= 5) ids.push("r_chapter");
+    if (x.finished && x.marvel) ids.push("r_marvel");
+    if (r.stones >= 1) ids.push("r_stone");
+    if (r.stones >= 6) ids.push("r_gauntlet");
+    if (!x.finished) { const i = ids.indexOf("r_first"); if (i >= 0 && !Object.keys(r.done).length) ids.splice(i, 1); }
+    const got = [];
+    ids.forEach(id => { if (!S.badges[id]) { S.badges[id] = M.today(); const b = RL.READ_BADGES.find(z => z.id === id); got.push(b); setTimeout(() => toast(`🏅 New badge: ${b.name}`), 1200); } });
+    return got;
+  }
+
+  /* ---------- grown-ups: reading report + book packs ---------- */
+  function readingReportHtml() {
+    const r = RD(), types = Object.keys(RL.TYPES);
+    const rows = types.map(t => ({ t, s: r.types[t] || { n: 0, ok: 0 } })).filter(x => x.s.n || x.t !== "order");
+    const scored = rows.filter(x => x.s.n >= 3).map(x => ({ ...x, pct: Math.round(100 * x.s.ok / x.s.n) })).sort((a, b) => a.pct - b.pct);
+    const recent = r.history.slice(-5), avg = recent.length ? Math.round(recent.reduce((a, b) => a + b.pct, 0) / recent.length) : null;
+    const books = libraryBooks().filter(hasQuiz);
+    return `<section class="card"><h3>📚 Reading report</h3>
+      <div class="row" style="gap:8px"><span class="chip">Level: ${RL.YEAR[r.level]}</span><span class="chip">Passages done: ${Object.keys(r.done).length}</span><span class="chip">Average (last 5): ${avg == null ? "–" : avg + "%"}</span><span class="chip">Proof accuracy: ${r.ev.tries ? Math.round(100 * r.ev.ok / r.ev.tries) + "%" : "–"}</span><span class="chip">Rushed answers: ${r.tooFast}</span></div>
+      ${scored.length ? `<div class="fb try"><b>Focus area: ${RL.TYPES[scored[0].t].name} (${scored[0].pct}%)</b><span>${esc(RL.TYPES[scored[0].t].tip)}</span></div>` : `<p class="muted" style="margin:0">The focus area appears after a few passages.</p>`}
+      <div class="tw"><table><thead><tr><th>Question type (NAPLAN reading)</th><th>Answered</th><th>Accuracy</th><th></th></tr></thead><tbody>
+      ${rows.map(x => { const pct = x.s.n ? Math.round(100 * x.s.ok / x.s.n) : null; return `<tr><td>${RL.TYPES[x.t].name}</td><td>${x.s.n}</td><td style="min-width:120px"><div class="bar"><i style="width:${Math.max(3, pct || 0)}%;background:${TYPE_COL[x.t]}"></i></div></td><td>${pct == null ? "–" : pct + "%"}</td></tr>`; }).join("")}
+      </tbody></table></div>
+      <p class="muted" style="margin:0;font-size:.9rem">"Rushed answers" counts the times Cooper tried to answer faster than it takes to read the question and options. Proof accuracy is how often he tapped the right sentence to back up a correct answer.</p>
+      <div class="row"><span class="muted">Set reading level:</span>${[1, 2, 3].map(l => `<button class="btn" data-readlevel="${l}">${RL.YEAR[l]}</button>`).join("")}</div>
+    </section>
+    <section class="card"><h3>📖 Books</h3>
+      ${books.length ? books.map(b => { const pr = bookProgress(b); const sc = Object.values(pr.secs); return `<div class="skillrow"><span class="dot" style="background:${esc(b.color || "#8b5cf6")}">📖</span><div class="grow"><b>${esc(b.title)}</b><span class="muted" style="font-size:.9rem">${pr.done}/${b.sections.length} parts quizzed${sc.length ? ` · average ${Math.round(sc.reduce((a, c) => a + c, 0) / sc.length)}%` : ""}${pr.st.final != null ? ` · final ${pr.st.final}%` : ""}</span></div>${(r.packs || []).some(p => p.id === b.id) ? `<button class="btn" data-rmpack="${esc(b.id)}" style="color:var(--red)">Remove</button>` : ""}</div>`; }).join("") : `<p class="muted" style="margin:0">No books added yet.</p>`}
+      <h3 style="margin-top:8px">Add a book</h3>
+      <p class="muted" style="margin:0"><b>Easiest:</b> on GitHub, open the <b>books</b> folder → Add file → Upload files. Drop in a cover photo named like the book (e.g. <i>The BFG - Roald Dahl.jpg</i>) and it appears in Cooper's library. Quizzes come from a <b>.json</b> book pack that Claude makes. Upload that to the same folder. New files show up within a few minutes.</p>
+      <div class="row"><button class="btn" id="syncNow">Check for new books now</button><span class="muted" id="syncMsg">${r.remote ? `Last checked ${new Date(r.remote.at).toLocaleTimeString("en-AU", { hour: "numeric", minute: "2-digit" })}` : ""}</span></div>
+      <p class="muted" style="margin:0">Or paste a book pack code:</p>
+      <textarea id="packCode" placeholder="Paste a book pack code here"></textarea>
+      <div class="row"><button class="btn blue" id="addPack">Add book</button><span class="muted" id="packMsg"></span></div>
+    </section>`;
+  }
+  function bindReadingReport() {
+    document.querySelectorAll("[data-readlevel]").forEach(b => b.onclick = () => { RD().level = +b.dataset.readlevel; RD().recent = []; if (RD().today && !RD().today.done) delete RD().today; save(); renderParents(); toast(`Reading level set to ${RL.YEAR[+b.dataset.readlevel]}`); });
+    const sn = $("#syncNow"); if (sn) sn.onclick = async () => { $("#syncMsg").textContent = "Checking…"; const m = await syncBooks(true); const el = $("#syncMsg"); if (el) el.textContent = m; };
+    const ap = $("#addPack"); if (ap) ap.onclick = () => {
+      const raw = $("#packCode").value.trim(); let p = null;
+      try { p = JSON.parse(raw); } catch (e) { try { p = JSON.parse(decodeURIComponent(escape(atob(raw)))); } catch (e2) { p = null; } }
+      const errs = RL.validatePack(p);
+      if (errs.length) { $("#packMsg").textContent = "That code doesn't look right: " + errs[0]; return; }
+      const r = RD(); r.packs = (r.packs || []).filter(x => x.id !== p.id).concat([p]); save();
+      toast(`📖 Added "${p.title}"`); renderParents();
+    };
+    document.querySelectorAll("[data-rmpack]").forEach(b => b.onclick = () => modal(`<h3>Remove this book?</h3><p>Its quizzes go too. Cooper's scores for it are kept.</p><div class="row"><button class="btn" style="background:var(--red);color:#fff" id="yes">Remove</button><button class="btn" data-close>Cancel</button></div>`, mm => mm.querySelector("#yes").onclick = () => { const r = RD(); r.packs = r.packs.filter(x => x.id !== b.dataset.rmpack); save(); mm.remove(); renderParents(); }));
+  }
+  function readBadgesHtml() {
+    return `<section class="card"><h3>📚 Reading badges · ${RL.READ_BADGES.filter(b => S.badges[b.id]).length} of ${RL.READ_BADGES.length}</h3>
+      <div class="badges">${RL.READ_BADGES.map((b, i) => `<div class="badge ${S.badges[b.id] ? "" : "locked"}">${badgeSvg(i + 3)}<b>${b.name}</b><small>${b.desc}</small>${S.badges[b.id] ? `<small>Won ${new Date(S.badges[b.id]).toLocaleDateString("en-AU", { day: "numeric", month: "short" })}</small>` : ""}</div>`).join("")}</div></section>`;
+  }
+  document.addEventListener("click", e => {
+    const rp = e.target.closest("[data-readpid]"); if (rp) { startPassage(rp.dataset.readpid, rp.dataset.daily === "1"); return; }
+    const bk = e.target.closest("[data-book]"); if (bk) { sfx("tap"); openBook(bk.dataset.book); return; }
+    const tr = e.target.closest("[data-toggleread]"); if (tr) { const id = tr.dataset.toggleread, b = findBook(id); RD().reading[id] = !b.isReading; save(); sfx(b.isReading ? "tap" : "hint"); document.querySelectorAll(".modal").forEach(m => m.remove()); render(); openBook(id); return; }
+    const bq = e.target.closest("[data-bookquiz]"); if (bq) { startBookQuiz(bq.dataset.bookquiz, bq.dataset.sec); return; }
+    const rt = e.target.closest("[data-readtab]"); if (rt) { tab = "read"; render(); }
+  });
+
   /* ---------- tabs ---------- */
   function render() {
     document.querySelectorAll("#tabs [data-tab]").forEach(b => b.setAttribute("aria-current", b.dataset.tab === tab ? "page" : "false"));
-    if (tab === "home") renderHome(); else if (tab === "learn") renderLearn(); else if (tab === "trophies") renderTrophies(); else renderParents();
+    if (tab === "home") renderHome(); else if (tab === "learn") renderLearn(); else if (tab === "read") renderReading(); else if (tab === "trophies") renderTrophies(); else renderParents();
     window.scrollTo(0, 0);
   }
   document.querySelectorAll("#tabs [data-tab]").forEach(b => b.onclick = () => { audio(); sfx("tap"); tab = b.dataset.tab; if (tab !== "parents") parentsOpen = false; render(); });
@@ -834,9 +1410,10 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
   });
   if (!S.history.length && !S.seenIntro2) {
     S.seenIntro2 = true; save();
-    setTimeout(() => modal(`<div class="row" style="flex-wrap:nowrap;align-items:flex-start">${mascot("wow", "bob")}<div><h2>Hi! I'm Bolt.</h2><p style="margin:6px 0 0">Welcome to the Maths Lab!</p></div></div><ul class="lesson"><li>Every day there's a <b>mission</b>: ${S.dailyCount} problems, plus brain-bending puzzles.</li><li>I'll read each question out loud. Tap <b>Read it to me</b> to hear it again.</li><li>Stuck? Tap <b>💡 Hint</b>. <b>📘 How does it work?</b> explains the method. <b>👀 Show me</b> walks you through it, but you get fewer points.</li><li>Get it right with no help, fast, for bonus points ⚡</li><li>Get lots right and you level up. Year 6+ is the top!</li></ul><button class="btn green big" data-close id="letsgo">Let's go! 🚀</button>`, mm => { mm.querySelectorAll(".mascot").forEach(s => { s.style.width = "90px"; s.style.height = "90px"; s.style.flex = "none"; }); mm.querySelector("#letsgo").addEventListener("click", () => { audio(); sfx("finish"); say(`Let's go, ${S.name}!`); }); }), 300);
+    setTimeout(() => modal(`<div class="row" style="flex-wrap:nowrap;align-items:flex-start">${mascot("wow", "bob")}<div><h2>Hi! I'm Bolt.</h2><p style="margin:6px 0 0">Welcome to the Maths Lab! There's a <b>Maths</b> side and a <b>Reading</b> side.</p></div></div><ul class="lesson"><li>Every day there's a <b>mission</b>: ${S.dailyCount} problems, plus brain-bending puzzles.</li><li>I'll read each question out loud. Tap <b>Read it to me</b> to hear it again.</li><li>Stuck? Tap <b>💡 Hint</b>. <b>📘 How does it work?</b> explains the method. <b>👀 Show me</b> walks you through it, but you get fewer points.</li><li>Get it right with no help, fast, for bonus points ⚡</li><li>Get lots right and you level up. Year 6+ is the top!</li></ul><button class="btn green big" data-close id="letsgo">Let's go! 🚀</button>`, mm => { mm.querySelectorAll(".mascot").forEach(s => { s.style.width = "90px"; s.style.height = "90px"; s.style.flex = "none"; }); mm.querySelector("#letsgo").addEventListener("click", () => { audio(); sfx("finish"); say(`Let's go, ${S.name}!`); }); }), 300);
   }
   $("#ver").textContent = APP_VERSION;
+  setTimeout(() => syncBooks(false), 1500);
   render();
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
