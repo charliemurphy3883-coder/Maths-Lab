@@ -289,7 +289,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v4.1 · 12 Dec";
+  const APP_VERSION = "v4.2 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -581,7 +581,9 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
         <div class="row"><button class="btn blue" id="saveSet">Save settings</button><span class="muted" id="setMsg"></span></div>
       </section>
       <section class="card"><h3>Backup</h3>
-        <p class="muted" style="margin:0">Progress is saved on this iPad only. Copy the backup code now and then (paste it into Notes or an email). To move to another device, paste it below and press Restore.</p>
+        <p class="muted" style="margin:0">Progress (maths and reading) is saved on this device only. To move it to a new iPad: tap <b>Save backup file</b> here and save it to Files, AirDrop it or email it. Then on the new iPad open the app, go to Grown-ups and tap <b>Restore from file</b>.</p>
+        <div class="row"><button class="btn blue" id="saveFile">💾 Save backup file</button><button class="btn" id="loadFileBtn">📂 Restore from file</button><input type="file" id="loadFile" accept=".json,.txt,application/json,text/plain" hidden><span class="muted">${S.lastBackup ? `Last backup: ${new Date(S.lastBackup).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}` : "No backup made yet"}</span></div>
+        <p class="muted" style="margin:0">Or use a code instead (paste it into Notes or a message):</p>
         <div class="row"><button class="btn" id="mkBackup">Make backup code</button><button class="btn" id="cpBackup" hidden>Copy</button></div>
         <textarea id="backup" placeholder="Backup code appears here, or paste one to restore"></textarea>
         <div class="row"><button class="btn" id="restore">Restore from code</button><button class="btn" id="resetAll" style="color:var(--red)">Reset all progress</button><span class="muted" id="bkMsg"></span></div>
@@ -599,11 +601,22 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
     const enc = o => btoa(unescape(encodeURIComponent(JSON.stringify(o))));
     $("#mkBackup").onclick = () => { $("#backup").value = enc(S); $("#cpBackup").hidden = false; $("#bkMsg").textContent = ""; };
     $("#cpBackup").onclick = () => { const t = $("#backup"); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(() => $("#bkMsg").textContent = "Copied.", () => { t.select(); $("#bkMsg").textContent = "Selected: press Copy."; }); };
-    $("#restore").onclick = () => {
-      let o; try { o = JSON.parse(decodeURIComponent(escape(atob($("#backup").value.trim())))); } catch (e) { o = null; }
-      if (!o || o.v !== 1 || !o.skills) { $("#bkMsg").textContent = "That code doesn't look right. Check you copied all of it."; return; }
-      modal(`<h3>Replace progress?</h3><p>This replaces everything on this device with the backup.</p><div class="row"><button class="btn blue" id="yes">Restore</button><button class="btn" data-close>Cancel</button></div>`, mm => mm.querySelector("#yes").onclick = () => { S = o; save(); mm.remove(); renderParents(); toast("Backup restored"); });
+    const parseBackup = txt => { txt = (txt || "").trim(); let o = null; try { o = JSON.parse(txt); if (o && o.app === "coops-maths-lab") o = o.data; } catch (e) { try { o = JSON.parse(decodeURIComponent(escape(atob(txt)))); } catch (e2) { o = null; } } return o && o.v === 1 && o.skills ? o : null; };
+    const askRestore = o => modal(`<h3>Replace progress?</h3><p>This replaces everything on this device with the backup${o.lastBackup ? ` from ${new Date(o.lastBackup).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}` : ""}: ${(o.points || 0).toLocaleString("en-AU")} points${o.read ? `, ${Object.keys(o.read.books || {}).length} books started` : ""}.</p><div class="row"><button class="btn blue" id="yes">Restore</button><button class="btn" data-close>Cancel</button></div>`, mm => mm.querySelector("#yes").onclick = () => { S = o; save(); mm.remove(); render(); renderParents(); toast("Backup restored ✓"); });
+    $("#restore").onclick = () => { const o = parseBackup($("#backup").value); if (!o) { $("#bkMsg").textContent = "That code doesn't look right. Check you copied all of it."; return; } askRestore(o); };
+    $("#saveFile").onclick = async () => {
+      S.lastBackup = Date.now(); save();
+      const d = new Date(), name = `${(S.name || "cooper").toLowerCase()}-maths-lab-backup-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}.json`;
+      const body = JSON.stringify({ app: "coops-maths-lab", saved: d.toISOString(), data: S });
+      const file = new File([body], name, { type: "application/json" });
+      try {
+        if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: "Maths Lab backup" }); toast("Backup ready ✓"); renderParents(); return; }
+      } catch (e) { if (e && e.name === "AbortError") return; }
+      const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      toast("Backup file saved ✓"); renderParents();
     };
+    $("#loadFileBtn").onclick = () => $("#loadFile").click();
+    $("#loadFile").onchange = e => { const f = e.target.files && e.target.files[0]; if (!f) return; f.text().then(t => { const o = parseBackup(t); if (!o) { $("#bkMsg").textContent = "That file isn't a Maths Lab backup."; return; } askRestore(o); }); e.target.value = ""; };
     $("#resetAll").onclick = () => modal(`<h3>Reset all progress?</h3><p>Points, badges, streaks and levels go back to the start. This can't be undone unless you have a backup code.</p><div class="row"><button class="btn" style="background:var(--red);color:#fff" id="yes">Reset</button><button class="btn" data-close>Cancel</button></div>`, mm => mm.querySelector("#yes").onclick = () => { const keep = { name: S.name, pin: S.pin, dailyCount: S.dailyCount, sound: S.sound, voice: S.voice }; S = Object.assign(M.newState(keep.name), keep); save(); mm.remove(); renderParents(); toast("Progress reset"); });
   }
 
