@@ -289,7 +289,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v4.0 · 12 Dec";
+  const APP_VERSION = "v4.1 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -1014,7 +1014,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
     return `<section class="card library">
       <div class="row between"><h2>📚 My library</h2><span class="muted">${all.length} books</span></div>
       ${reading.length ? shelfHtml("🔖 Reading now", reading, true) : `<p class="muted" style="margin:0">Tap a book and press <b>I'm reading this</b> to put it on your Reading now shelf.</p>`}
-      ${shelfHtml("🧠 Books with quizzes", quizzes)}
+      ${quizzes.length < all.length / 2 ? shelfHtml("🧠 Books with quizzes", quizzes) : ""}
       ${SERIES_ORDER.map(s => groups[s] ? shelfHtml(esc(s), groups[s]) : "").join("")}
     </section>`;
   }
