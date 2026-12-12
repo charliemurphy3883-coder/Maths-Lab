@@ -211,16 +211,20 @@
      "why": "Snip! And off it rolls."
     },
     {
-     "q": "What happens to the aunts?",
-     "type": "find",
+     "q": "The aunts are squashed at the very moment James escapes. How does this event change the direction of the story?",
+     "type": "analyse",
      "o": [
-      "The peach squashes them flat",
-      "They chase the peach to the sea",
-      "They fall into the sea",
-      "They run away to London"
+      "It ends James's old life and frees him to start a new one",
+      "It means James will be blamed and chased",
+      "It shows the peach is dangerous to everyone on board",
+      "It makes James feel guilty for the rest of the book"
      ],
      "a": 0,
-     "why": "Dahl doesn't make us feel sad about it!"
+     "why": "His prison and his jailers are gone in one moment. Now the adventure can begin.",
+     "trap": {
+      "2": "The peach isn't dangerous to its passengers.",
+      "3": "James never seems sorry. Nothing in the text suggests guilt."
+     }
     },
     {
      "q": "Dahl describes the aunts' end in a funny way rather than a sad way. Why?",
@@ -239,16 +243,19 @@
      "y6": true
     },
     {
-     "q": "When the peach lands in the sea, what problem do the travellers face first?",
-     "type": "find",
+     "q": "When the peach lands in the sea, the others panic about starving but James stays calm. What is the most likely reason?",
+     "type": "infer",
      "o": [
-      "They have nothing to eat",
-      "They are cold",
-      "They can't swim",
-      "They are lost"
+      "He realises they are sitting on a huge supply of food",
+      "He isn't hungry",
+      "He has hidden food in his pocket",
+      "He knows a ship will rescue them"
      ],
      "a": 0,
-     "why": "Until James realises they can eat the peach!"
+     "why": "The peach itself is the food!",
+     "trap": {
+      "3": "Nobody expects a rescue ship."
+     }
     },
     {
      "q": "What does James's solution about food show about him?",
@@ -284,16 +291,19 @@
      "why": "They take bites out of it!"
     },
     {
-     "q": "How does James plan to lift the peach out of the water?",
-     "type": "find",
+     "q": "James's seagull plan uses each creature's special skill (spinning, bait, biting). What does this suggest about good leadership?",
+     "type": "analyse",
      "o": [
-      "Tie seagulls to the stem with silk and spider thread",
-      "Use the Centipede's legs as oars",
-      "Blow it with the wind",
-      "Ask a ship for help"
+      "A good leader uses everyone's strengths",
+      "A good leader does the hardest job alone",
+      "A good leader gives orders without explaining",
+      "A good leader is the oldest in the group"
      ],
      "a": 0,
-     "why": "Hundreds of seagulls lift it up!"
+     "why": "Miss Spider and the Silkworm spin, the Earthworm is bait, the Centipede ties knots. Everyone matters.",
+     "trap": {
+      "1": "James directs the plan, but the plan needs everyone."
+     }
     },
     {
      "q": "Why is the Earthworm unhappy about the plan?",
@@ -350,16 +360,19 @@
    "upTo": "the end of chapter 30",
    "qs": [
     {
-     "q": "How does the Centipede fall off the peach?",
-     "type": "find",
+     "q": "The Centipede falls off the peach while dancing and showing off. What message might Dahl be hinting at?",
+     "type": "analyse",
      "o": [
-      "He's dancing and showing off near the edge",
-      "The wind blows him",
-      "The Earthworm pushes him",
-      "A seagull grabs him"
+      "Showing off can land you in trouble",
+      "Dancing is dangerous",
+      "You should never have fun",
+      "Friends will always save you"
      ],
      "a": 0,
-     "why": "Showing off catches up with him!"
+     "why": "His boasting finally catches up with him.",
+     "trap": {
+      "3": "He IS saved, but that's not what his fall is teaching."
+     }
     },
     {
      "q": "Who rescues the Centipede?",
@@ -390,16 +403,19 @@
      "y6": true
     },
     {
-     "q": "Who are the Cloud-Men?",
-     "type": "find",
+     "q": "Dahl invents Cloud-Men who make hail, snow and rainbows. What do they add to the story?",
+     "type": "analyse",
      "o": [
-      "Creatures who make the weather in the clouds",
-      "Angels",
-      "Pilots",
-      "Ghosts"
+      "A sense of wonder and danger as the journey becomes more magical",
+      "A clear explanation of real weather",
+      "A new home for the creatures",
+      "A reason for the peach to sink"
      ],
      "a": 0,
-     "why": "They make hail, snow and rainbows."
+     "why": "They make the sky feel magical AND threatening.",
+     "trap": {
+      "1": "Dahl is not explaining real science."
+     }
     },
     {
      "q": "Why do the Cloud-Men attack?",
@@ -453,28 +469,34 @@
      "why": "Speared on top of the skyscraper!"
     },
     {
-     "q": "What happens to the creatures in New York?",
-     "type": "find",
+     "q": "In New York each creature finds a job that suits it (the Centipede sells boots, the Glow-worm lights the Statue of Liberty). Why might Dahl give each one a happy ending?",
+     "type": "analyse",
      "o": [
-      "They become famous and get good jobs",
-      "They are put in a zoo",
-      "They go back to England",
-      "They are sent to a museum"
+      "To show that being different can be a strength once you find your place",
+      "To prove that New York has lots of jobs",
+      "To make the book longer",
+      "To show the creatures were greedy for money"
      ],
      "a": 0,
-     "why": "The Centipede even sells boots!"
+     "why": "Odd, unwanted creatures become valued. Just like James.",
+     "trap": {
+      "3": "Nothing suggests greed."
+     }
     },
     {
-     "q": "Where does James live at the end?",
-     "type": "find",
+     "q": "James lives in the peach stone and children visit him every day. How is this the opposite of his life at the start?",
+     "type": "infer",
      "o": [
-      "Inside the giant peach stone in Central Park",
-      "With a rich family",
-      "Back with his aunts' neighbours",
-      "In the Empire State Building"
+      "He was kept away from other children; now he's surrounded by them",
+      "He was rich; now he's poor",
+      "He lived in the city; now he lives on a hill",
+      "He was free; now he's trapped"
      ],
      "a": 0,
-     "why": "Kids visit him every day."
+     "why": "His aunts never let him play with other kids.",
+     "trap": {
+      "1": "Money isn't the point. Friendship is."
+     }
     },
     {
      "q": "How has James's life changed from the start of the book to the end?",

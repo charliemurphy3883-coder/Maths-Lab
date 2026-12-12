@@ -236,7 +236,7 @@
     },
     {
      "q": "Why is it ironic that the camper becomes the bridge?",
-     "type": "infer",
+     "type": "analyse",
      "o": [
       "The thing that caused the family's problems ends up solving everyone's",
       "Campers are often used as bridges",

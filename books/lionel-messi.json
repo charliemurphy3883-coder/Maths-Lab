@@ -183,16 +183,16 @@
    "upTo": "the part where Messi leaves Barcelona",
    "qs": [
     {
-     "q": "Ronaldinho helped Leo with his first goal and looked after him. What does this tell us about Ronaldinho?",
-     "type": "infer",
+     "q": "Which player set up Leo's first goal for Barcelona?",
+     "type": "find",
      "o": [
-      "He was generous to a young teammate",
-      "He wanted to be famous",
-      "He didn't like scoring",
-      "He was Leo's coach"
+      "Ronaldinho",
+      "Cristiano Ronaldo",
+      "Neymar",
+      "Maradona"
      ],
      "a": 0,
-     "why": "Big stars don't always help newcomers."
+     "why": "Barcelona's superstar at the time, who looked after young Leo."
     },
     {
      "q": "Messi has won a record eight Ballon d'Or awards. What does 'record' mean here?",
@@ -272,7 +272,7 @@
     },
     {
      "q": "Some people say the story of Messi is about talent; others say it's about hard work. Which is best supported by the whole book?",
-     "type": "infer",
+     "type": "analyse",
      "o": [
       "Both: he was gifted, but he also had to overcome setbacks and keep working",
       "Only talent, because he was born great",

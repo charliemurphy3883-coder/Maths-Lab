@@ -12,7 +12,9 @@
     purpose: { name: "Author's purpose and main idea", tip: "Think about the WHOLE text, not just one part. Why was it written?" },
     structure: { name: "How the text is organised", tip: "Look at the order of events or what each paragraph does." },
     order: { name: "Order of events", tip: "Think back: what happened first, next, last?" },
+    analyse: { name: "Thinking deeper", tip: "Compare, judge and explain. Use what you know from the whole book, not just one part." },
   };
+  const LEVEL_OF = { find: "Literal", order: "Literal", infer: "Inferential", word: "Inferential", purpose: "Analytical", structure: "Analytical", analyse: "Analytical" };
   const YEAR = { 1: "Year 4", 2: "Year 5", 3: "Year 6+" };
 
   const PASSAGES = [
@@ -363,6 +365,6 @@
     { id: "r_stone", name: "Stone Collector", desc: "Win your first Infinity Stone" },
     { id: "r_gauntlet", name: "All Six Stones", desc: "Collect all six Infinity Stones" },
   ];
-  const API = { TYPES, YEAR, PASSAGES, BOOKS, LIBRARY, MARVEL, STONES, slug, READ_BADGES, newReadState, nextPassage, recordQuestion, finishPassage, allBooks, validatePack };
+  const API = { TYPES, YEAR, PASSAGES, BOOKS, LIBRARY, MARVEL, STONES, slug, LEVEL_OF, READ_BADGES, newReadState, nextPassage, recordQuestion, finishPassage, allBooks, validatePack };
   if (typeof module !== "undefined") module.exports = API; else root.ReadingLab = API;
 })(this);

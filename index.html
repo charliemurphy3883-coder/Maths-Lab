@@ -289,7 +289,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v3.6 · 12 Dec";
+  const APP_VERSION = "v3.7 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -909,11 +909,12 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
   if (!S.read) S.read = RL.newReadState();
   { const d = RL.newReadState(); for (const k in d) if (S.read[k] == null) S.read[k] = d[k]; }
   const RD = () => { if (!S.read) S.read = RL.newReadState(); if (!S.read.y5) { S.read.y5 = 1; if (S.read.level < 2) S.read.level = 2; } return S.read; };
-  const TYPE_COL = { find: "#2f6bff", infer: "#8b5cf6", word: "#ff8a3d", purpose: "#ff4fa3", structure: "#12c2c9", order: "#1fc46b" };
+  const TYPE_COL = { find: "#2f6bff", infer: "#8b5cf6", word: "#ff8a3d", purpose: "#ff4fa3", structure: "#12c2c9", order: "#1fc46b", analyse: "#e0601c" };
+  const LVL_ICON = { Literal: "🔍", Inferential: "🕵️", Analytical: "🧠" };
   const wc = s => String(s).trim().split(/\s+/).length;
   const pWords = p => wc(p.paras.flat().join(" "));
   const readYear = l => `<span class="chip y${l}">${RL.YEAR[l]}</span>`;
-  const typeChip = t => t === "marvel" ? `<span class="chip" style="background:#c8102e;color:#fff">🦸 Marvel fun fact</span>` : `<span class="chip" style="background:${TYPE_COL[t] || "#8b5cf6"};color:#fff">${esc((RL.TYPES[t] || {}).name || t)}</span>`;
+  const typeChip = t => t === "marvel" ? `<span class="chip" style="background:#c8102e;color:#fff">🦸 Marvel fun fact</span>` : `<span class="chip" style="background:${TYPE_COL[t] || "#8b5cf6"};color:#fff">${RL.LEVEL_OF && RL.LEVEL_OF[t] ? `${LVL_ICON[RL.LEVEL_OF[t]]} ${RL.LEVEL_OF[t]} · ` : ""}${esc((RL.TYPES[t] || {}).name || t)}</span>`;
   const shuffleIdx = n => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const READ_PRAISE = ["Well done!", "Great reading!", "Spot on!", "Brilliant!", "You found it!", "Super detective!"];
 
