@@ -289,7 +289,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
 <script>
 (function () {
   "use strict";
-  const APP_VERSION = "v3.1 · 12 Dec";
+  const APP_VERSION = "v3.2 · 12 Dec";
   const M = window.MathsLab;
   const KEY = "coops-maths-lab-v1";
   const $ = s => document.querySelector(s);
@@ -967,7 +967,7 @@ input[type=text],input[type=password]{border:2px solid var(--line);background:va
     }
   }
   /* ---------- library: covers, shelves, GitHub books folder ---------- */
-  const SERIES_ORDER = ["Diary of a Wimpy Kid", "Roald Dahl", "David Walliams", "Marvel", "Sport", "Horrible Histories", "Adventure", "New books"];
+  const SERIES_ORDER = ["Diary of a Wimpy Kid", "Roald Dahl", "David Walliams", "Andy Griffiths", "Marvel", "Sport", "Horrible Histories", "Adventure", "New books"];
   const hasQuiz = b => Array.isArray(b.sections) && b.sections.length > 0;
   function libraryBooks() {
     const r = RD(), map = new Map();

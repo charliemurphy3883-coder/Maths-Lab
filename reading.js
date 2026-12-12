@@ -194,11 +194,14 @@
      The app makes its own simple cover tile for each book. A cover photo uploaded to the GitHub books/ folder
      (named <id>.jpg) replaces the tile. reading:true = has a bookmark in it. */
   const B = (id, title, author, series, color, extra) => Object.assign({ id, title, author, series, color }, extra || {});
-  const WK = [[1, "Diary of a Wimpy Kid", "#b3262e"], [2, "Rodrick Rules", "#2a5ea8"], [3, "The Last Straw", "#3d8c40"], [4, "Dog Days", "#e0a21b"], [5, "The Ugly Truth", "#6a3d9a"], [6, "Cabin Fever", "#2d7fc1"], [7, "The Third Wheel", "#7a2d2d"], [8, "Hard Luck", "#5f9e3f"], [9, "The Long Haul", "#f07a1f"], [10, "Old School", "#2b2b2b"], [11, "Double Down", "#e0601c"], [12, "The Getaway", "#23998a"], [13, "The Meltdown", "#3b3fbf"], [14, "Wrecking Ball", "#e88a1a"], [16, "Big Shot", "#1f3f8f"], [18, "No Brainer", "#20a898"], [19, "Hot Mess", "#c8102e"], [20, "Partypooper", "#d9346a"], [21, "Fight or Flight", "#8a4b1d"]];
+  const WK = [[1, "Diary of a Wimpy Kid", "#b3262e"], [2, "Rodrick Rules", "#2a5ea8"], [3, "The Last Straw", "#3d8c40"], [4, "Dog Days", "#e0a21b"], [5, "The Ugly Truth", "#6a3d9a"], [6, "Cabin Fever", "#2d7fc1"], [7, "The Third Wheel", "#7a2d2d"], [8, "Hard Luck", "#5f9e3f"], [9, "The Long Haul", "#f07a1f"], [10, "Old School", "#2b2b2b"], [11, "Double Down", "#e0601c"], [12, "The Getaway", "#23998a"], [13, "The Meltdown", "#3b3fbf"], [14, "Wrecking Ball", "#e88a1a"], [15, "The Deep End", "#3b8fd6"], [16, "Big Shot", "#1f3f8f"], [18, "No Brainer", "#20a898"], [19, "Hot Mess", "#c8102e"], [20, "Partypooper", "#d9346a"], [21, "Fight or Flight", "#8a4b1d"]];
   const slug = s => String(s).toLowerCase().replace(/&/g, "and").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const LIBRARY = [
-    ...WK.map(([n, t, c]) => B(n === 1 ? "wimpy-kid-1" : "wimpy-kid-" + n, n === 1 ? "Diary of a Wimpy Kid" : t, "Jeff Kinney", "Diary of a Wimpy Kid", c, { num: n, icon: "📓" })),
+    ...WK.map(([n, t, c]) => B(n === 1 ? "wimpy-kid-1" : "wimpy-kid-" + n, n === 1 ? "Diary of a Wimpy Kid" : t, "Jeff Kinney", "Diary of a Wimpy Kid", c, { num: n, icon: "📓", reading: n === 15 || undefined })),
     B("james-and-the-giant-peach", "James and the Giant Peach", "Roald Dahl", "Roald Dahl", "#e8722c", { icon: "🍑", reading: true }),
+    B("the-bfg", "The BFG", "Roald Dahl", "Roald Dahl", "#2a8fb5", { icon: "👂" }),
+    B("fantastic-mr-fox", "Fantastic Mr Fox", "Roald Dahl", "Roald Dahl", "#4a9e3f", { icon: "🦊" }),
+    B("the-magic-finger", "The Magic Finger", "Roald Dahl", "Roald Dahl", "#f08a24", { icon: "☝️" }),
     B("charlie-and-the-chocolate-factory", "Charlie and the Chocolate Factory", "Roald Dahl", "Roald Dahl", "#9c1f6b", { icon: "🍫" }),
     B("charlie-and-the-great-glass-elevator", "Charlie and the Great Glass Elevator", "Roald Dahl", "Roald Dahl", "#1f8a8a", { icon: "🛗" }),
     B("matilda", "Matilda", "Roald Dahl", "Roald Dahl", "#e0336f", { icon: "📚" }),
@@ -213,12 +216,14 @@
     B("the-midnight-gang", "The Midnight Gang", "David Walliams", "David Walliams", "#1d2a6b", { icon: "🌙" }),
     B("robodog", "Robodog", "David Walliams", "David Walliams", "#f07a1f", { icon: "🤖" }),
     B("grandpas-great-escape", "Grandpa's Great Escape", "David Walliams", "David Walliams", "#4fb3d9", { icon: "🛩️" }),
+    B("bad-dad", "Bad Dad", "David Walliams", "David Walliams", "#5cb82e", { icon: "🚗" }),
     B("demon-dentist", "Demon Dentist", "David Walliams", "David Walliams", "#1f5fbf", { icon: "🦷" }),
     B("marvel-mcu-timeline", "The Marvel Cinematic Universe: An Official Timeline", "DK", "Marvel", "#2a1a12", { icon: "🦸", nonfiction: true }),
     B("spider-man-homecoming", "Spider-Man: Homecoming", "Movie novel", "Marvel", "#e0942a", { icon: "🕷️" }),
     B("ant-man", "Ant-Man", "Movie novel", "Marvel", "#c9b58a", { icon: "🐜" }),
     B("captain-america-the-winter-soldier", "Captain America: The Winter Soldier", "Movie novel", "Marvel", "#5d6670", { icon: "🛡️" }),
     B("doctor-strange", "Doctor Strange", "Movie novel", "Marvel", "#c7b98f", { icon: "🌀" }),
+    B("captain-america-civil-war", "Captain America: Civil War", "Movie novel", "Marvel", "#b8322a", { icon: "🛡️" }),
     B("the-incredible-hulk", "The Incredible Hulk", "Movie novel", "Marvel", "#4f8a3a", { icon: "💚" }),
     B("iron-man", "Iron Man", "Movie novel", "Marvel", "#c8501e", { icon: "🔴" }),
     B("captain-america-the-first-avenger", "Captain America: The First Avenger", "Movie novel", "Marvel", "#3aa6b9", { icon: "⭐" }),
@@ -234,6 +239,7 @@
     B("lebron-james", "LeBron James", "Sports Heroes", "Sport", "#e5b318", { icon: "🏀", nonfiction: true }),
     B("the-totally-awesome-world-of-steph-curry", "The Totally Awesome World of Steph Curry", "", "Sport", "#e5b318", { icon: "🏀", nonfiction: true }),
     B("team-tryouts", "Team Tryouts!", "Matthew Dellavedova", "Sport", "#2e9e4f", { icon: "🏀" }),
+    B("the-117-storey-treehouse", "The 117-Storey Treehouse", "Andy Griffiths", "Andy Griffiths", "#f2a51f", { icon: "🌳", num: 9 }),
     B("400-minutes-of-danger", "400 Minutes of Danger", "Jack Heath", "Adventure", "#555b61", { icon: "⏱️" }),
     B("frightful-first-world-war", "Frightful First World War", "Terry Deary", "Horrible Histories", "#2e7d32", { icon: "🪖", nonfiction: true }),
     B("woeful-second-world-war", "Woeful Second World War", "Terry Deary", "Horrible Histories", "#e0601c", { icon: "✈️", nonfiction: true }),

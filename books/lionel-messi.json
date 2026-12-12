@@ -1,0 +1,382 @@
+{
+ "id": "lionel-messi",
+ "title": "Lionel Messi",
+ "author": "E. L. Norry",
+ "series": "Sport",
+ "color": "#d6332b",
+ "icon": "⚽",
+ "sections": [
+  {
+   "label": "Part 1: Growing up in Rosario",
+   "upTo": "the part where Messi is a young boy playing in Argentina",
+   "qs": [
+    {
+     "q": "Where was Lionel Messi born?",
+     "type": "find",
+     "o": [
+      "Rosario, Argentina",
+      "Barcelona, Spain",
+      "Buenos Aires, Argentina",
+      "Madrid, Spain"
+     ],
+     "a": 0,
+     "why": "Messi was born in Rosario, Argentina, in 1987.",
+     "trap": {
+      "1": "He moved to Barcelona later. He wasn't born there."
+     }
+    },
+    {
+     "q": "Which family member first took Leo to play football and believed in him?",
+     "type": "find",
+     "o": [
+      "His grandmother",
+      "His teacher",
+      "His uncle in Spain",
+      "His big sister"
+     ],
+     "a": 0,
+     "why": "His grandmother Celia took him to training and pushed the coaches to let him play. He points to the sky for her when he scores."
+    },
+    {
+     "q": "What problem did Leo have as a young boy?",
+     "type": "find",
+     "o": [
+      "He wasn't growing properly",
+      "He was scared of the ball",
+      "He couldn't run fast",
+      "He had a broken leg"
+     ],
+     "a": 0,
+     "why": "Doctors found he had a growth hormone problem, so he was much smaller than other kids.",
+     "trap": {
+      "2": "The opposite! He was tiny but very fast."
+     }
+    },
+    {
+     "q": "Leo's nickname is 'La Pulga'. What do you think it means?",
+     "type": "word",
+     "o": [
+      "The Flea",
+      "The King",
+      "The Rocket",
+      "The Wizard"
+     ],
+     "a": 0,
+     "why": "'La Pulga' means 'The Flea', because he was small and quick."
+    },
+    {
+     "q": "Which local club did Leo play for as a boy?",
+     "type": "find",
+     "o": [
+      "Newell's Old Boys",
+      "Real Madrid",
+      "Boca Juniors",
+      "Manchester United"
+     ],
+     "a": 0,
+     "why": "He played for Newell's Old Boys in Rosario."
+    }
+   ],
+   "predict": {
+    "q": "Leo needs expensive treatment to grow. What do you think will happen?",
+    "o": [
+     "A big club will help pay for it",
+     "He'll give up football",
+     "He'll get better without help",
+     "His school will pay"
+    ]
+   }
+  },
+  {
+   "label": "Part 2: Off to Barcelona",
+   "upTo": "the part where Messi joins Barcelona's first team",
+   "qs": [
+    {
+     "q": "Why did Leo's family move to Spain?",
+     "type": "infer",
+     "o": [
+      "Barcelona offered to pay for his treatment if he joined them",
+      "They wanted a holiday",
+      "His dad got a job in a shop",
+      "Argentina was too cold"
+     ],
+     "a": 0,
+     "why": "Barcelona agreed to pay for his growth treatment if he joined their youth academy.",
+     "trap": {
+      "1": "They moved for good, not for a holiday."
+     }
+    },
+    {
+     "q": "What did a Barcelona official famously write Leo's first contract on?",
+     "type": "find",
+     "o": [
+      "A paper napkin",
+      "A football",
+      "A train ticket",
+      "A school book"
+     ],
+     "a": 0,
+     "why": "Carles Rexach was so keen to sign him that he wrote the deal on a paper napkin."
+    },
+    {
+     "q": "How old was Leo when he moved to Barcelona?",
+     "type": "find",
+     "o": [
+      "About 13",
+      "About 5",
+      "About 18",
+      "About 25"
+     ],
+     "a": 0,
+     "why": "He was about 13 years old."
+    },
+    {
+     "q": "What was Barcelona's youth academy called?",
+     "type": "find",
+     "o": [
+      "La Masia",
+      "The Camp Nou",
+      "The Bernabéu",
+      "The Academy of Stars"
+     ],
+     "a": 0,
+     "why": "La Masia is Barcelona's famous academy. The Camp Nou is the stadium.",
+     "trap": {
+      "1": "The Camp Nou is Barcelona's stadium, not the academy."
+     }
+    },
+    {
+     "q": "Why might moving to a new country at 13 have been hard for Leo?",
+     "type": "infer",
+     "o": [
+      "He missed his family, friends and home",
+      "He didn't like football any more",
+      "He had to stop going to school",
+      "He couldn't find a ball"
+     ],
+     "a": 0,
+     "why": "Some of his family went back to Argentina and he was a shy boy far from home."
+    },
+    {
+     "q": "Put these events in order.",
+     "type": "order",
+     "items": [
+      "Leo plays for Newell's Old Boys",
+      "Doctors find he isn't growing properly",
+      "Barcelona sign him on a napkin",
+      "He joins La Masia"
+     ],
+     "why": "Newell's, then the growth problem, then Barcelona, then La Masia."
+    }
+   ],
+   "predict": {
+    "q": "Leo is in Barcelona's academy. What do you think comes next?",
+    "o": [
+     "He becomes a star in the first team",
+     "He goes home to Argentina",
+     "He swaps to basketball",
+     "He gets injured and stops"
+    ]
+   }
+  },
+  {
+   "label": "Part 3: Barcelona superstar",
+   "upTo": "the part where Messi leaves Barcelona",
+   "qs": [
+    {
+     "q": "Which player passed to Leo for his first Barcelona goal?",
+     "type": "find",
+     "o": [
+      "Ronaldinho",
+      "Cristiano Ronaldo",
+      "Neymar",
+      "Maradona"
+     ],
+     "a": 0,
+     "why": "Ronaldinho, Barcelona's star at the time, set up Leo's first goal in 2005."
+    },
+    {
+     "q": "What is the Ballon d'Or?",
+     "type": "word",
+     "o": [
+      "An award for the best player in the world",
+      "A type of football boot",
+      "A famous stadium",
+      "A football trophy for teams"
+     ],
+     "a": 0,
+     "why": "The Ballon d'Or is the award for the world's best player. Messi has won it a record eight times."
+    },
+    {
+     "q": "How many Ballon d'Or awards has Messi won?",
+     "type": "find",
+     "o": [
+      "8",
+      "3",
+      "5",
+      "1"
+     ],
+     "a": 0,
+     "why": "He's won a record eight, more than anyone else."
+    },
+    {
+     "q": "Why was Leo's goal against Getafe in 2007 so famous?",
+     "type": "infer",
+     "o": [
+      "He dribbled past lots of players, like Maradona once did",
+      "It was his first ever goal",
+      "He scored with his head from halfway",
+      "He scored it as goalkeeper"
+     ],
+     "a": 0,
+     "why": "He ran from his own half past several players, almost exactly like Maradona's famous 1986 goal."
+    },
+    {
+     "q": "Why did Messi leave Barcelona in 2021?",
+     "type": "find",
+     "o": [
+      "The club couldn't afford to keep him",
+      "He wanted to retire",
+      "He got into trouble",
+      "He wanted to play cricket"
+     ],
+     "a": 0,
+     "why": "Barcelona had money problems and couldn't sign his new contract, so he moved to Paris Saint-Germain.",
+     "trap": {
+      "1": "He kept playing for many more years."
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4: World champion",
+   "upTo": "the end of the book",
+   "qs": [
+    {
+     "q": "Which country did Messi win the 2022 World Cup with?",
+     "type": "find",
+     "o": [
+      "Argentina",
+      "Spain",
+      "France",
+      "Brazil"
+     ],
+     "a": 0,
+     "why": "Argentina beat France in the final in Qatar."
+    },
+    {
+     "q": "Who did Argentina beat in the 2022 World Cup final?",
+     "type": "find",
+     "o": [
+      "France",
+      "Brazil",
+      "Germany",
+      "England"
+     ],
+     "a": 0,
+     "why": "They beat France on penalties after an amazing 3–3 draw."
+    },
+    {
+     "q": "Which American club did Messi join in 2023?",
+     "type": "find",
+     "o": [
+      "Inter Miami",
+      "LA Galaxy",
+      "New York Yankees",
+      "Chicago Bulls"
+     ],
+     "a": 0,
+     "why": "He joined Inter Miami in the USA.",
+     "trap": {
+      "2": "That's a baseball team!"
+     }
+    },
+    {
+     "q": "What does Messi's story teach us most?",
+     "type": "purpose",
+     "o": [
+      "Keep working hard even when things are tough",
+      "Being tall is the most important thing",
+      "Only lucky people succeed",
+      "Give up when you're small"
+     ],
+     "a": 0,
+     "why": "He was told he was too small, but he kept going and became one of the greatest ever."
+    },
+    {
+     "q": "What kind of book is this?",
+     "type": "structure",
+     "o": [
+      "A biography: the true story of a real person's life",
+      "A made-up adventure story",
+      "A poem",
+      "A football rule book"
+     ],
+     "a": 0,
+     "why": "It tells the true story of Messi's life, in order."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Why did Messi point to the sky after scoring?",
+   "type": "infer",
+   "o": [
+    "To remember his grandmother",
+    "To ask for the ball",
+    "To show he wanted a header",
+    "To say it was raining"
+   ],
+   "a": 0,
+   "why": "He dedicates goals to his grandmother Celia, who believed in him."
+  },
+  {
+   "q": "Put these events in order.",
+   "type": "order",
+   "items": [
+    "Born in Rosario",
+    "Moves to Barcelona",
+    "Wins his first Ballon d'Or",
+    "Wins the World Cup with Argentina"
+   ],
+   "why": "Rosario, Barcelona, the Ballon d'Or (2009), then the World Cup (2022)."
+  },
+  {
+   "q": "Which word best describes Messi in this book?",
+   "type": "infer",
+   "o": [
+    "Determined",
+    "Lazy",
+    "Unlucky",
+    "Grumpy"
+   ],
+   "a": 0,
+   "why": "He never gave up, even when people said he was too small."
+  },
+  {
+   "q": "What was surprising about Leo's size?",
+   "type": "find",
+   "o": [
+    "He was tiny but became one of the best players ever",
+    "He was the tallest in his team",
+    "He was too big for his boots",
+    "He was the same size as everyone"
+   ],
+   "a": 0,
+   "why": "Doctors said he wasn't growing, but his skill made him a superstar."
+  },
+  {
+   "q": "Which clubs has Messi played for, in order?",
+   "type": "find",
+   "o": [
+    "Barcelona, PSG, Inter Miami",
+    "Inter Miami, PSG, Barcelona",
+    "PSG, Barcelona, Inter Miami",
+    "Real Madrid, PSG, Barcelona"
+   ],
+   "a": 0,
+   "why": "Barcelona, then Paris Saint-Germain, then Inter Miami."
+  }
+ ]
+}
