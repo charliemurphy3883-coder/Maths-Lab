@@ -11,52 +11,41 @@
    "upTo": "the middle of the book",
    "qs": [
     {
-     "q": "When did the First World War start?",
-     "type": "find",
+     "q": "Many young men rushed to join up in 1914, thinking it would be over by Christmas. What does this show?",
+     "type": "infer",
      "o": [
-      "1914",
-      "1939",
-      "1800",
-      "2001"
+      "They didn't understand how terrible and long it would be",
+      "They loved Christmas",
+      "They were forced",
+      "They knew it would be long"
      ],
      "a": 0,
-     "why": "It lasted from 1914 to 1918."
+     "why": "Hopeful, but wrong."
     },
     {
-     "q": "Whose murder helped start the war?",
-     "type": "find",
+     "q": "Life in the trenches is described as 'miserable'. Which detail best supports this?",
+     "type": "word",
      "o": [
-      "Archduke Franz Ferdinand",
-      "Queen Victoria",
-      "Napoleon",
-      "Hitler"
+      "Mud, rats, lice and constant danger",
+      "Hot meals",
+      "Comfortable beds",
+      "Lots of free time"
      ],
      "a": 0,
-     "why": "He was shot in Sarajevo."
+     "why": "Deary loves the gross details!"
     },
     {
-     "q": "Where did soldiers on the Western Front live and fight?",
-     "type": "find",
+     "q": "Horrible Histories uses jokes about rats and lice. Is it right to joke about war?",
+     "type": "analyse",
      "o": [
-      "In muddy trenches",
-      "In castles",
-      "On ships only",
-      "In tents on the beach"
+      "It helps young readers learn, but the book still respects how terrible it was",
+      "Yes, war is funny",
+      "No, it's never okay",
+      "It's not about war"
      ],
      "a": 0,
-     "why": "Long ditches dug in the ground."
-    },
-    {
-     "q": "Which animals were a big pest in the trenches?",
-     "type": "find",
-     "o": [
-      "Rats",
-      "Koalas",
-      "Elephants",
-      "Penguins"
-     ],
-     "a": 0,
-     "why": "Huge rats everywhere, a Horrible History favourite!"
+     "why": "Humour makes history memorable, not less serious.",
+     "y6": true
     }
    ]
   },
@@ -65,28 +54,16 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What happened at Christmas 1914?",
-     "type": "find",
+     "q": "Soldiers on both sides met in no-man's-land at Christmas 1914. What does this suggest?",
+     "type": "infer",
      "o": [
-      "Some soldiers stopped fighting and met in no-man's-land",
+      "Ordinary soldiers didn't hate each other",
       "The war ended",
-      "It snowed for a month",
-      "Santa visited"
+      "They were spies",
+      "It was a trick"
      ],
      "a": 0,
-     "why": "The Christmas truce."
-    },
-    {
-     "q": "Which new machine first appeared in this war?",
-     "type": "find",
-     "o": [
-      "Tanks",
-      "Helicopters",
-      "Rockets to the moon",
-      "Computers"
-     ],
-     "a": 0,
-     "why": "Tanks first rolled out in 1916."
+     "why": "Shared humanity."
     },
     {
      "q": "When did the war end?",
@@ -98,36 +75,25 @@
       "1920"
      ],
      "a": 0,
-     "why": "Remembrance Day, the 11th hour of the 11th day of the 11th month."
+     "why": "Remembrance Day."
     },
     {
-     "q": "Where did the Anzacs land in 1915?",
-     "type": "find",
+     "q": "Why do Australians remember Gallipoli on Anzac Day?",
+     "type": "purpose",
      "o": [
-      "Gallipoli",
-      "Normandy",
-      "Paris",
-      "Berlin"
+      "To honour the courage and sacrifice of the Anzacs",
+      "Because Australia won there",
+      "To celebrate war",
+      "Because it's a holiday only"
      ],
      "a": 0,
-     "why": "Australians remember it on Anzac Day."
+     "why": "It shaped Australia's identity.",
+     "y6": true
     }
    ]
   }
  ],
  "final": [
-  {
-   "q": "Why are Horrible Histories books funny AND true?",
-   "type": "structure",
-   "o": [
-    "They tell real history with jokes and gross facts",
-    "They're made up",
-    "They're only jokes",
-    "They're a dictionary"
-   ],
-   "a": 0,
-   "why": "The disgusting bits are true!"
-  },
   {
    "q": "Put these events in order.",
    "type": "order",
@@ -135,33 +101,21 @@
     "Archduke Franz Ferdinand is shot",
     "The war begins",
     "The Christmas truce",
-    "The war ends in 1918"
+    "The war ends"
    ],
    "why": "Shot, war, truce, peace."
   },
   {
-   "q": "Why do we remember this war?",
-   "type": "purpose",
+   "q": "How do Horrible Histories books present facts?",
+   "type": "structure",
    "o": [
-    "So we honour those who died and try to keep peace",
-    "Because it was fun",
-    "For a holiday",
-    "Because it was short"
+    "True history with jokes, cartoons and gross details",
+    "Made-up stories",
+    "Only dates and lists",
+    "Poems only"
    ],
    "a": 0,
-   "why": "Lest we forget."
-  },
-  {
-   "q": "What was 'no-man's-land'?",
-   "type": "word",
-   "o": [
-    "The dangerous ground between the enemy trenches",
-    "A theme park",
-    "A country",
-    "A ship"
-   ],
-   "a": 0,
-   "why": "Nobody owned it."
+   "why": "Fun AND factual."
   }
  ]
 }

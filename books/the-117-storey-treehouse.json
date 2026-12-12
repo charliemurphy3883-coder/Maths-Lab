@@ -11,106 +11,93 @@
    "upTo": "the part where the Story Police arrive",
    "qs": [
     {
-     "q": "Who usually tells the stories and who draws?",
-     "type": "find",
+     "q": "Andy warns Terry that storytelling is harder than it looks. What does this suggest about Andy?",
+     "type": "infer",
      "o": [
-      "Andy writes, Terry draws",
-      "Terry writes, Andy draws",
-      "Jill does both",
-      "Mr Big Nose writes"
+      "He's protective of his role as the storyteller",
+      "He thinks Terry is a great writer",
+      "He wants to stop writing",
+      "He's scared of Terry"
      ],
      "a": 0,
-     "why": "This time Terry wants to tell it!"
+     "why": "Andy likes being in charge of the story."
     },
     {
-     "q": "How many storeys did the treehouse have before?",
-     "type": "find",
+     "q": "Terry's dot story goes nowhere at first. What is the author making fun of?",
+     "type": "analyse",
      "o": [
-      "104",
-      "13",
-      "200",
-      "50"
-     ],
-     "a": 0,
-     "why": "It keeps growing, 13 storeys at a time."
-    },
-    {
-     "q": "What is Terry's story about?",
-     "type": "find",
-     "o": [
+      "Stories with no plot or action",
       "Dots",
-      "Dinosaurs",
-      "Space",
-      "Monkeys"
+      "Drawing",
+      "Long books"
      ],
      "a": 0,
-     "why": "'Once upon a time there was a dot...'"
+     "why": "Every good story needs something to happen!",
+     "y6": true
     },
     {
-     "q": "Who might arrest you for 'crimes against storytelling'?",
-     "type": "find",
+     "q": "What are 'crimes against storytelling'?",
+     "type": "word",
      "o": [
-      "The Story Police",
-      "The army",
-      "The Treehouse Rangers",
-      "Mr Big Nose"
+      "Breaking the rules of good stories, like having no plot",
+      "Stealing books",
+      "Writing in pen",
+      "Reading too slowly"
      ],
      "a": 0,
-     "why": "Andy warns Terry about them!"
+     "why": "A joke about writing rules."
     }
-   ]
+   ],
+   "predict": {
+    "q": "What do you think the Story Police will do?",
+    "o": [
+     "Chase Andy and Terry",
+     "Help write the book",
+     "Arrest Mr Big Nose",
+     "Nothing"
+    ]
+   }
   },
   {
    "label": "Part 2: On the run",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who goes on the run with Andy and Terry?",
-     "type": "find",
+     "q": "Andy, Terry and Jill escape Story Jail using a 'spooncil'. What does this invention show about the book's humour?",
+     "type": "infer",
      "o": [
-      "Jill",
-      "Mr Big Nose",
-      "Bill",
-      "Rowley"
+      "It's silly and inventive",
+      "It's realistic",
+      "It's scary",
+      "It's serious"
      ],
      "a": 0,
-     "why": "Jill lives nearby with lots of animals."
+     "why": "Half spoon, half pencil!"
     },
     {
-     "q": "What dangerous door is in the treehouse?",
-     "type": "find",
+     "q": "The book mixes text with lots of cartoons. How does this help the story?",
+     "type": "structure",
      "o": [
-      "The Door of Doom",
-      "The Golden Door",
-      "The Secret Hatch",
-      "The Toilet Door"
+      "The pictures carry jokes and action that words alone couldn't",
+      "They replace all the words",
+      "They're just decoration",
+      "They make it harder to read"
      ],
      "a": 0,
-     "why": "Don't open it!"
+     "why": "Words and pictures work together."
     },
     {
-     "q": "How do they escape Story Jail?",
-     "type": "find",
+     "q": "Why do Andy and Terry write themselves into their own books?",
+     "type": "purpose",
      "o": [
-      "With Terry's spooncil",
-      "With a key",
-      "They dig with spoons",
-      "They fly"
+      "It makes the story feel playful, like a joke shared with the reader",
+      "They have no other characters",
+      "It's a true diary",
+      "To sell more books"
      ],
      "a": 0,
-     "why": "A spooncil is half spoon, half pencil!"
-    },
-    {
-     "q": "What new level is mentioned in the book?",
-     "type": "find",
-     "o": [
-      "A tiny horse level",
-      "A dinosaur zoo",
-      "A moon base",
-      "A chocolate river"
-     ],
-     "a": 0,
-     "why": "Readers love the tiny horses!"
+     "why": "Breaking the 'fourth wall' is part of the fun.",
+     "y6": true
     }
    ]
   }
@@ -128,40 +115,16 @@
    "why": "Dots, police, run, escape."
   },
   {
-   "q": "What makes the Treehouse books special?",
-   "type": "structure",
+   "q": "What is the book secretly teaching about writing?",
+   "type": "analyse",
    "o": [
-    "Lots of cartoon pictures mixed with the words",
-    "No pictures",
-    "Written as a poem",
-    "Only one page"
+    "Good stories need a problem, action and an ending",
+    "Never write stories",
+    "Only adults can write",
+    "Drawings are better than words"
    ],
    "a": 0,
-   "why": "Terry Denton draws all the way through."
-  },
-  {
-   "q": "Why is the story police idea funny?",
-   "type": "infer",
-   "o": [
-    "There's no such thing, but in the book they're real",
-    "They're very kind",
-    "They're dogs",
-    "They read to kids"
-   ],
-   "a": 0,
-   "why": "Terry didn't believe they existed!"
-  },
-  {
-   "q": "Where are Andy and Terry from?",
-   "type": "find",
-   "o": [
-    "Australia",
-    "America",
-    "England",
-    "Japan"
-   ],
-   "a": 0,
-   "why": "Andy Griffiths is one of Australia's favourite writers."
+   "why": "The jokes are about how stories work."
   }
  ]
 }

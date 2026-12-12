@@ -11,52 +11,41 @@
    "upTo": "the middle of the book",
    "qs": [
     {
-     "q": "When did the Second World War start?",
-     "type": "find",
+     "q": "Children were evacuated from cities. Why?",
+     "type": "infer",
      "o": [
-      "1939",
-      "1914",
-      "1066",
-      "1990"
+      "To keep them safe from bombing",
+      "For a holiday",
+      "To go to school",
+      "To join the army"
      ],
      "a": 0,
-     "why": "It lasted from 1939 to 1945."
+     "why": "The Blitz was coming."
     },
     {
-     "q": "Who was the leader of Nazi Germany?",
-     "type": "find",
-     "o": [
-      "Adolf Hitler",
-      "Winston Churchill",
-      "Napoleon",
-      "Captain Cook"
-     ],
-     "a": 0,
-     "why": "His invasion of Poland started the war."
-    },
-    {
-     "q": "Who was Britain's leader for most of the war?",
-     "type": "find",
-     "o": [
-      "Winston Churchill",
-      "Adolf Hitler",
-      "Queen Victoria",
-      "Julius Caesar"
-     ],
-     "a": 0,
-     "why": "Famous for his speeches."
-    },
-    {
-     "q": "What were evacuees?",
+     "q": "What does 'woeful' in the title suggest?",
      "type": "word",
      "o": [
-      "Children sent from cities to the countryside to be safer",
-      "Soldiers",
-      "Pilots",
-      "Spies"
+      "The war was full of sadness and suffering",
+      "The war was short",
+      "The war was funny",
+      "The war was easy"
      ],
      "a": 0,
-     "why": "They carried gas masks and labels."
+     "why": "Woe = great sadness."
+    },
+    {
+     "q": "How might evacuees have felt arriving at a stranger's house?",
+     "type": "analyse",
+     "o": [
+      "Scared, lonely and homesick, but some found kindness",
+      "Excited only",
+      "Angry only",
+      "Nothing"
+     ],
+     "a": 0,
+     "why": "Mixed feelings.",
+     "y6": true
     }
    ]
   },
@@ -65,52 +54,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What was rationing?",
-     "type": "word",
-     "o": [
-      "Only being allowed a small amount of food and goods",
-      "A type of plane",
-      "A game",
-      "A battle"
-     ],
-     "a": 0,
-     "why": "Sweets were rationed too!"
-    },
-    {
-     "q": "What was the Blitz?",
+     "q": "What was D-Day?",
      "type": "find",
      "o": [
-      "German bombing of British cities",
-      "A dance",
-      "A ship",
-      "A secret code"
-     ],
-     "a": 0,
-     "why": "People sheltered underground."
-    },
-    {
-     "q": "What was D-Day in 1944?",
-     "type": "find",
-     "o": [
-      "The huge Allied landing in Normandy, France",
+      "The Allied landings in Normandy, France in 1944",
       "The end of the war",
-      "A school holiday",
-      "Hitler's birthday"
+      "Hitler's birthday",
+      "A holiday"
      ],
      "a": 0,
-     "why": "Thousands of troops landed on the beaches."
+     "why": "A turning point."
     },
     {
-     "q": "When did the war end?",
-     "type": "find",
+     "q": "Rationing meant small amounts of food for everyone. What does this suggest about life at home?",
+     "type": "infer",
      "o": [
-      "1945",
-      "1918",
-      "1950",
-      "1939"
+      "Everyone had to make sacrifices",
+      "People were rich",
+      "Food was free",
+      "Only soldiers ate"
      ],
      "a": 0,
-     "why": "In Europe in May, and in the Pacific in August."
+     "why": "The whole country 'did its bit'."
+    },
+    {
+     "q": "Why does Deary include stories of ordinary people, not just generals?",
+     "type": "purpose",
+     "o": [
+      "To show how war affected everyone",
+      "Because generals are boring",
+      "To make it longer",
+      "To confuse readers"
+     ],
+     "a": 0,
+     "why": "History is about people.",
+     "y6": true
     }
    ]
   }
@@ -128,40 +106,16 @@
    "why": "Invasion, evacuees, D-Day, end."
   },
   {
-   "q": "What is the 'woeful' part of the title saying?",
-   "type": "word",
+   "q": "What can we learn from studying this war?",
+   "type": "analyse",
    "o": [
-    "It was a very sad, terrible time",
-    "It was fun",
-    "It was short",
-    "It was fake"
+    "The cost of war, so we work to keep peace",
+    "That war is exciting",
+    "Nothing",
+    "How to build tanks"
    ],
    "a": 0,
-   "why": "'Woeful' means full of sadness."
-  },
-  {
-   "q": "Why do Horrible Histories include gross and funny facts?",
-   "type": "purpose",
-   "o": [
-    "To make real history interesting",
-    "To trick readers",
-    "Because they're made up",
-    "To fill pages"
-   ],
-   "a": 0,
-   "why": "True history can be fun to read."
-  },
-  {
-   "q": "Which side won the war?",
-   "type": "find",
-   "o": [
-    "The Allies",
-    "Germany",
-    "Nobody",
-    "Italy"
-   ],
-   "a": 0,
-   "why": "Britain, Australia, the USA, the Soviet Union and others."
+   "why": "Lest we forget."
   }
  ]
 }

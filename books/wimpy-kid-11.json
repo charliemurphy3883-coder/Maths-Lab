@@ -11,40 +11,41 @@
    "upTo": "the part where Greg finds the gummy worms",
    "qs": [
     {
-     "q": "What does Mom want Greg to do?",
-     "type": "find",
+     "q": "Greg imagines his life is a reality TV show. What does this show?",
+     "type": "infer",
      "o": [
-      "Stop gaming and find his creative side",
-      "Play more sport",
-      "Get a job",
-      "Clean the house"
+      "He thinks the world revolves around him",
+      "He wants to be an actor",
+      "He's watching too much TV",
+      "He's scared"
      ],
      "a": 0,
-     "why": "She thinks games are turning his brain to mush."
+     "why": "Greg's self-centredness, played for laughs."
     },
     {
-     "q": "What instrument does Greg end up with?",
-     "type": "find",
+     "q": "Greg picks the French horn but can't play it. Why does he choose it?",
+     "type": "infer",
      "o": [
-      "A French horn",
-      "A flute",
-      "Drums",
-      "A guitar"
+      "He wants to get invited to a party for band kids",
+      "He loves music",
+      "Mom chose it",
+      "It was free"
      ],
      "a": 0,
-     "why": "He can't play it at all!"
+     "why": "Not for the music!"
     },
     {
-     "q": "Which holiday is coming up?",
-     "type": "find",
+     "q": "Mom wants Greg to find his 'creative side'. What does the book suggest about creativity?",
+     "type": "analyse",
      "o": [
-      "Halloween",
-      "Christmas",
-      "Easter",
-      "Valentine's Day"
+      "It can come from unexpected places, like a silly movie",
+      "Only artists are creative",
+      "Games are creative",
+      "Creativity is useless"
      ],
      "a": 0,
-     "why": "Greg wants to go to a Halloween party."
+     "why": "Gummy worms spark an idea!",
+     "y6": true
     }
    ]
   },
@@ -53,52 +54,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What gives Greg his movie idea?",
+     "q": "What gives Greg the movie idea?",
      "type": "find",
      "o": [
-      "A bag of gummy worms",
+      "Gummy worms",
       "A scary book",
       "A dream",
       "Rodrick's band"
      ],
      "a": 0,
-     "why": "He scares Rowley with a gummy worm."
-    },
-    {
-     "q": "What kind of movie do Greg and Rowley make?",
-     "type": "find",
-     "o": [
-      "A scary movie",
-      "A cartoon",
-      "A sports movie",
-      "A cooking show"
-     ],
-     "a": 0,
-     "why": "A horror film with an old video camera."
+     "why": "He scares Rowley with one."
     },
     {
      "q": "What does 'double down' mean?",
      "type": "word",
      "o": [
-      "Try even harder at a risky plan",
-      "Fall down twice",
+      "Commit even harder to a risky plan",
+      "Fall twice",
       "Eat two dinners",
       "Give up"
      ],
      "a": 0,
-     "why": "Greg keeps betting on his plan."
+     "why": "Greg keeps raising the stakes."
     },
     {
-     "q": "Why does Greg want to make the movie?",
-     "type": "infer",
+     "q": "Why might Kinney set this book around Halloween?",
+     "type": "purpose",
      "o": [
-      "To get Mom off his back and maybe get rich and famous",
-      "To win a school prize",
-      "For Rowley's birthday",
-      "Because Dad asked"
+      "It fits the horror movie and gives a spooky, fun backdrop",
+      "Because it's in winter",
+      "To teach history",
+      "No reason"
      ],
      "a": 0,
-     "why": "Classic Greg!"
+     "why": "Setting supports the plot.",
+     "y6": true
     }
    ]
   }
@@ -116,40 +106,16 @@
    "why": "Creative, horn, gummy worms, movie."
   },
   {
-   "q": "What does Greg pretend about his life at the start?",
-   "type": "find",
-   "o": [
-    "That it's a reality TV show",
-    "That he's a superhero",
-    "That he's a pirate",
-    "That he's a robot"
-   ],
-   "a": 0,
-   "why": "He thinks everyone's an actor!"
-  },
-  {
-   "q": "Which word describes Greg's plan?",
+   "q": "Which word best describes Greg's movie plan?",
    "type": "infer",
    "o": [
-    "Risky",
+    "Ambitious",
     "Sensible",
-    "Boring",
+    "Lazy",
     "Kind"
    ],
    "a": 0,
-   "why": "It could go very wrong."
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "Big dreams, as always."
   }
  ]
 }

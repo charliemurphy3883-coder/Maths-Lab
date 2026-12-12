@@ -11,52 +11,41 @@
    "upTo": "the part where Greg and Rowley start a lawn business",
    "qs": [
     {
-     "q": "How does Greg want to spend summer?",
-     "type": "find",
+     "q": "Greg wants to spend summer indoors with the curtains shut. What does this tell us?",
+     "type": "infer",
      "o": [
-      "Inside playing video games",
-      "At the beach",
-      "At camp",
-      "Playing sport"
+      "He likes comfort and video games more than outdoor activities",
+      "He's sick",
+      "He's scared of the sun",
+      "He's grounded"
      ],
      "a": 0,
      "why": "He's an 'indoor person'."
     },
     {
-     "q": "Where do Greg and Rowley spend early summer?",
-     "type": "find",
+     "q": "Greg complains about the country club service until he's not invited back. What does this show?",
+     "type": "analyse",
      "o": [
-      "Rowley's family's country club",
-      "The library",
-      "Gramma's",
-      "A water park"
+      "His attitude ruins a good thing",
+      "The club is terrible",
+      "Rowley is mean",
+      "Greg is shy"
      ],
      "a": 0,
-     "why": "They lounge at the club pool."
+     "why": "He doesn't appreciate what he has.",
+     "y6": true
     },
     {
-     "q": "How much do the smoothies cost?",
-     "type": "find",
-     "o": [
-      "$83",
-      "$5",
-      "$200",
-      "Nothing"
-     ],
-     "a": 0,
-     "why": "Greg thought they were free!"
-    },
-    {
-     "q": "Why do they start a lawn business?",
+     "q": "The boys rack up $83 of smoothies. Why does Greg think he shouldn't pay?",
      "type": "infer",
      "o": [
-      "To pay back the smoothie bill",
-      "To get famous",
-      "Because Dad asked",
-      "To buy a dog"
+      "He thought they were free",
+      "He's broke",
+      "Rowley ordered them",
+      "They were bad smoothies"
      ],
      "a": 0,
-     "why": "Mom and Mr Jefferson make them earn the money."
+     "why": "He didn't understand how the tab worked."
     }
    ]
   },
@@ -65,52 +54,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "How does the lawn business go?",
+     "q": "What business do Greg and Rowley start?",
      "type": "find",
      "o": [
-      "Badly, because neither has used a mower",
-      "They get rich",
-      "They win an award",
-      "It rains all summer"
+      "A lawn care service",
+      "A car wash",
+      "A dog-walking service",
+      "A lemonade stand"
      ],
      "a": 0,
-     "why": "V.I.P. Lawn Care Service is a disaster."
+     "why": "It goes badly."
     },
     {
-     "q": "Why does Dad get a dog?",
-     "type": "find",
+     "q": "Why does Dad suddenly buy a dog?",
+     "type": "infer",
      "o": [
-      "He's upset after learning what happened to his childhood dog",
-      "Greg begs him",
-      "Manny wins it",
-      "The neighbours give it away"
+      "He learns the truth about his childhood dog and is upset",
+      "Greg begged",
+      "Manny won one",
+      "A neighbour gave it away"
      ],
      "a": 0,
-     "why": "Grandpa admits the truth about Dad's old dog."
+     "why": "Grandpa's confession."
     },
     {
-     "q": "What is the dog called?",
-     "type": "find",
+     "q": "Sweetie loves Mom but annoys everyone else. How does this add to the story?",
+     "type": "analyse",
      "o": [
-      "Sweetie",
-      "Sweaty",
-      "Rex",
-      "Buddy"
+      "It adds comedy and more chaos to Greg's summer",
+      "It makes the story sad",
+      "It shows dogs are bad",
+      "It's not important"
      ],
      "a": 0,
-     "why": "Mom names him Sweetie. Rodrick thinks it's 'Sweaty'!"
+     "why": "A new source of trouble!"
     },
     {
-     "q": "What happens to Sweetie in the end?",
-     "type": "find",
+     "q": "By the end, Greg and Dad are getting on better. What helped?",
+     "type": "infer",
      "o": [
-      "He goes to live with Gramma",
-      "He runs away",
-      "He stays with Greg",
-      "He becomes a police dog"
+      "They share some small moments and understand each other a little more",
+      "Dad buys him a game",
+      "Greg wins an award",
+      "Sweetie"
      ],
      "a": 0,
-     "why": "Gramma takes him and spoils him."
+     "why": "Their relationship grows quietly.",
+     "y6": true
     }
    ]
   }
@@ -137,31 +127,7 @@
     "School days"
    ],
    "a": 0,
-   "why": "It's an old saying for long summer days."
-  },
-  {
-   "q": "How do Greg and Dad get along in this book?",
-   "type": "infer",
-   "o": [
-    "They clash but grow closer by the end",
-    "They're best friends all summer",
-    "They never speak",
-    "Dad moves out"
-   ],
-   "a": 0,
-   "why": "They share a few good moments."
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "And there's a dog too!"
   }
  ]
 }

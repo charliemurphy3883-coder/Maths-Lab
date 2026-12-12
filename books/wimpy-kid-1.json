@@ -11,52 +11,40 @@
    "upTo": "the part about the wrestling unit",
    "qs": [
     {
-     "q": "What is the Cheese Touch?",
-     "type": "find",
+     "q": "Greg insists this is a 'journal', not a diary. What does this tell us about him?",
+     "type": "structure",
      "o": [
-      "A curse you get if you touch an old mouldy slice of cheese at school",
-      "A cheesy snack",
-      "A game of tag with cheese",
-      "A cooking class"
+      "He worries a lot about how he looks to others",
+      "He hates writing",
+      "He's very honest",
+      "He wants to be a writer"
      ],
      "a": 0,
-     "why": "The cheese has sat on the basketball court for ages. Touch it and you're cursed!"
+     "why": "He's worried 'diary' sounds uncool."
     },
     {
-     "q": "Who is Greg's best friend?",
-     "type": "find",
-     "o": [
-      "Rowley",
-      "Fregley",
-      "Rodrick",
-      "Manny"
-     ],
-     "a": 0,
-     "why": "Rowley Jefferson is kind but a bit childish."
-    },
-    {
-     "q": "Who is Rodrick?",
-     "type": "find",
-     "o": [
-      "Greg's mean older brother",
-      "Greg's little brother",
-      "Greg's dad",
-      "A teacher"
-     ],
-     "a": 0,
-     "why": "Rodrick loves his band and teasing Greg. Manny is the little brother."
-    },
-    {
-     "q": "Why does Greg want to be popular?",
+     "q": "Greg describes middle school as full of kids who've grown and kids who haven't. How does he feel about it?",
      "type": "infer",
      "o": [
-      "Middle school is tough and he wants to fit in",
-      "His mum told him to",
-      "He won a prize",
-      "He's new to the country"
+      "Nervous and out of place",
+      "Excited and confident",
+      "Bored",
+      "Proud"
      ],
      "a": 0,
-     "why": "He's sure he's clever and deserves to be popular."
+     "why": "He feels small and unsure."
+    },
+    {
+     "q": "The Cheese Touch spreads like a curse. What does 'curse' suggest about how kids see it?",
+     "type": "word",
+     "o": [
+      "Something terrible that sticks to you",
+      "A funny joke",
+      "A school rule",
+      "A prize"
+     ],
+     "a": 0,
+     "why": "Getting it makes you an outcast."
     }
    ]
   },
@@ -65,40 +53,41 @@
    "upTo": "the part where Rowley's comic goes in the school paper",
    "qs": [
     {
-     "q": "Whose comic gets picked for the school newspaper?",
-     "type": "find",
-     "o": [
-      "Rowley's 'Zoo-Wee Mama!'",
-      "Greg's comic",
-      "Rodrick's comic",
-      "Fregley's comic"
-     ],
-     "a": 0,
-     "why": "Greg's 'Creighton the Cretin' isn't chosen. Rowley's is!"
-    },
-    {
-     "q": "How does Greg feel about Rowley's success?",
+     "q": "Greg lets Rowley take the blame for the worm incident on Safety Patrol. What does this reveal about Greg?",
      "type": "infer",
      "o": [
-      "Jealous",
-      "Proud",
-      "Bored",
-      "Scared"
+      "He puts himself first, even over his best friend",
+      "He's very loyal",
+      "He didn't know",
+      "He's brave"
      ],
      "a": 0,
-     "why": "Greg thinks HE should be the famous one."
+     "why": "Greg often looks after number one."
     },
     {
-     "q": "What does Greg do on Safety Patrol that gets Rowley in trouble?",
-     "type": "find",
+     "q": "Rowley's comic is picked and Greg's isn't, even though Greg thinks he's better. Why might Kinney include this?",
+     "type": "analyse",
      "o": [
-      "He scares kindergarten kids with a worm and lets Rowley take the blame",
-      "He loses a kid",
-      "He skips school",
-      "He breaks a window"
+      "It shows Greg's jealousy and that he isn't as clever as he thinks",
+      "To prove comics are bad",
+      "To show the teacher is unfair",
+      "To make Rowley seem mean"
      ],
      "a": 0,
-     "why": "Greg chases the little kids with a worm, and Rowley gets blamed."
+     "why": "The reader sees what Greg can't.",
+     "y6": true
+    },
+    {
+     "q": "Whose comic gets into the school newspaper?",
+     "type": "find",
+     "o": [
+      "Rowley's",
+      "Greg's",
+      "Rodrick's",
+      "Fregley's"
+     ],
+     "a": 0,
+     "why": "'Zoo-Wee Mama!'"
     }
    ],
    "predict": {
@@ -116,52 +105,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "How does Rowley suddenly get popular?",
-     "type": "find",
+     "q": "Rowley becomes popular after breaking his hand. How does Greg react?",
+     "type": "infer",
      "o": [
-      "He breaks his hand and everyone wants to help him",
-      "He wins a race",
-      "He gets a new bike",
-      "He gets in the newspaper"
+      "He's jealous and tries to copy him",
+      "He's happy for him",
+      "He ignores it",
+      "He tells a teacher"
      ],
      "a": 0,
-     "why": "Girls fuss over his cast."
+     "why": "Greg even fakes an injury!"
     },
     {
-     "q": "What do the teenagers make Rowley do?",
-     "type": "find",
+     "q": "Greg takes the Cheese Touch to save Rowley. Why is this surprising for Greg?",
+     "type": "analyse",
      "o": [
-      "Eat the Cheese",
-      "Climb a tree",
-      "Run home",
-      "Give them his bike"
+      "He usually acts selfishly, so this is a rare kind act",
+      "He loves cheese",
+      "He was forced to",
+      "He didn't know what it was"
      ],
      "a": 0,
-     "why": "They force him to eat the mouldy cheese."
+     "why": "A turning point for their friendship.",
+     "y6": true
     },
     {
-     "q": "How does Greg save Rowley?",
-     "type": "find",
-     "o": [
-      "He says HE threw the cheese away, so he gets the Cheese Touch",
-      "He calls a teacher",
-      "He fights the teens",
-      "He hides the cheese"
-     ],
-     "a": 0,
-     "why": "For once Greg does something brave and kind."
-    },
-    {
-     "q": "What does Greg do at the end shows about friendship?",
+     "q": "What is the message of the ending?",
      "type": "purpose",
      "o": [
-      "A good friend takes the blame for you sometimes",
-      "Friends don't matter",
-      "Never talk to teenagers",
-      "Cheese is dangerous"
+      "Real friendship sometimes means sacrificing for each other",
+      "Cheese is dangerous",
+      "Never trust teenagers",
+      "Being popular is everything"
      ],
      "a": 0,
-     "why": "He sacrifices his reputation to protect Rowley."
+     "why": "Greg chooses Rowley over his reputation."
     }
    ]
   }
@@ -173,46 +151,35 @@
    "items": [
     "Greg starts middle school",
     "Rowley's comic is picked",
-    "The teens make Rowley eat the cheese",
+    "The teens make Rowley eat cheese",
     "Greg gets the Cheese Touch"
    ],
    "why": "School, comic, cheese, Cheese Touch."
   },
   {
-   "q": "Who is telling the story?",
+   "q": "Because Greg tells the story, what should readers keep in mind?",
    "type": "structure",
    "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
+    "His version is one-sided and often makes himself look better",
+    "Everything he says is true",
+    "He knows everyone's thoughts",
+    "He's an adult looking back"
    ],
    "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "An unreliable narrator!",
+   "y6": true
   },
   {
-   "q": "Which word best describes Greg?",
+   "q": "Which word best describes Rowley?",
    "type": "infer",
    "o": [
-    "Selfish but funny",
-    "Kind and generous",
-    "Sporty",
-    "Shy and quiet"
+    "Innocent",
+    "Sneaky",
+    "Popular",
+    "Mean"
    ],
    "a": 0,
-   "why": "He usually thinks about himself first, but we still laugh with him."
-  },
-  {
-   "q": "Why do people love Rowley?",
-   "type": "infer",
-   "o": [
-    "He's sweet and doesn't care about being cool",
-    "He's very tough",
-    "He's the smartest",
-    "He's rich"
-   ],
-   "a": 0,
-   "why": "Rowley just enjoys life."
+   "why": "He's sweet and childlike."
   }
  ]
 }

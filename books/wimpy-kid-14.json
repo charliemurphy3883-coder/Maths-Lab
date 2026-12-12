@@ -11,94 +11,93 @@
    "upTo": "the part where the builders start",
    "qs": [
     {
-     "q": "What gives the Heffleys money?",
-     "type": "find",
+     "q": "Mom overrules everyone's ideas for the money. What does this show?",
+     "type": "infer",
      "o": [
-      "Great Aunt Reba leaves them some when she dies",
-      "They win a lottery",
-      "Dad gets a pay rise",
-      "Greg sells his toys"
+      "She has the final say in the family",
+      "She doesn't care about the family",
+      "She's very shy",
+      "Dad decides everything"
      ],
      "a": 0,
-     "why": "An inheritance!"
+     "why": "Mom's in charge!"
     },
     {
-     "q": "What does Mom decide to spend it on?",
-     "type": "find",
+     "q": "Greg's yard sale fails in the rain. How does this opening set up the rest of the book?",
+     "type": "analyse",
      "o": [
-      "A bigger kitchen",
-      "A pool",
-      "A holiday",
-      "A new car"
+      "It hints that plans in this book won't go well",
+      "It shows Greg is rich",
+      "It shows rain is good",
+      "It isn't connected"
      ],
      "a": 0,
-     "why": "She overrules everyone else's ideas."
+     "why": "Foreshadowing!",
+     "y6": true
     },
     {
-     "q": "What happens at Greg's yard sale?",
-     "type": "find",
+     "q": "What does 'inheritance' mean?",
+     "type": "word",
      "o": [
-      "It rains and nothing sells",
-      "He makes lots of money",
-      "Rowley sells everything",
-      "Nobody comes because it's dark"
+      "Money or things left to you when someone dies",
+      "A prize",
+      "A loan",
+      "Pocket money"
      ],
      "a": 0,
-     "why": "Not a great start!"
+     "why": "From Great Aunt Reba."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Do you think the renovations will go well?",
+    "o": [
+     "No, lots will go wrong",
+     "Yes, perfectly",
+     "They'll never start",
+     "They'll build a pool"
+    ]
+   }
   },
   {
    "label": "Part 2: Problems everywhere",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What problems turn up in the house?",
-     "type": "find",
+     "q": "Mould, rotten wood and critters keep appearing. What is the effect?",
+     "type": "infer",
      "o": [
-      "Rotten wood, mould and critters",
-      "Gold",
-      "Ghosts",
-      "A secret room"
+      "Each fix uncovers a bigger problem, raising the stakes",
+      "The house is fixed quickly",
+      "They find treasure",
+      "Nothing happens"
      ],
      "a": 0,
-     "why": "Every wall hides a new problem."
+     "why": "Comic escalation."
     },
     {
-     "q": "Why is the new extension knocked down?",
+     "q": "Why is the extension knocked down?",
      "type": "find",
      "o": [
       "It's too close to the neighbour's house",
       "It's ugly",
-      "It's too small",
-      "Greg broke it"
+      "Greg broke it",
+      "It's too small"
      ],
      "a": 0,
-     "why": "They didn't have the right permit."
+     "why": "Permits matter!"
     },
     {
-     "q": "What does the family think about doing?",
-     "type": "find",
+     "q": "The family considers moving but the next book starts in Gramma's basement. What does this suggest?",
+     "type": "analyse",
      "o": [
-      "Moving to a new neighbourhood",
-      "Living in a tent",
-      "Going overseas",
-      "Building a treehouse"
+      "Their troubles aren't over yet",
+      "They moved to a mansion",
+      "They're happy forever",
+      "They sold the house"
      ],
      "a": 0,
-     "why": "Will they stay or go?"
-    },
-    {
-     "q": "What's the next book about (where they end up living)?",
-     "type": "structure",
-     "o": [
-      "Living in Gramma's basement while the house gets fixed",
-      "A treehouse",
-      "A cruise ship",
-      "A castle"
-     ],
-     "a": 0,
-     "why": "The Deep End starts in Gramma's basement!"
+     "why": "A link to The Deep End.",
+     "y6": true
     }
    ]
   }
@@ -113,19 +112,7 @@
     "The builders find problems",
     "The extension is knocked down"
    ],
-   "why": "Money, kitchen, problems, knocked down."
-  },
-  {
-   "q": "What is a 'wrecking ball'?",
-   "type": "word",
-   "o": [
-    "A big ball used to knock buildings down",
-    "A bowling ball",
-    "A dance",
-    "A party"
-   ],
-   "a": 0,
-   "why": "A good name for this book!"
+   "why": "Money, kitchen, problems, demolition."
   },
   {
    "q": "What lesson does the family learn?",
@@ -138,18 +125,6 @@
    ],
    "a": 0,
    "why": "Nothing goes to plan."
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
   }
  ]
 }

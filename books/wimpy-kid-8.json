@@ -11,28 +11,29 @@
    "upTo": "the part where Greg finds the Magic 8 Ball",
    "qs": [
     {
-     "q": "Why is Greg lonely at the start?",
-     "type": "find",
+     "q": "Greg's mum says 'friends come and go but family is forever'. How does this connect to the story?",
+     "type": "infer",
      "o": [
-      "Rowley spends all his time with his girlfriend Abigail",
-      "Rowley moved",
-      "Greg is sick",
-      "He's grounded"
+      "Rowley has left Greg for a girlfriend, so Greg feels alone",
+      "Greg's family moves",
+      "Greg's cousins visit",
+      "Rowley moves to another school"
      ],
      "a": 0,
-     "why": "Rowley ditches Greg for Abigail."
+     "why": "The story tests that idea."
     },
     {
-     "q": "Who comes for Easter?",
-     "type": "find",
+     "q": "Greg lets a Magic 8 Ball make his decisions. What does this suggest about his state of mind?",
+     "type": "analyse",
      "o": [
-      "Mom's extended family",
-      "Uncle Gary",
-      "The Jeffersons",
-      "Nobody"
+      "He's lost and doesn't want responsibility for choices",
+      "He's very confident",
+      "He loves toys",
+      "He's good at decisions"
      ],
      "a": 0,
-     "why": "Mom's sisters and cousins visit."
+     "why": "Handing over control to chance.",
+     "y6": true
     },
     {
      "q": "Where does Greg find the Magic 8 Ball?",
@@ -44,19 +45,7 @@
       "In the garden"
      ],
      "a": 0,
-     "why": "He starts letting it make all his choices."
-    },
-    {
-     "q": "What is Meemaw's lost treasure?",
-     "type": "find",
-     "o": [
-      "A diamond ring hidden in an Easter egg",
-      "A gold watch",
-      "Money",
-      "A painting"
-     ],
-     "a": 0,
-     "why": "Old photos show she hid it in an egg."
+     "why": "A lucky find... or is it?"
     }
    ]
   },
@@ -65,52 +54,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What goes wrong with the 8 Ball at school?",
-     "type": "find",
+     "q": "What happens when Greg uses the 8 Ball on a test?",
+     "type": "infer",
      "o": [
-      "Greg drops and breaks it during a test and gets caught cheating",
-      "It gives perfect answers",
-      "A teacher takes it home",
-      "Rowley steals it"
+      "He drops it, it breaks, and he's caught cheating",
+      "He gets 100%",
+      "The teacher borrows it",
+      "It works perfectly"
      ],
      "a": 0,
-     "why": "Not so lucky after all!"
+     "why": "Not so lucky!"
     },
     {
-     "q": "What does Greg find when he goes back to look for the 8 Ball?",
-     "type": "find",
+     "q": "Greg finds Meemaw's lost ring while looking for the 8 Ball. Why is this ironic?",
+     "type": "infer",
      "o": [
-      "The Easter egg with Meemaw's ring",
-      "His lost phone",
-      "A dog",
-      "Rowley's comic"
+      "He finds treasure by accident when he stopped trusting luck",
+      "He was searching for the ring",
+      "The ring is fake",
+      "Rowley found it"
      ],
      "a": 0,
-     "why": "He finds the long-lost ring!"
+     "why": "An accidental win."
     },
     {
-     "q": "What happens with Rowley and Abigail?",
-     "type": "find",
+     "q": "Greg decides to be friends with Rowley again WITHOUT the 8 Ball. What has he learned?",
+     "type": "analyse",
      "o": [
-      "They break up",
-      "They get married",
-      "They move away",
-      "They start a band"
+      "To make his own decisions",
+      "To trust luck",
+      "Never to have friends",
+      "To listen to Rodrick"
      ],
      "a": 0,
-     "why": "Then Greg and Rowley become friends again."
-    },
-    {
-     "q": "What does Greg finally learn about making decisions?",
-     "type": "purpose",
-     "o": [
-      "You need to decide things yourself",
-      "Always trust the 8 Ball",
-      "Never decide anything",
-      "Let Mom decide"
-     ],
-     "a": 0,
-     "why": "He chooses to be friends with Rowley without the 8 Ball."
+     "why": "Growth for Greg!",
+     "y6": true
     }
    ]
   }
@@ -128,40 +106,16 @@
    "why": "Ditched, 8 Ball, broken, ring."
   },
   {
-   "q": "Why is the book called Hard Luck?",
-   "type": "infer",
+   "q": "What is the main message?",
+   "type": "purpose",
    "o": [
-    "Greg seems to have bad luck everywhere",
-    "He wins a lottery",
-    "It's about a horse",
-    "It's about cards"
+    "You can't hand your choices to luck",
+    "Easter is fun",
+    "Rings are valuable",
+    "Never date anyone"
    ],
    "a": 0,
-   "why": "Nothing goes right for him."
-  },
-  {
-   "q": "Who gets voted 'Cutest Couple' for the yearbook?",
-   "type": "find",
-   "o": [
-    "Rowley and Abigail",
-    "Greg and Holly",
-    "Rodrick and Heather",
-    "Manny and Gramma"
-   ],
-   "a": 0,
-   "why": "That's why Greg quits taking yearbook photos!"
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "Greg learns to choose."
   }
  ]
 }

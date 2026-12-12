@@ -11,40 +11,28 @@
    "upTo": "the part where Greg and Rowley build a snow fort",
    "qs": [
     {
-     "q": "What shuts the school?",
-     "type": "find",
+     "q": "Greg worries about climate change at the start. How does this link to the title?",
+     "type": "infer",
      "o": [
-      "Snow",
-      "A flood",
-      "A fire",
-      "Holidays"
+      "'Meltdown' can mean melting ice AND things going crazy",
+      "It's not linked",
+      "It's about chocolate",
+      "It's about a fridge"
      ],
      "a": 0,
-     "why": "Snow day!"
+     "why": "A clever double meaning."
     },
     {
-     "q": "Who are the Mingo Kids?",
-     "type": "find",
+     "q": "Greg and Rowley stumble into the Mingo Kids' camp. What does Kinney make the Mingo Kids seem like?",
+     "type": "infer",
      "o": [
-      "A wild group of kids who live in the woods",
-      "A band",
-      "Greg's cousins",
-      "The safety patrol"
+      "A wild, scary tribe",
+      "Friendly neighbours",
+      "School teachers",
+      "Rowley's cousins"
      ],
      "a": 0,
-     "why": "Greg and Rowley wander into their camp by mistake."
-    },
-    {
-     "q": "Who rescues Greg and Rowley in the woods?",
-     "type": "find",
-     "o": [
-      "Greg's dad",
-      "Rodrick",
-      "The police",
-      "Rowley's mum"
-     ],
-     "a": 0,
-     "why": "They get lost and Dad finds them."
+     "why": "They're legendary and frightening."
     }
    ]
   },
@@ -53,31 +41,7 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What starts the big snowball fight?",
-     "type": "find",
-     "o": [
-      "Greg and Rowley's snow fort",
-      "A fight at school",
-      "Rodrick throwing ice",
-      "A TV show"
-     ],
-     "a": 0,
-     "why": "Everyone wants a fort!"
-    },
-    {
-     "q": "Who fights against whom?",
-     "type": "find",
-     "o": [
-      "Upper Surrey Street vs Lower Surrey Street",
-      "Boys vs girls",
-      "Teachers vs kids",
-      "Greg vs Rowley"
-     ],
-     "a": 0,
-     "why": "Neighbour vs neighbour!"
-    },
-    {
-     "q": "What finally ends the fight?",
+     "q": "What ends the snowball war?",
      "type": "find",
      "o": [
       "A snowplough drives through",
@@ -89,16 +53,42 @@
      "why": "Everyone agrees to stop."
     },
     {
-     "q": "Why does the author call this a 'war book'?",
-     "type": "infer",
+     "q": "Kinney called this a 'war book'. Which detail best supports that?",
+     "type": "analyse",
      "o": [
-      "It has battles, forts, spies and alliances",
-      "It's about real war",
-      "It's about soldiers",
-      "It's about history"
+      "Forts, alliances, spies and betrayals between streets",
+      "Kids throw snowballs",
+      "It's cold",
+      "There's a snow day"
      ],
      "a": 0,
-     "why": "It's a snowball war!"
+     "why": "It's written like a battle story.",
+     "y6": true
+    },
+    {
+     "q": "Upper and Lower Surrey Street team up and then fall apart. What does this show?",
+     "type": "infer",
+     "o": [
+      "Alliances can break easily when people want different things",
+      "Snow is slippery",
+      "Kids never fight",
+      "Greg is a great general"
+     ],
+     "a": 0,
+     "why": "Like a real war."
+    },
+    {
+     "q": "What might the snowplough ending be saying?",
+     "type": "purpose",
+     "o": [
+      "Sometimes fights seem pointless once something bigger comes along",
+      "Snowploughs are dangerous",
+      "Rowley won",
+      "Winter is over"
+     ],
+     "a": 0,
+     "why": "Everyone forgets what they were fighting about.",
+     "y6": true
     }
    ]
   }
@@ -116,40 +106,16 @@
    "why": "Snow, Mingo Kids, fort, snowplough."
   },
   {
-   "q": "What does 'meltdown' mean here?",
-   "type": "word",
-   "o": [
-    "Everything going crazy",
-    "Snow melting only",
-    "A broken freezer",
-    "A party"
-   ],
-   "a": 0,
-   "why": "The street goes wild."
-  },
-  {
    "q": "How does Greg feel at the end?",
    "type": "infer",
    "o": [
-    "Glad he survived",
+    "Relieved to have survived",
     "Sad it's over",
     "Angry at Rowley",
     "Bored"
    ],
    "a": 0,
    "why": "Phew!"
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
   }
  ]
 }

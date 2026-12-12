@@ -11,16 +11,16 @@
    "upTo": "the part about the electronics-free weekend",
    "qs": [
     {
-     "q": "Who moves in with the Heffleys?",
-     "type": "find",
+     "q": "Greg's parents say life was better in the 'old days'. How does Greg feel?",
+     "type": "infer",
      "o": [
-      "Grandpa",
-      "Uncle Gary",
-      "Gramma",
-      "Rowley"
+      "He doubts it",
+      "He agrees",
+      "He's never heard of the old days",
+      "He's excited"
      ],
      "a": 0,
-     "why": "His retirement home rent went up."
+     "why": "He loves modern comforts."
     },
     {
      "q": "Whose room does Grandpa take?",
@@ -32,31 +32,20 @@
       "Mom's"
      ],
      "a": 0,
-     "why": "Greg has to share with Manny!"
+     "why": "Greg shares with Manny."
     },
     {
-     "q": "What does Mom want the town to do?",
-     "type": "find",
+     "q": "Mom wants the whole town to switch off devices. What is Kinney exploring?",
+     "type": "analyse",
      "o": [
-      "Switch off electronics for a weekend",
-      "Paint the school",
-      "Plant trees",
-      "Have a party"
+      "Whether technology makes life better or worse",
+      "How to fix computers",
+      "How towns are run",
+      "Why Grandpa is old"
      ],
      "a": 0,
-     "why": "She thinks life was better in the old days."
-    },
-    {
-     "q": "What is Hardscrabble Farms?",
-     "type": "find",
-     "o": [
-      "A tough, old-fashioned school camp",
-      "A theme park",
-      "A pet shop",
-      "A restaurant"
-     ],
-     "a": 0,
-     "why": "Greg doesn't want to go!"
+     "why": "'Old school' vs new.",
+     "y6": true
     }
    ]
   },
@@ -65,52 +54,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Why does Greg decide to go on the trip after all?",
-     "type": "find",
+     "q": "Why does Greg change his mind and go on the trip?",
+     "type": "infer",
      "o": [
       "He wrecked the car and wants to avoid Dad",
+      "He loves camping",
       "His friends beg him",
-      "He wins a prize",
-      "Mom forces him"
+      "He wins a prize"
      ],
      "a": 0,
-     "why": "He'd rather be away when Dad finds out."
+     "why": "Escape!"
     },
     {
-     "q": "What helps Greg survive camp?",
-     "type": "find",
+     "q": "Grandpa's old survival book helps Greg start a fire. What is ironic?",
+     "type": "infer",
      "o": [
-      "Grandpa's old survival book",
-      "Rowley's tablet",
-      "A map",
-      "A guide dog"
+      "The 'old school' way Greg mocked turns out useful",
+      "Greg never needed fire",
+      "Grandpa was there",
+      "The book was new"
      ],
      "a": 0,
-     "why": "He even starts a fire with it."
+     "why": "Old ways have value."
     },
     {
-     "q": "Who does Greg find at camp?",
-     "type": "find",
+     "q": "Greg finds his dad at camp, and Dad once went there too. How does this change Greg's view?",
+     "type": "analyse",
      "o": [
-      "His dad, who's there as a helper",
-      "Rodrick",
-      "Grandpa",
-      "Gramma"
+      "He sees his dad was once a kid like him",
+      "He's angry",
+      "Nothing changes",
+      "He thinks Dad followed him"
      ],
      "a": 0,
-     "why": "Dad went to Hardscrabble when he was a kid too!"
-    },
-    {
-     "q": "What is the book's theme?",
-     "type": "purpose",
-     "o": [
-      "Old ways vs new ways",
-      "Sport",
-      "Space travel",
-      "Pets"
-     ],
-     "a": 0,
-     "why": "Old-fashioned life vs screens."
+     "why": "A moment of connection.",
+     "y6": true
     }
    ]
   }
@@ -121,47 +99,23 @@
    "type": "order",
    "items": [
     "Grandpa moves in",
-    "Mom plans no-electronics weekend",
+    "Mom plans a no-electronics weekend",
     "Greg crashes the car",
     "Greg goes to Hardscrabble Farms"
    ],
    "why": "Grandpa, unplugged, car, camp."
   },
   {
-   "q": "What does 'old school' mean?",
+   "q": "What does 'old school' mean in the title?",
    "type": "word",
    "o": [
-    "Old-fashioned",
-    "A school that's old",
+    "Old-fashioned ways of doing things",
+    "A school building that's old",
     "Grandpa's school only",
     "Very cool"
    ],
    "a": 0,
-   "why": "The old way of doing things."
-  },
-  {
-   "q": "How does Greg feel about having no screens?",
-   "type": "infer",
-   "o": [
-    "Grumpy",
-    "Thrilled",
-    "Calm",
-    "Proud"
-   ],
-   "a": 0,
-   "why": "He loves video games!"
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "The book's big theme."
   }
  ]
 }

@@ -11,52 +11,41 @@
    "upTo": "the part about the tryouts",
    "qs": [
     {
-     "q": "Which sport is Delly mad about?",
-     "type": "find",
-     "o": [
-      "Basketball",
-      "Cricket",
-      "Swimming",
-      "Golf"
-     ],
-     "a": 0,
-     "why": "He plays footy and tennis too, but loves basketball most."
-    },
-    {
-     "q": "What is Delly trying out for?",
-     "type": "find",
-     "o": [
-      "A new local basketball team",
-      "The Olympics",
-      "A footy team",
-      "A school play"
-     ],
-     "a": 0,
-     "why": "He and his mates want to make the cut."
-    },
-    {
-     "q": "What problem does Delly have?",
+     "q": "Delly plays footy, tennis and basketball. What problem does this create before tryouts?",
      "type": "infer",
      "o": [
-      "He's busy with footy, tennis and school, so it's hard to find practice time",
-      "He has no friends",
-      "He hates sport",
-      "He has no shoes"
+      "He struggles to find time to practise basketball",
+      "He's bored",
+      "He's too tired to play",
+      "He forgets the date"
      ],
      "a": 0,
-     "why": "He has to juggle a lot!"
+     "why": "Busy schedule!"
     },
     {
-     "q": "Who wrote this book?",
-     "type": "find",
+     "q": "The author is a real NBA champion writing about his own childhood. How does this affect the book?",
+     "type": "analyse",
      "o": [
-      "Matthew Dellavedova, a real NBA champion from Australia",
-      "Andy Griffiths",
-      "Roald Dahl",
-      "Jeff Kinney"
+      "It makes the story feel authentic and inspiring",
+      "It makes it a biography only",
+      "It makes it less believable",
+      "It has no effect"
      ],
      "a": 0,
-     "why": "It's based on his own childhood in Maryborough, Victoria."
+     "why": "Real experience behind the fiction.",
+     "y6": true
+    },
+    {
+     "q": "Delly is 'determined'. Which action would best show this?",
+     "type": "word",
+     "o": [
+      "Practising every spare moment even when it's hard",
+      "Skipping training",
+      "Complaining",
+      "Giving up"
+     ],
+     "a": 0,
+     "why": "Determination = not giving up."
     }
    ]
   },
@@ -65,40 +54,29 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "How does Delly help his friend Mick?",
-     "type": "find",
+     "q": "Mick nearly gives up. How does Delly respond?",
+     "type": "infer",
      "o": [
-      "He comes up with creative ways to help him learn skills",
-      "He plays for him",
-      "He gives up",
+      "He finds creative ways to help Mick learn",
+      "He tells Mick to quit",
+      "He ignores Mick",
       "He tells the coach"
      ],
      "a": 0,
-     "why": "Mick nearly gives up, but Delly helps."
+     "why": "A true teammate."
     },
     {
-     "q": "Which word best describes Delly?",
-     "type": "infer",
+     "q": "Why might helping Mick matter more than Delly's own success?",
+     "type": "analyse",
      "o": [
-      "Determined",
-      "Lazy",
-      "Mean",
-      "Scared"
+      "It shows the kind of teammate and person Delly is",
+      "It doesn't matter",
+      "It gets Delly picked",
+      "Mick is the coach's son"
      ],
      "a": 0,
-     "why": "He's 'as daring as he is determined'."
-    },
-    {
-     "q": "What does the book teach about being a good teammate?",
-     "type": "purpose",
-     "o": [
-      "Help your mates improve",
-      "Only care about yourself",
-      "Never pass",
-      "Quit if it's hard"
-     ],
-     "a": 0,
-     "why": "Good teammates lift each other up."
+     "why": "Character matters.",
+     "y6": true
     }
    ]
   }
@@ -113,31 +91,19 @@
     "Mick wants to give up",
     "Delly helps Mick learn"
    ],
-   "why": "Announced, juggling, Mick struggles, Delly helps."
+   "why": "Announced, juggling, struggling, helping."
   },
   {
-   "q": "Why is this story extra special?",
-   "type": "infer",
+   "q": "What message does the author want kids to take away?",
+   "type": "purpose",
    "o": [
-    "It's based on a real Aussie NBA champion's childhood",
-    "It's about aliens",
-    "It has no pictures",
-    "It's set in space"
+    "Work hard and lift your mates up",
+    "Only the best should play",
+    "Sport is about winning only",
+    "Never try out"
    ],
    "a": 0,
-   "why": "Delly played for the Cavaliers and Australia!"
-  },
-  {
-   "q": "What does 'make the cut' mean?",
-   "type": "word",
-   "o": [
-    "Get picked for the team",
-    "Get a haircut",
-    "Cut paper",
-    "Lose a game"
-   ],
-   "a": 0,
-   "why": "Not everyone gets chosen at tryouts."
+   "why": "Effort and teamwork."
   }
  ]
 }

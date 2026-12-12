@@ -11,52 +11,41 @@
    "upTo": "the end of story 5",
    "qs": [
     {
-     "q": "How is this book put together?",
+     "q": "Each story has a countdown in the margin. What is its effect on the reader?",
      "type": "structure",
      "o": [
-      "Ten short stories, each with a 40-minute countdown",
-      "One long story",
-      "A diary",
-      "A poem book"
+      "It builds suspense and makes you read faster",
+      "It teaches maths",
+      "It's just decoration",
+      "It slows you down"
      ],
      "a": 0,
-     "why": "A clock counts down in the margins!"
+     "why": "Can you beat the clock?"
     },
     {
-     "q": "How long does each danger last in the story?",
-     "type": "find",
+     "q": "In 'Enclosure', Brad falls into the lion enclosure. Why does this create instant tension?",
+     "type": "infer",
      "o": [
-      "40 minutes",
-      "4 hours",
-      "1 minute",
-      "A whole day"
+      "The danger is obvious and deadly from the first moment",
+      "Lions are friendly",
+      "He's a zookeeper",
+      "It's a dream"
      ],
      "a": 0,
-     "why": "The heroes have 40 minutes to escape."
+     "why": "Hungry lions!"
     },
     {
-     "q": "Which story is set where a character is in trouble in the ice?",
-     "type": "find",
+     "q": "The heroes are teenagers, and adults often don't help. Why might the author do this?",
+     "type": "analyse",
      "o": [
-      "Glacier",
-      "Mosquito",
-      "Crusher",
-      "The Island"
+      "To show young people can be brave and clever on their own",
+      "Adults are always bad",
+      "To make it unrealistic",
+      "To make it funny"
      ],
      "a": 0,
-     "why": "Glacier is the first story."
-    },
-    {
-     "q": "In one story Brad falls somewhere dangerous. Where?",
-     "type": "find",
-     "o": [
-      "Into a lion enclosure",
-      "Into a volcano",
-      "Off a ship",
-      "Into a river"
-     ],
-     "a": 0,
-     "why": "And the big cats are hungry!"
+     "why": "Kids save the day.",
+     "y6": true
     }
    ]
   },
@@ -65,92 +54,69 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What hunts Tak's class on an excursion?",
-     "type": "find",
+     "q": "Charith takes the wheel of an out-of-control bus. Which quality does this show most?",
+     "type": "infer",
      "o": [
-      "An experimental military robot",
-      "A lion",
-      "A shark",
-      "A ghost"
+      "Courage under pressure",
+      "Selfishness",
+      "Laziness",
+      "Fear only"
      ],
      "a": 0,
-     "why": "They're visiting an army base."
+     "why": "He acts when others freeze."
     },
     {
-     "q": "What does Charith have to do?",
-     "type": "find",
+     "q": "Tak's class is hunted by a military robot on an excursion. What fear does this story play on?",
+     "type": "infer",
      "o": [
-      "Steer an out-of-control bus after an explosion",
-      "Fly a plane",
-      "Swim to shore",
-      "Climb a mountain"
+      "Technology turning against people",
+      "Fear of dogs",
+      "Fear of water",
+      "Fear of heights"
      ],
      "a": 0,
-     "why": "Brave thinking under pressure!"
+     "why": "'Kill All Humans'!"
     },
     {
-     "q": "Who are the heroes in these stories?",
-     "type": "find",
-     "o": [
-      "Brave kids and teenagers",
-      "Grown-up soldiers",
-      "Superheroes",
-      "Animals"
-     ],
-     "a": 0,
-     "why": "Kids save the day."
-    },
-    {
-     "q": "Why does the author include a countdown?",
+     "q": "Not every story ends happily. Why might the author make this choice?",
      "type": "purpose",
      "o": [
-      "To build suspense and make you read faster",
-      "To teach maths",
-      "To time your homework",
-      "For decoration"
+      "It keeps readers guessing and makes the danger feel real",
+      "He forgot the endings",
+      "To make readers sad only",
+      "It's a mistake"
      ],
      "a": 0,
-     "why": "Can you beat the clock?"
+     "why": "Unpredictable endings raise the stakes.",
+     "y6": true
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "Which word best describes these stories?",
-   "type": "infer",
+   "q": "What do the ten stories have in common?",
+   "type": "analyse",
    "o": [
-    "Suspenseful",
-    "Calm",
-    "Sleepy",
-    "Silly"
+    "Ordinary kids facing deadly danger against the clock",
+    "They all happen at school",
+    "They're all about animals",
+    "They all end happily"
    ],
    "a": 0,
-   "why": "They're full of tension."
+   "why": "Same pattern, different danger."
   },
   {
-   "q": "Do all the stories end happily?",
-   "type": "infer",
+   "q": "The stories are 'pulse-pounding'. What does that mean?",
+   "type": "word",
    "o": [
-    "No, not always",
-    "Yes, always",
-    "None end happily",
-    "There are no endings"
+    "So exciting your heart beats fast",
+    "Very slow",
+    "About doctors",
+    "Musical"
    ],
    "a": 0,
-   "why": "Some endings are surprising."
-  },
-  {
-   "q": "Who wrote this book?",
-   "type": "find",
-   "o": [
-    "Jack Heath, an Australian author",
-    "Roald Dahl",
-    "Jeff Kinney",
-    "Andy Griffiths"
-   ],
-   "a": 0,
-   "why": "He lives in Australia."
+   "why": "Edge-of-your-seat!"
   }
  ]
 }

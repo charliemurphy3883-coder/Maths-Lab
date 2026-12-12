@@ -11,52 +11,41 @@
    "upTo": "the part where Ronaldo leaves home for Lisbon",
    "qs": [
     {
-     "q": "Where was Cristiano Ronaldo born?",
-     "type": "find",
-     "o": [
-      "Madeira, an island of Portugal",
-      "Lisbon",
-      "Madrid",
-      "Brazil"
-     ],
-     "a": 0,
-     "why": "He grew up in Funchal on Madeira."
-    },
-    {
-     "q": "Which big club did Ronaldo join as a young boy, far from home?",
-     "type": "find",
-     "o": [
-      "Sporting Lisbon",
-      "Real Madrid",
-      "Barcelona",
-      "Manchester United"
-     ],
-     "a": 0,
-     "why": "He moved to Lisbon at about 12."
-    },
-    {
-     "q": "What health problem did teenage Ronaldo have?",
-     "type": "find",
-     "o": [
-      "A racing heart that needed surgery",
-      "A broken leg",
-      "Bad eyesight",
-      "Asthma"
-     ],
-     "a": 0,
-     "why": "He had an operation and was soon back playing."
-    },
-    {
-     "q": "Why was leaving home hard?",
+     "q": "Ronaldo moved to Lisbon alone at about 12. How might this have shaped him?",
      "type": "infer",
      "o": [
-      "He was very young and missed his family",
-      "He didn't like football",
-      "He was sick",
-      "He was famous"
+      "It made him independent and determined",
+      "It made him lazy",
+      "It made him want to quit",
+      "It made no difference"
      ],
      "a": 0,
-     "why": "He sometimes cried from homesickness."
+     "why": "He had to grow up fast."
+    },
+    {
+     "q": "Ronaldo was 'homesick'. What does that mean?",
+     "type": "word",
+     "o": [
+      "Sad because he missed home",
+      "Sick from food at home",
+      "Sick of home",
+      "Wanting to buy a home"
+     ],
+     "a": 0,
+     "why": "He sometimes cried for his family."
+    },
+    {
+     "q": "Ronaldo had heart surgery as a teen and returned quickly. What does this suggest about his character?",
+     "type": "analyse",
+     "o": [
+      "He wouldn't let setbacks stop him",
+      "He was lucky only",
+      "He didn't care about health",
+      "He stopped playing for years"
+     ],
+     "a": 0,
+     "why": "Resilience.",
+     "y6": true
     }
    ]
   },
@@ -74,43 +63,32 @@
       "Arsenal"
      ],
      "a": 0,
-     "why": "He was a teenager and wore the number 7."
+     "why": "As a teenager."
     },
     {
-     "q": "Which Spanish club did he join in 2009?",
-     "type": "find",
-     "o": [
-      "Real Madrid",
-      "Barcelona",
-      "Atlético Madrid",
-      "Valencia"
-     ],
-     "a": 0,
-     "why": "He became Real Madrid's all-time top scorer."
-    },
-    {
-     "q": "What did Ronaldo win with Portugal in 2016?",
-     "type": "find",
-     "o": [
-      "The European Championship (Euro 2016)",
-      "The World Cup",
-      "The Olympics",
-      "Nothing"
-     ],
-     "a": 0,
-     "why": "Portugal's first major trophy."
-    },
-    {
-     "q": "What is Ronaldo famous for besides skill?",
+     "q": "Ronaldo is famous for extreme training. Which conclusion is best supported?",
      "type": "infer",
      "o": [
-      "Very hard work and fitness",
-      "Being lazy",
-      "Being shy",
-      "Hating training"
+      "His success comes from hard work as well as talent",
+      "He was born perfect",
+      "Training doesn't matter",
+      "He's lucky"
      ],
      "a": 0,
-     "why": "He trains harder than almost anyone."
+     "why": "Effort is a big part of his story."
+    },
+    {
+     "q": "Some fans compare Ronaldo and Messi. Which is a FAIR statement?",
+     "type": "analyse",
+     "o": [
+      "Both are great, with different strengths and stories",
+      "Ronaldo is better, end of story",
+      "Messi is better, end of story",
+      "They're the same player"
+     ],
+     "a": 0,
+     "why": "A fair answer recognises opinions differ.",
+     "y6": true
     }
    ]
   }
@@ -123,45 +101,21 @@
     "Born in Madeira",
     "Moves to Sporting Lisbon",
     "Joins Manchester United",
-    "Wins Euro 2016"
+    "Wins Euro 2016 with Portugal"
    ],
    "why": "Madeira, Lisbon, Manchester, Euro."
   },
   {
-   "q": "What is Ronaldo's famous nickname?",
-   "type": "find",
+   "q": "Why might the author start with Ronaldo's poor, tough childhood?",
+   "type": "purpose",
    "o": [
-    "CR7",
-    "La Pulga",
-    "King James",
-    "The Flea"
+    "To make his later success more inspiring",
+    "To make readers sad",
+    "To teach geography",
+    "It's not important"
    ],
    "a": 0,
-   "why": "His initials and shirt number."
-  },
-  {
-   "q": "What kind of book is this?",
-   "type": "structure",
-   "o": [
-    "A biography of a real person",
-    "A made-up story",
-    "A poem",
-    "A rule book"
-   ],
-   "a": 0,
-   "why": "It tells his true life story."
-  },
-  {
-   "q": "Which word best describes Ronaldo?",
-   "type": "infer",
-   "o": [
-    "Determined",
-    "Lazy",
-    "Unlucky",
-    "Quiet"
-   ],
-   "a": 0,
-   "why": "He never stops chasing goals."
+   "why": "Rags to riches."
   }
  ]
 }

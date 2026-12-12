@@ -11,82 +11,93 @@
    "upTo": "the part where they arrive at the resort",
    "qs": [
     {
-     "q": "Where do the Heffleys go?",
-     "type": "find",
+     "q": "Mom and Dad pick the resort where they had their honeymoon. Why?",
+     "type": "infer",
      "o": [
-      "Isla de Corales, a tropical resort",
-      "The North Pole",
-      "Gramma's house",
-      "A ski resort"
+      "They want to recapture happy memories",
+      "It's the cheapest",
+      "Greg chose it",
+      "It's close to home"
      ],
      "a": 0,
-     "why": "It's where Mom and Dad had their honeymoon."
+     "why": "Nostalgia!"
     },
     {
-     "q": "What do they skip to go on the trip?",
-     "type": "find",
+     "q": "The resort has changed and the fun stuff is now adults-only. What does this suggest about the theme?",
+     "type": "analyse",
      "o": [
-      "Christmas at home",
-      "School",
-      "A wedding",
-      "A birthday"
+      "Things are never quite like you remember",
+      "Resorts are bad",
+      "Kids shouldn't travel",
+      "Adults are selfish"
      ],
      "a": 0,
-     "why": "They go instead of a normal Christmas."
+     "why": "Expectation vs reality.",
+     "y6": true
     },
     {
-     "q": "What surprise is waiting at the resort?",
-     "type": "find",
+     "q": "What does 'getaway' mean in the title?",
+     "type": "word",
      "o": [
-      "Lots of the fun stuff is now adults-only",
-      "It's closed",
-      "It's snowing",
-      "It's free"
+      "Both a holiday escape and an escape on the run",
+      "A car",
+      "A game",
+      "A bridge"
      ],
      "a": 0,
-     "why": "It changed since the honeymoon."
+     "why": "A double meaning!"
     }
-   ]
+   ],
+   "predict": {
+    "q": "What might go wrong at the resort?",
+    "o": [
+     "Lots of small disasters",
+     "Nothing",
+     "They win a prize",
+     "They stay forever"
+    ]
+   }
   },
   {
    "label": "Part 2: Paradise problems",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which of these troubles happen on the trip?",
-     "type": "find",
+     "q": "Sun poisoning, stomach troubles and creepy critters strike. How does Greg feel about paradise?",
+     "type": "infer",
      "o": [
-      "Sunburn, tummy trouble and creepy critters",
-      "Snowstorms",
-      "Shark attacks",
-      "A volcano"
+      "Disappointed",
+      "Delighted",
+      "Bored",
+      "Calm"
      ],
      "a": 0,
-     "why": "Paradise isn't so perfect!"
+     "why": "Not what he hoped!"
     },
     {
-     "q": "How do the Heffleys get out at the end?",
+     "q": "How do they get out at the end?",
      "type": "find",
      "o": [
-      "They escape when a wall falls and a crowd rushes in",
+      "A wall falls and a crowd rushes in, letting them escape",
       "A helicopter rescues them",
       "They swim home",
-      "They're thrown out politely"
+      "They're politely asked to leave"
      ],
      "a": 0,
-     "why": "A wild escape!"
+     "why": "A wild escape."
     },
     {
-     "q": "What does Greg find on the resort website after?",
-     "type": "find",
+     "q": "The family is banned from the resort. How should readers feel about this ending?",
+     "type": "analyse",
      "o": [
-      "The resort wants to know who his family is",
-      "A discount",
-      "A thank-you note",
-      "Photos of himself"
+      "Amused, because it's a fittingly chaotic finish",
+      "Sad",
+      "Angry at the resort",
+      "Confused"
      ],
      "a": 0,
-     "why": "They're definitely not going back!"
+     "why": "Classic Heffley disaster.",
+     "y6": true
     }
    ]
   }
@@ -104,40 +115,16 @@
    "why": "Ad, skip, trouble, escape."
   },
   {
-   "q": "What is a 'getaway'?",
-   "type": "word",
+   "q": "What is the book mainly poking fun at?",
+   "type": "purpose",
    "o": [
-    "A holiday to escape normal life",
-    "A car chase",
-    "A prison break only",
-    "A game"
+    "The idea of a perfect holiday",
+    "Christmas",
+    "Airlines only",
+    "Spiders"
    ],
    "a": 0,
-   "why": "It can mean both a holiday and an escape!"
-  },
-  {
-   "q": "Which word best describes the holiday?",
-   "type": "infer",
-   "o": [
-    "Disastrous",
-    "Peaceful",
-    "Boring",
-    "Fancy"
-   ],
-   "a": 0,
-   "why": "Everything goes wrong."
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "Holidays rarely go to plan."
   }
  ]
 }

@@ -11,54 +11,52 @@
    "upTo": "the part where they win the pig",
    "qs": [
     {
-     "q": "What kind of holiday is this?",
-     "type": "find",
+     "q": "Mom wants an 'authentic' family trip without screens. How does Greg feel?",
+     "type": "infer",
      "o": [
-      "A family road trip",
-      "A cruise",
-      "A plane trip to Spain",
-      "A camping trip in the snow"
+      "Unenthusiastic",
+      "Thrilled",
+      "Scared",
+      "Proud"
      ],
      "a": 0,
-     "why": "They're stuck in the car together."
+     "why": "Greg wants his games!"
     },
     {
-     "q": "What does Manny win at the fair?",
-     "type": "find",
+     "q": "Dad can't drive over bridges across water. What does this reveal?",
+     "type": "infer",
      "o": [
-      "A piglet",
-      "A goldfish",
-      "A teddy",
-      "A bike"
+      "Even Dad has fears and quirks",
+      "Dad is a bad driver",
+      "The car is broken",
+      "Rodrick is a better driver"
      ],
      "a": 0,
-     "why": "The pig causes lots of trouble!"
+     "why": "Adults have weaknesses too."
     },
     {
-     "q": "Who are the Beardos?",
-     "type": "find",
+     "q": "The Beardo family keeps turning up. How does this affect the story?",
+     "type": "analyse",
      "o": [
-      "A family Greg annoys who keep turning up",
-      "Greg's cousins",
-      "Rodrick's band",
-      "The hotel owners"
+      "It builds a running joke and constant tension",
+      "It slows the story down",
+      "It makes it sad",
+      "It has no effect"
      ],
      "a": 0,
-     "why": "Mr Beardo is not happy with Greg."
-    },
-    {
-     "q": "Why does Rodrick drive over the bridge?",
-     "type": "find",
-     "o": [
-      "Dad can't drive over bridges across water",
-      "Rodrick asks to",
-      "Mom is tired",
-      "Dad is asleep"
-     ],
-     "a": 0,
-     "why": "Then Rodrick bumps another car!"
+     "why": "A repeated threat adds comedy.",
+     "y6": true
     }
-   ]
+   ],
+   "predict": {
+    "q": "What do you think will happen with the pig?",
+    "o": [
+     "It will cause chaos",
+     "It will win a prize",
+     "It will run home",
+     "Nothing"
+    ]
+   }
   },
   {
    "label": "Part 2: Disasters",
@@ -74,43 +72,32 @@
       "A cinema"
      ],
      "a": 0,
-     "why": "They spend hours at a water park."
+     "why": "And Greg loses the locker number!"
     },
     {
-     "q": "What goes wrong with the locker?",
-     "type": "find",
+     "q": "Greg reads the locker number as 929 instead of 292. What does this mistake cause?",
+     "type": "infer",
      "o": [
-      "Greg mixes up the number, 292 not 929",
-      "It's empty",
-      "Someone steals it",
-      "It's locked forever"
+      "They can't get their wallets and phones",
+      "They win a prize",
+      "They find a new locker",
+      "Nothing"
      ],
      "a": 0,
-     "why": "Greg read the key upside down!"
+     "why": "One small mistake, big trouble."
     },
     {
-     "q": "Which of these causes problems on the trip?",
-     "type": "find",
-     "o": [
-      "Crazed seagulls",
-      "Penguins",
-      "A shark",
-      "A volcano"
-     ],
-     "a": 0,
-     "why": "Seagulls attack the car!"
-    },
-    {
-     "q": "What does the book show about family trips?",
+     "q": "Why does Kinney pile up disaster after disaster?",
      "type": "purpose",
      "o": [
-      "Even when everything goes wrong, you make memories",
-      "They're always perfect",
-      "Never take a pig",
-      "Planes are better"
+      "To make it funny and show how one problem leads to another",
+      "To scare readers off holidays",
+      "To make it sad",
+      "Because he ran out of ideas"
      ],
      "a": 0,
-     "why": "It's a disaster, but it's an adventure."
+     "why": "Comic escalation.",
+     "y6": true
     }
    ]
   }
@@ -122,46 +109,22 @@
    "items": [
     "The family sets off",
     "Manny wins a pig",
-    "The van has a crash",
+    "The van has a fender-bender",
     "They lose their stuff at the water park"
    ],
    "why": "Setting off, pig, crash, water park."
   },
   {
-   "q": "Who wanted this 'authentic' road trip?",
-   "type": "find",
+   "q": "Despite the chaos, what does the family share at the end?",
+   "type": "analyse",
    "o": [
-    "Mom",
-    "Greg",
-    "Rodrick",
-    "Dad"
+    "A memorable adventure together",
+    "A new car",
+    "A new house",
+    "A big argument"
    ],
    "a": 0,
-   "why": "Mom wanted family time without screens."
-  },
-  {
-   "q": "Which word describes the trip?",
-   "type": "infer",
-   "o": [
-    "Chaotic",
-    "Relaxing",
-    "Fancy",
-    "Quiet"
-   ],
-   "a": 0,
-   "why": "It's chaos!"
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "Even bad trips make stories."
   }
  ]
 }

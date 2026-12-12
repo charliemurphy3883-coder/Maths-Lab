@@ -11,52 +11,41 @@
    "upTo": "the part where Steph goes to college",
    "qs": [
     {
-     "q": "Who is Steph Curry's dad?",
-     "type": "find",
+     "q": "Big colleges ignored Steph because he was skinny. What does this tell us?",
+     "type": "infer",
      "o": [
-      "Dell Curry, an NBA player",
-      "LeBron James",
-      "A football coach",
-      "A teacher"
+      "People judged him on size, not skill",
+      "He wasn't good",
+      "He didn't apply",
+      "He wanted a small college"
      ],
      "a": 0,
-     "why": "Steph grew up around basketball."
+     "why": "They underestimated him."
     },
     {
-     "q": "What did people say about young Steph?",
-     "type": "find",
+     "q": "Steph's dad was an NBA player. Is that the main reason Steph succeeded?",
+     "type": "analyse",
      "o": [
-      "He was too small and skinny",
-      "He was too tall",
-      "He was too fast",
-      "He was too old"
+      "It helped, but his own practice and determination mattered most",
+      "Yes, that's the only reason",
+      "No, it didn't help at all",
+      "His dad played for him"
      ],
      "a": 0,
-     "why": "Big colleges didn't want him."
+     "why": "A balanced answer.",
+     "y6": true
     },
     {
-     "q": "Which small college did Steph go to?",
-     "type": "find",
+     "q": "Steph was 'overlooked'. What does that mean?",
+     "type": "word",
      "o": [
-      "Davidson",
-      "Duke",
-      "Harvard",
-      "UCLA"
+      "Not noticed or chosen when he should have been",
+      "Looked at too much",
+      "Very tall",
+      "Watched from above"
      ],
      "a": 0,
-     "why": "He made tiny Davidson famous."
-    },
-    {
-     "q": "What does Steph's story show?",
-     "type": "purpose",
-     "o": [
-      "Hard work can beat people's doubts",
-      "Only tall people win",
-      "Give up when people doubt you",
-      "Never practise"
-     ],
-     "a": 0,
-     "why": "He proved everyone wrong."
+     "why": "Nobody saw his potential."
     }
    ]
   },
@@ -65,7 +54,7 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which NBA team drafted Steph in 2009?",
+     "q": "Which team drafted Steph in 2009?",
      "type": "find",
      "o": [
       "Golden State Warriors",
@@ -74,43 +63,32 @@
       "Sydney Kings"
      ],
      "a": 0,
-     "why": "He's played his whole career there."
+     "why": "His only NBA team."
     },
     {
-     "q": "What kind of shot is Steph most famous for?",
-     "type": "find",
+     "q": "Kids everywhere began practising long three-pointers after Steph. What does this show?",
+     "type": "infer",
      "o": [
-      "Three-pointers from far away",
-      "Dunks",
-      "Free throws only",
-      "Hook shots"
+      "He changed how basketball is played",
+      "Kids don't like dunks",
+      "Three-pointers are easy",
+      "He's a coach"
      ],
      "a": 0,
-     "why": "He's the greatest shooter ever."
+     "why": "Influence!"
     },
     {
-     "q": "What did Steph win in 2016 that no one had won that way before?",
-     "type": "find",
+     "q": "The title says 'Totally Awesome World'. What does this suggest about the author's attitude?",
+     "type": "purpose",
      "o": [
-      "The first unanimous MVP award",
-      "An Olympic medal in swimming",
-      "A Grammy",
-      "A car race"
+      "Enthusiastic and admiring",
+      "Critical",
+      "Neutral and factual",
+      "Sad"
      ],
      "a": 0,
-     "why": "Every voter picked him!"
-    },
-    {
-     "q": "How many NBA championships did Steph win with the Warriors (2015–2022)?",
-     "type": "find",
-     "o": [
-      "4",
-      "1",
-      "2",
-      "10"
-     ],
-     "a": 0,
-     "why": "2015, 2017, 2018 and 2022."
+     "why": "The tone celebrates Steph.",
+     "y6": true
     }
    ]
   }
@@ -128,40 +106,16 @@
    "why": "Dad, Davidson, Warriors, titles."
   },
   {
-   "q": "What makes Steph's shooting special?",
-   "type": "infer",
+   "q": "What is the strongest lesson from Steph's story?",
+   "type": "analyse",
    "o": [
-    "He shoots from much further out than most players",
-    "He only dunks",
-    "He shoots with his eyes shut",
-    "He uses two balls"
+    "Being underestimated can drive you to prove people wrong",
+    "Only tall players succeed",
+    "Talent is everything",
+    "Never practise"
    ],
    "a": 0,
-   "why": "He changed how basketball is played."
-  },
-  {
-   "q": "Which word best describes Steph?",
-   "type": "infer",
-   "o": [
-    "Hard-working",
-    "Lazy",
-    "Grumpy",
-    "Shy of the ball"
-   ],
-   "a": 0,
-   "why": "He practises his shooting for hours."
-  },
-  {
-   "q": "What does 'totally awesome' in the title tell you about the book?",
-   "type": "purpose",
-   "o": [
-    "It's a fun, upbeat look at his life",
-    "It's a sad story",
-    "It's a rule book",
-    "It's about cars"
-   ],
-   "a": 0,
-   "why": "It celebrates him!"
+   "why": "His story inspires 'small' players."
   }
  ]
 }

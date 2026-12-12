@@ -11,43 +11,32 @@
    "upTo": "the part where LeBron joins the NBA",
    "qs": [
     {
-     "q": "Where did LeBron grow up?",
-     "type": "find",
-     "o": [
-      "Akron, Ohio",
-      "Los Angeles",
-      "Miami",
-      "New York"
-     ],
-     "a": 0,
-     "why": "He grew up in Akron with his mum, Gloria."
-    },
-    {
-     "q": "Who raised LeBron?",
-     "type": "find",
-     "o": [
-      "His mum, Gloria",
-      "His grandpa",
-      "His coach",
-      "His uncle"
-     ],
-     "a": 0,
-     "why": "She had him when she was very young."
-    },
-    {
-     "q": "What was hard about LeBron's childhood?",
+     "q": "LeBron moved homes often as a child. How did basketball help?",
      "type": "infer",
      "o": [
-      "They moved a lot and didn't have much money",
-      "He hated sport",
-      "He lived in a castle",
-      "He had no friends ever"
+      "It gave him stability, friends and a team that felt like family",
+      "It made him rich straight away",
+      "It made him move more",
+      "It didn't help"
      ],
      "a": 0,
-     "why": "Basketball gave him a team and a family."
+     "why": "Sport gave him belonging."
     },
     {
-     "q": "Which team picked LeBron first in the 2003 draft?",
+     "q": "LeBron was called 'The Chosen One' in high school. What pressure might this create?",
+     "type": "analyse",
+     "o": [
+      "Everyone expected greatness, so any mistake would be noticed",
+      "None at all",
+      "He'd have to choose a team",
+      "He'd stop playing"
+     ],
+     "a": 0,
+     "why": "Big expectations, big pressure.",
+     "y6": true
+    },
+    {
+     "q": "Which team drafted LeBron in 2003?",
      "type": "find",
      "o": [
       "Cleveland Cavaliers",
@@ -56,7 +45,7 @@
       "Chicago Bulls"
      ],
      "a": 0,
-     "why": "His home-state team chose him straight from high school."
+     "why": "His home-state team."
     }
    ]
   },
@@ -65,52 +54,41 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Which team did LeBron join in 2010 and win titles with?",
-     "type": "find",
-     "o": [
-      "Miami Heat",
-      "Boston Celtics",
-      "Golden State Warriors",
-      "Toronto Raptors"
-     ],
-     "a": 0,
-     "why": "He won two championships there."
-    },
-    {
-     "q": "Why was the 2016 title with Cleveland so special?",
+     "q": "Why was the 2016 title with Cleveland so meaningful?",
      "type": "infer",
      "o": [
-      "He brought a title home, coming back from 3–1 down",
-      "It was his first game",
-      "It was in Miami",
-      "He didn't play"
+      "He kept a promise to bring a title home",
+      "It was his first season",
+      "It was easy",
+      "It was in Miami"
      ],
      "a": 0,
-     "why": "Cleveland hadn't won a big title in decades."
+     "why": "Cleveland hadn't won in decades."
     },
     {
-     "q": "What record did LeBron break in 2023?",
-     "type": "find",
+     "q": "LeBron left Cleveland for Miami, then came back. Which statement is fairest?",
+     "type": "analyse",
      "o": [
-      "The NBA's all-time points record",
-      "Fastest runner",
-      "Tallest player",
-      "Most games missed"
+      "He made a choice to win titles, then returned to keep his promise to home",
+      "He never cared about Cleveland",
+      "He was traded against his will",
+      "He left basketball"
      ],
      "a": 0,
-     "why": "He passed Kareem Abdul-Jabbar."
+     "why": "Complex decisions.",
+     "y6": true
     },
     {
-     "q": "What school did LeBron help open for kids?",
-     "type": "find",
+     "q": "Why does the book mention the I PROMISE School?",
+     "type": "purpose",
      "o": [
-      "The I PROMISE School",
-      "A basketball academy only",
-      "A university",
-      "A cooking school"
+      "To show LeBron gives back to his community",
+      "To list his houses",
+      "To explain school rules",
+      "To sell shoes"
      ],
      "a": 0,
-     "why": "It helps kids in Akron."
+     "why": "Success used for good."
     }
    ]
   }
@@ -123,45 +101,21 @@
     "Grows up in Akron",
     "Drafted by Cleveland",
     "Wins titles with Miami",
-    "Breaks the scoring record"
+    "Breaks the NBA scoring record"
    ],
    "why": "Akron, Cleveland, Miami, record."
   },
   {
-   "q": "What is LeBron's nickname?",
-   "type": "find",
-   "o": [
-    "King James",
-    "CR7",
-    "Chef Curry",
-    "The Flea"
-   ],
-   "a": 0,
-   "why": "He's basketball royalty!"
-  },
-  {
-   "q": "How does LeBron help others?",
+   "q": "Which word best describes LeBron's career?",
    "type": "infer",
    "o": [
-    "He gives back to his home town",
-    "He doesn't",
-    "Only through TV",
-    "By selling shoes"
+    "Remarkable",
+    "Short",
+    "Unlucky",
+    "Ordinary"
    ],
    "a": 0,
-   "why": "His school helps kids like he once was."
-  },
-  {
-   "q": "What kind of book is this?",
-   "type": "structure",
-   "o": [
-    "A biography",
-    "A comic",
-    "A poem",
-    "A novel"
-   ],
-   "a": 0,
-   "why": "It's his true story."
+   "why": "Over 20 seasons at the top."
   }
  ]
 }

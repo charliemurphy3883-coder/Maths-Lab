@@ -11,52 +11,40 @@
    "upTo": "the part where Dad decides on military school",
    "qs": [
     {
-     "q": "What is Greg's New Year's plan?",
-     "type": "find",
+     "q": "Greg's New Year's resolution is to help OTHERS improve. What does this say about him?",
+     "type": "infer",
      "o": [
-      "To help his family keep their resolutions",
-      "To get fit",
-      "To read 100 books",
-      "To be nicer to Rodrick"
+      "He thinks he's already fine and others need fixing",
+      "He's very generous",
+      "He's humble",
+      "He loves his family most"
      ],
      "a": 0,
-     "why": "He'd rather fix everyone else!"
+     "why": "Classic Greg humour."
     },
     {
-     "q": "Who is Holly Hills?",
-     "type": "find",
+     "q": "Dad is impressed by Lenwood Heath. Why?",
+     "type": "infer",
      "o": [
-      "A girl Greg has a crush on",
-      "Greg's teacher",
-      "Rowley's sister",
-      "A new neighbour"
+      "Lenwood was a troublemaker who changed after military school",
+      "Lenwood is rich",
+      "Lenwood is Dad's nephew",
+      "Lenwood plays soccer"
      ],
      "a": 0,
-     "why": "Greg really wants to impress her."
+     "why": "Dad thinks it could 'fix' Greg too."
     },
     {
-     "q": "Who is Lenwood Heath?",
-     "type": "find",
-     "o": [
-      "A troublemaker who changed after military school",
-      "Greg's cousin",
-      "A footballer",
-      "Rodrick's bandmate"
-     ],
-     "a": 0,
-     "why": "Dad sees how Lenwood turned out and gets an idea..."
-    },
-    {
-     "q": "What is Spag Union?",
+     "q": "Dad thinks Greg needs to 'toughen up'. What does Dad mean?",
      "type": "word",
      "o": [
-      "A military school",
-      "A spaghetti restaurant",
-      "A football team",
-      "A shop"
+      "Become stronger, braver and more active",
+      "Eat more",
+      "Stop reading",
+      "Get taller"
      ],
      "a": 0,
-     "why": "Dad threatens to send Greg there."
+     "why": "Dad wants a sportier son."
     }
    ]
   },
@@ -65,52 +53,42 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Why does Dad want to send Greg to military school?",
+     "q": "Greg joins the Scouts mainly to avoid Spag Union and quit soccer. What does this show about how Greg makes choices?",
+     "type": "analyse",
+     "o": [
+      "He picks whatever gets him out of trouble or effort",
+      "He loves camping",
+      "He wants to help people",
+      "He follows his dad's advice"
+     ],
+     "a": 0,
+     "why": "Greg always looks for the easiest path.",
+     "y6": true
+    },
+    {
+     "q": "Holly Hills mistakes Greg for Fregley. How does Greg likely feel?",
      "type": "infer",
      "o": [
-      "He thinks Greg needs to be tougher and work harder",
-      "Greg asked to go",
-      "Greg failed school",
-      "To save money"
+      "Humiliated",
+      "Flattered",
+      "Relieved",
+      "Proud"
      ],
      "a": 0,
-     "why": "Dad wants a sportier, tougher son."
+     "why": "Ouch!"
     },
     {
-     "q": "What does Greg join to try to impress his dad?",
-     "type": "find",
+     "q": "Dad changes his mind about Spag Union. Greg thinks it's because he saved Dad from embarrassment. What else might be true?",
+     "type": "infer",
      "o": [
-      "The Scouts",
-      "The football team",
-      "A band",
-      "The chess club"
+      "Dad realises he loves Greg as he is",
+      "Spag Union is closed",
+      "Mom forced him",
+      "Greg passed a test"
      ],
      "a": 0,
-     "why": "It also gets him out of soccer."
-    },
-    {
-     "q": "What happens when Greg finally tries to talk to Holly?",
-     "type": "find",
-     "o": [
-      "She mixes him up with Fregley",
-      "She asks him to the dance",
-      "She ignores him",
-      "She laughs at his joke"
-     ],
-     "a": 0,
-     "why": "Not what Greg hoped!"
-    },
-    {
-     "q": "Why does Dad change his mind about Spag Union?",
-     "type": "find",
-     "o": [
-      "Greg saves him from embarrassment at a party",
-      "Mom says no",
-      "Greg gets good grades",
-      "It's full"
-     ],
-     "a": 0,
-     "why": "Greg thinks it's because he helped Dad out."
+     "why": "Greg only sees his own reason.",
+     "y6": true
     }
    ]
   }
@@ -125,43 +103,31 @@
     "Greg tries to impress Holly",
     "Dad changes his mind about Spag Union"
    ],
-   "why": "Resolutions, Lenwood, Holly, change of mind."
+   "why": "Resolutions, Lenwood, Holly, decision."
   },
   {
    "q": "What does 'the last straw' mean?",
    "type": "word",
    "o": [
-    "The final thing that makes someone lose patience",
+    "The final problem that makes someone run out of patience",
     "A drinking straw",
     "The end of summer",
-    "Winning a prize"
+    "A prize"
    ],
    "a": 0,
-   "why": "Dad is nearly out of patience with Greg."
+   "why": "Dad is nearly out of patience."
   },
   {
-   "q": "How does Greg feel about Spag Union?",
-   "type": "infer",
+   "q": "What is the main tension in the book?",
+   "type": "analyse",
    "o": [
-    "Terrified",
-    "Excited",
-    "Bored",
-    "Proud"
+    "Greg and his dad want different things for Greg",
+    "Greg vs Rodrick",
+    "Greg vs the school",
+    "Greg vs Holly"
    ],
    "a": 0,
-   "why": "He'd hate to go!"
-  },
-  {
-   "q": "Who is telling the story?",
-   "type": "structure",
-   "o": [
-    "Greg, in his diary (he calls it a journal!)",
-    "Rowley",
-    "Mom",
-    "Rodrick"
-   ],
-   "a": 0,
-   "why": "Greg writes it all down, so we only hear his side."
+   "why": "Father and son clash."
   }
  ]
 }
