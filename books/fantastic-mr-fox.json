@@ -11,55 +11,56 @@
    "upTo": "the part where the farmers start digging",
    "qs": [
     {
-     "q": "What are the names of the three farmers?",
-     "type": "find",
+     "q": "The children's rhyme calls the farmers 'one fat, one short, one lean' and 'horrible crooks'. What does it show?",
+     "type": "infer",
      "o": [
-      "Boggis, Bunce and Bean",
-      "Bunce, Bean and Badger",
-      "Boggis, Badger and Bean",
-      "Bean, Bunce and Bob"
+      "Everyone in the area dislikes them",
+      "They're famous for kindness",
+      "They're good friends",
+      "They're brothers"
      ],
      "a": 0,
-     "why": "Boggis, Bunce and Bean: 'one fat, one short, one lean'.",
+     "why": "Even the children make up rhymes about them."
+    },
+    {
+     "q": "Dahl describes the farmers as nasty and mean-looking. How does this shape our feelings about the story?",
+     "type": "analyse",
+     "o": [
+      "We side with Mr Fox even though he steals",
+      "We feel sorry for the farmers",
+      "We think stealing is fine always",
+      "We don't care who wins"
+     ],
+     "a": 0,
+     "why": "Dahl makes the farmers the villains.",
      "trap": {
-      "1": "Badger is an animal friend, not a farmer."
+      "2": "Too strong. The story makes it fair in this situation."
      }
     },
     {
-     "q": "Which farmer keeps turkeys and apples and drinks cider?",
+     "q": "What happens to Mr Fox's tail?",
      "type": "find",
      "o": [
-      "Bean",
-      "Boggis",
-      "Bunce",
-      "Mr Fox"
+      "The farmers shoot it off",
+      "It's caught in a trap",
+      "He loses it digging",
+      "A dog bites it"
      ],
      "a": 0,
-     "why": "Bean is the thin one who lives on cider. Boggis has chickens; Bunce has ducks and geese."
+     "why": "He's lucky to escape."
     },
     {
-     "q": "What happens to Mr Fox when the farmers shoot at him?",
-     "type": "find",
+     "q": "The farmers are 'determined' to get Mr Fox. Which phrase shows this best?",
+     "type": "word",
      "o": [
-      "They shoot off his tail",
-      "They miss completely",
-      "They hurt his leg",
-      "They catch him"
+      "They bring giant tractors and won't leave the hill",
+      "They shout at him",
+      "They go home for dinner",
+      "They set one trap"
      ],
      "a": 0,
-     "why": "They only manage to shoot off his tail."
-    },
-    {
-     "q": "Why do the farmers hate Mr Fox?",
-     "type": "infer",
-     "o": [
-      "He steals their animals",
-      "He is rude to them",
-      "He digs up their fields",
-      "He lives in their house"
-     ],
-     "a": 0,
-     "why": "He takes chickens, ducks and turkeys from their farms."
+     "why": "They'll destroy the whole hill to win.",
+     "y6": true
     }
    ],
    "predict": {
@@ -73,97 +74,76 @@
    }
   },
   {
-   "label": "Part 2: The terrible tractors",
-   "upTo": "the part where the foxes are trapped and starving",
+   "label": "Part 2: Trapped",
+   "upTo": "the part where the foxes are starving",
    "qs": [
     {
-     "q": "What do the farmers use after their shovels?",
-     "type": "find",
-     "o": [
-      "Big mechanical shovels (tractors)",
-      "Dynamite",
-      "Dogs",
-      "Water"
-     ],
-     "a": 0,
-     "why": "They bring huge tractors with mechanical shovels to dig up the hill."
-    },
-    {
-     "q": "Why can't the foxes leave their hole?",
+     "q": "How do the foxes feel after days underground?",
      "type": "infer",
      "o": [
-      "The farmers are waiting around it with guns",
-      "They're too tired",
-      "It's raining",
-      "They're locked in"
+      "Weak, hungry and losing hope",
+      "Excited",
+      "Bored",
+      "Angry with each other"
      ],
      "a": 0,
-     "why": "The farmers surround the hill so the foxes will starve or come out."
+     "why": "Starving and frightened."
     },
     {
-     "q": "What does 'starving' mean?",
-     "type": "word",
+     "q": "Mr Fox doesn't panic even when things look hopeless. What does this show about him as a leader?",
+     "type": "analyse",
      "o": [
-      "Very, very hungry",
-      "Very cold",
-      "Very sleepy",
-      "Very scared"
+      "He stays calm and thinks his way out",
+      "He doesn't understand the danger",
+      "He's lazy",
+      "He wants the farmers to win"
      ],
      "a": 0,
-     "why": "They've had no food for days."
+     "why": "Good leaders think clearly under pressure.",
+     "y6": true
     },
     {
-     "q": "Put these events in order.",
-     "type": "order",
-     "items": [
-      "The farmers shoot off Mr Fox's tail",
-      "They dig with shovels",
-      "They bring tractors",
-      "The foxes are trapped"
+     "q": "Why are the farmers' tractors described as 'monsters'?",
+     "type": "infer",
+     "o": [
+      "They're huge and destructive, like beasts",
+      "They're alive",
+      "They're painted like monsters",
+      "They roar like animals only"
      ],
-     "why": "Tail, shovels, tractors, trapped."
+     "a": 0,
+     "why": "Dahl uses metaphor to show their power."
     }
    ]
   },
   {
    "label": "Part 3: Mr Fox's plan",
-   "upTo": "the part where they reach Bean's cider cellar",
+   "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Where does Mr Fox's first tunnel come up?",
-     "type": "find",
-     "o": [
-      "Inside Boggis's chicken house",
-      "In Bunce's kitchen",
-      "In the farmers' car",
-      "In the woods"
-     ],
-     "a": 0,
-     "why": "They pop up in Boggis's Chicken House Number One."
-    },
-    {
-     "q": "Who joins Mr Fox while digging?",
-     "type": "find",
-     "o": [
-      "Badger",
-      "Rat",
-      "Rabbit",
-      "Mole"
-     ],
-     "a": 0,
-     "why": "Badger and his family were starving too."
-    },
-    {
-     "q": "What is Badger worried about?",
+     "q": "Badger asks if stealing is wrong. How does Mr Fox reply?",
      "type": "infer",
      "o": [
-      "Whether stealing is wrong",
-      "Getting lost",
-      "Being too slow",
-      "The dark"
+      "The farmers are trying to kill them, so taking a little food is fair",
+      "Stealing is always right",
+      "He ignores Badger",
+      "He agrees and stops"
      ],
      "a": 0,
-     "why": "Badger asks if it's wrong to steal. Mr Fox says the farmers are trying to kill them, so it's fair."
+     "why": "Survival vs rules."
+    },
+    {
+     "q": "Do you agree with Mr Fox's reasoning? Which answer shows the best thinking?",
+     "type": "analyse",
+     "o": [
+      "It depends: stealing is wrong, but they're starving because the farmers attacked them",
+      "Yes, stealing is always fine",
+      "No, he is just a thief",
+      "It doesn't matter"
+     ],
+     "a": 0,
+     "why": "A thoughtful answer weighs both sides.",
+     "y6": true
     },
     {
      "q": "Who guards Bean's cider cellar?",
@@ -171,77 +151,60 @@
      "o": [
       "Rat",
       "A dog",
-      "Mabel the cook",
+      "Mabel",
       "Bean himself"
      ],
      "a": 0,
-     "why": "A rude Rat lives in the cellar and doesn't want to share.",
-     "trap": {
-      "2": "Mabel comes down to get cider, but she isn't a guard."
-     }
+     "why": "A rude, greedy Rat."
+    },
+    {
+     "q": "The book ends with the farmers still waiting at the hole. Why end this way?",
+     "type": "purpose",
+     "o": [
+      "It's funny and shows the animals have completely outsmarted them",
+      "Dahl forgot to finish",
+      "To show the farmers will win later",
+      "To make readers sad"
+     ],
+     "a": 0,
+     "why": "A comic ending."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "How does the story end?",
-   "type": "find",
-   "o": [
-    "All the animals have a feast underground while the farmers are still waiting",
-    "The farmers catch Mr Fox",
-    "The foxes move away",
-    "Mr Fox becomes a farmer"
-   ],
-   "a": 0,
-   "why": "The farmers are still waiting at the hole, and as far as we know, still are!"
-  },
-  {
-   "q": "Why is Mr Fox 'fantastic'?",
-   "type": "infer",
-   "o": [
-    "He's clever and saves everyone",
-    "He's the fastest fox",
-    "He has a magic tail",
-    "He's very rich"
-   ],
-   "a": 0,
-   "why": "His plan feeds all the underground animals."
-  },
-  {
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mr Fox loses his tail",
-    "The farmers dig with tractors",
-    "Mr Fox tunnels to Boggis's chicken house",
-    "The animals have a giant feast"
+    "The farmers shoot off Mr Fox's tail"
    ],
-   "why": "Tail, tractors, tunnels, feast."
+   "why": "They dig with tractors"
   },
   {
-   "q": "Which farmer is described as fat?",
-   "type": "find",
+   "q": "Which word best describes Mr Fox?",
+   "type": "infer",
    "o": [
-    "Boggis",
-    "Bean",
-    "Bunce",
-    "Badger"
+    "Resourceful",
+    "Greedy",
+    "Timid",
+    "Lazy"
    ],
    "a": 0,
-   "why": "Boggis is fat, Bunce is short, Bean is lean."
+   "why": "He finds a solution for everyone.",
+   "y6": true
   },
   {
-   "q": "What lesson do the farmers learn?",
-   "type": "purpose",
+   "q": "How does Mr Fox help more than just his own family?",
+   "type": "analyse",
    "o": [
-    "Being greedy and mean doesn't win",
-    "Tractors are useful",
-    "Foxes are dumb",
-    "Always use dogs"
+    "He invites all the starving diggers to share the feast",
+    "He gives the farmers food",
+    "He moves away",
+    "He doesn't"
    ],
    "a": 0,
-   "why": "They waste all their time and still lose."
+   "why": "A generous leader."
   }
  ]
 }

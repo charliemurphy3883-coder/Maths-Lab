@@ -11,64 +11,41 @@
    "upTo": "the part where Tom learns about the Midnight Gang",
    "qs": [
     {
-     "q": "Why does Tom end up in hospital?",
-     "type": "find",
-     "o": [
-      "He's hit on the head by a cricket ball",
-      "He breaks his leg",
-      "He eats bad food",
-      "He falls off a bike"
-     ],
-     "a": 0,
-     "why": "It happens at his posh boarding school."
-    },
-    {
-     "q": "What is the hospital called?",
-     "type": "find",
-     "o": [
-      "Lord Funt Hospital",
-      "Twilight Towers",
-      "St Saviour's",
-      "Hospital Magnificent"
-     ],
-     "a": 0,
-     "why": "It's old, falling apart and in London."
-    },
-    {
-     "q": "Who wheels Tom in and scares him?",
-     "type": "find",
-     "o": [
-      "Porter",
-      "Matron",
-      "Dr Luppers",
-      "Sir Quentin"
-     ],
-     "a": 0,
-     "why": "Porter looks frightening but is actually very kind."
-    },
-    {
-     "q": "How does Tom feel about his school?",
+     "q": "Tom thinks the hospital might be better than his school. What does this tell us?",
      "type": "infer",
      "o": [
-      "He's unhappy there",
-      "He loves it",
-      "He's the most popular boy",
-      "He's the head boy"
+      "He's very unhappy at school",
+      "The hospital is fun",
+      "He loves hospitals",
+      "He's very sick"
      ],
      "a": 0,
-     "why": "The posh boys are unkind and he's lonely."
+     "why": "His posh school is miserable."
     },
     {
-     "q": "What is the Midnight Gang?",
-     "type": "find",
+     "q": "Porter frightens new patients but is actually kind. What is Walliams showing?",
+     "type": "analyse",
      "o": [
-      "Hospital kids who sneak out at midnight to make dreams come true",
-      "A band",
-      "Robbers",
-      "Doctors"
+      "Appearances can be misleading",
+      "Ugly people are always kind",
+      "Hospitals are scary",
+      "Porters work hard"
      ],
      "a": 0,
-     "why": "Amber, George and Robin are in it."
+     "why": "Don't judge by looks.",
+     "y6": true
+    },
+    {
+     "q": "Dr Luppers asks 192 questions before treating Tom. What is Walliams poking fun at?",
+     "type": "word",
+     "o": [
+      "Silly rules and paperwork",
+      "Doctors being clever",
+      "Tom's injury",
+      "Hospital food"
+     ],
+     "a": 0,
+     "why": "Red tape gets in the way of care."
     }
    ],
    "predict": {
@@ -86,64 +63,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who is the strict boss of the children's ward?",
-     "type": "find",
+     "q": "Why does the gang make dreams come true for sick children?",
+     "type": "infer",
      "o": [
-      "Matron",
-      "Porter",
-      "Mr Cod",
-      "Nurse Meese"
+      "To bring joy to kids who are stuck and scared",
+      "To win a prize",
+      "To annoy Matron",
+      "For money"
      ],
      "a": 0,
-     "why": "Matron is mean and hates noise."
+     "why": "Hope matters."
     },
     {
-     "q": "What surprising thing do we learn about Porter?",
+     "q": "What is Porter's secret?",
      "type": "find",
      "o": [
       "He was left at the hospital as a baby and has lived there ever since",
-      "He is Tom's dad",
-      "He is a robot",
-      "He is royalty"
+      "He's Tom's dad",
+      "He's a doctor",
+      "He owns the hospital"
      ],
      "a": 0,
-     "why": "He grew up in the wards and started the gang long ago."
+     "why": "And he started the gang long ago."
     },
     {
-     "q": "Why is Porter important to the gang?",
+     "q": "The final dream is both sad and joyful. Why might Walliams end this way?",
+     "type": "analyse",
+     "o": [
+      "To show that life can be hard but kindness still matters",
+      "To make readers cry only",
+      "To set up a sequel",
+      "Because he ran out of ideas"
+     ],
+     "a": 0,
+     "why": "A bittersweet ending.",
+     "y6": true
+    },
+    {
+     "q": "How has Tom changed by the end?",
      "type": "infer",
      "o": [
-      "He secretly helps make the dreams happen",
-      "He tells on them",
-      "He's their teacher",
-      "He's the cook"
+      "From lonely to part of a true group of friends",
+      "From kind to mean",
+      "From brave to scared",
+      "He hasn't changed"
      ],
      "a": 0,
-     "why": "He quietly makes each dream possible."
-    },
-    {
-     "q": "How do the gang members feel about each other by the end?",
-     "type": "infer",
-     "o": [
-      "Like a family",
-      "Enemies",
-      "Strangers",
-      "Bored"
-     ],
-     "a": 0,
-     "why": "Their adventures bring them close."
-    },
-    {
-     "q": "What is the book's message?",
-     "type": "purpose",
-     "o": [
-      "Kindness and friendship can make hard times better",
-      "Hospitals are scary",
-      "Rules must never be broken",
-      "Cricket is dangerous"
-     ],
-     "a": 0,
-     "why": "The gang helps sick kids feel happy."
+     "why": "The gang becomes his family."
     }
    ]
   }
@@ -153,48 +119,21 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Tom is hit by a cricket ball",
-    "He meets Porter",
-    "He finds out about the Midnight Gang",
-    "The gang makes dreams come true"
+    "Tom is hit by a cricket ball"
    ],
-   "why": "Ball, Porter, gang, dreams."
+   "why": "He meets Porter"
   },
   {
-   "q": "Why does Porter look scary but turn out kind?",
+   "q": "What is the main theme?",
    "type": "purpose",
    "o": [
-    "To show you shouldn't judge people by how they look",
-    "Because he's in disguise",
-    "It's a mistake",
-    "He's two people"
+    "Friendship and kindness in hard times",
+    "Hospital rules",
+    "Cricket",
+    "Escaping school"
    ],
    "a": 0,
-   "why": "Don't judge a book by its cover!"
-  },
-  {
-   "q": "Which word best describes Matron?",
-   "type": "infer",
-   "o": [
-    "Bossy",
-    "Generous",
-    "Silly",
-    "Shy"
-   ],
-   "a": 0,
-   "why": "She's strict and unkind."
-  },
-  {
-   "q": "Who are three of the gang members?",
-   "type": "find",
-   "o": [
-    "Amber, George and Robin",
-    "Frank, Raj and Gabz",
-    "Jack, Alfie and Billy",
-    "Fingers, Thumbs and Bear"
-   ],
-   "a": 0,
-   "why": "They share the ward with Tom."
+   "why": "The gang brings hope."
   }
  ]
 }

@@ -11,64 +11,41 @@
    "upTo": "the part where Grandpa goes to Twilight Towers",
    "qs": [
     {
-     "q": "What did Grandpa do in World War II?",
-     "type": "find",
-     "o": [
-      "He was a Spitfire pilot",
-      "He was a cook",
-      "He was a sailor",
-      "He was a spy"
-     ],
-     "a": 0,
-     "why": "He was a decorated RAF flying ace."
-    },
-    {
-     "q": "What is confusing Grandpa now?",
-     "type": "find",
-     "o": [
-      "He thinks it's still the war",
-      "He thinks he's a child",
-      "He can't see",
-      "He's forgotten Jack"
-     ],
-     "a": 0,
-     "why": "He believes it's 1940 and he's still a pilot."
-    },
-    {
-     "q": "How does Jack talk to Grandpa so he understands?",
+     "q": "Grandpa believes it's still 1940 and he's a Spitfire pilot. How does Jack respond?",
      "type": "infer",
      "o": [
-      "He joins in with Grandpa's war talk",
-      "He shouts",
-      "He writes letters",
-      "He ignores him"
+      "He talks in RAF language to reach him",
+      "He corrects him every time",
+      "He ignores him",
+      "He laughs at him"
      ],
      "a": 0,
-     "why": "You had to enter Grandpa's world to get through to him."
+     "why": "'You had to enter Grandpa's world.'"
     },
     {
-     "q": "Where is Grandpa found that worries the family?",
-     "type": "find",
+     "q": "Jack's parents want to send Grandpa to a home; Jack doesn't. Which statement is fairest?",
+     "type": "analyse",
      "o": [
-      "In a Spitfire at a museum",
-      "On the moon",
-      "In a lake",
-      "At school"
+      "Both want what's best, but Jack understands Grandpa better",
+      "The parents are cruel",
+      "Jack is being selfish",
+      "Nobody cares about Grandpa"
      ],
      "a": 0,
-     "why": "He's found in the Spitfire at the Imperial War Museum (and up a church steeple too)."
+     "why": "Different views, same love.",
+     "y6": true
     },
     {
-     "q": "Where is Grandpa sent?",
-     "type": "find",
+     "q": "Twilight Towers sounds peaceful. Why is this name ironic?",
+     "type": "word",
      "o": [
-      "Twilight Towers, an old folk's home",
-      "Hospital",
-      "Jack's school",
-      "A farm"
+      "It's actually a prison-like, cruel place",
+      "It's on a hill",
+      "It's only open at night",
+      "It's very tall"
      ],
      "a": 0,
-     "why": "The vicar suggests it."
+     "why": "Nice name, nasty place."
     }
    ],
    "predict": {
@@ -91,59 +68,48 @@
      "o": [
       "Miss Swine",
       "Miss Root",
-      "Matron Meese",
+      "Matron",
       "Miss Trunchbull"
      ],
      "a": 0,
-     "why": "Miss Swine is a wicked matron."
+     "why": "A wicked matron."
     },
     {
-     "q": "How are the old people treated there?",
+     "q": "Why do the other residents join the escape?",
      "type": "infer",
      "o": [
-      "Very badly, like prisoners",
-      "Like royalty",
-      "Fairly",
-      "They're never there"
+      "They're mistreated too and long to be free",
+      "They're paid",
+      "Grandpa orders them",
+      "They're bored"
      ],
      "a": 0,
-     "why": "It's like a prison, and Miss Swine has a secret."
+     "why": "Everyone suffers under Miss Swine."
     },
     {
-     "q": "How does Jack sneak in and out?",
-     "type": "find",
+     "q": "How does Grandpa's war past help in the escape?",
+     "type": "analyse",
      "o": [
-      "In a coffin",
-      "In a laundry basket",
-      "On a bike",
-      "As a nurse"
+      "His bravery and planning skills come back when needed",
+      "It doesn't help",
+      "He forgets everything",
+      "It makes him scared"
      ],
      "a": 0,
-     "why": "One of Jack's crazy ideas uses a coffin!"
+     "why": "The flying ace rises again."
     },
     {
-     "q": "Who else lives at Twilight Towers?",
-     "type": "find",
-     "o": [
-      "Mrs Trifle, the Major and the Rear Admiral",
-      "The Twits",
-      "Frank and Gilbert",
-      "Tom and Amber"
-     ],
-     "a": 0,
-     "why": "They help with the escape."
-    },
-    {
-     "q": "What is the book really about?",
+     "q": "Walliams writes about dementia with humour. Why might he do this?",
      "type": "purpose",
      "o": [
-      "The special bond between a boy and his grandpa",
-      "Planes",
-      "Food",
-      "Hospitals"
+      "To help young readers understand it with warmth, not fear",
+      "To make fun of old people",
+      "Because it's not serious",
+      "To avoid the topic"
      ],
      "a": 0,
-     "why": "Jack loves and understands Grandpa when others don't."
+     "why": "Humour can make hard topics easier to talk about.",
+     "y6": true
     }
    ]
   }
@@ -153,48 +119,21 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Grandpa is found in the museum Spitfire",
-    "He's sent to Twilight Towers",
-    "Jack and Grandpa plan an escape",
-    "They break out"
+    "Grandpa is found in the museum Spitfire"
    ],
-   "why": "Museum, Twilight Towers, plan, escape."
+   "why": "He's sent to Twilight Towers"
   },
   {
-   "q": "Which word best describes Jack?",
+   "q": "What is the heart of the story?",
    "type": "infer",
    "o": [
-    "Loyal",
-    "Lazy",
-    "Rude",
-    "Selfish"
+    "The bond between a boy and his grandpa",
+    "Planes",
+    "Old people's homes",
+    "War history"
    ],
    "a": 0,
-   "why": "He never gives up on Grandpa."
-  },
-  {
-   "q": "Why does Grandpa think it's wartime?",
-   "type": "infer",
-   "o": [
-    "His memory is fading as he gets older",
-    "He's pretending",
-    "He watched a film",
-    "Jack tricked him"
-   ],
-   "a": 0,
-   "why": "He has dementia, an illness that affects memory."
-  },
-  {
-   "q": "Who is the villain?",
-   "type": "find",
-   "o": [
-    "Miss Swine",
-    "Grandpa",
-    "Raj",
-    "The vicar"
-   ],
-   "a": 0,
-   "why": "She runs the home cruelly."
+   "why": "Everything comes back to Jack and Grandpa."
   }
  ]
 }

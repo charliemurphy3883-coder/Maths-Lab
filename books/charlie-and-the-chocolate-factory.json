@@ -11,55 +11,65 @@
    "upTo": "the part where Charlie finds his Golden Ticket",
    "qs": [
     {
-     "q": "Who lives in Charlie's tiny house?",
-     "type": "find",
+     "q": "The Buckets eat cabbage soup every day and Charlie gets one chocolate bar a year. What does this tell us?",
+     "type": "infer",
      "o": [
-      "Charlie, his parents and all four grandparents",
-      "Just Charlie and his mum",
-      "Charlie and Willy Wonka",
-      "Charlie and his brother"
+      "The family is very poor",
+      "The family doesn't like chocolate",
+      "Charlie is on a diet",
+      "They live too far from the shops"
      ],
      "a": 0,
-     "why": "Six grown-ups and Charlie squeeze into one small house. The four grandparents share one bed!"
-    },
-    {
-     "q": "What is hidden in five Wonka bars?",
-     "type": "find",
-     "o": [
-      "Golden Tickets",
-      "Gold coins",
-      "Secret recipes",
-      "Magic sweets"
-     ],
-     "a": 0,
-     "why": "Five Golden Tickets let the finders visit the factory."
-    },
-    {
-     "q": "How does Charlie get the money for the winning bar?",
-     "type": "find",
-     "o": [
-      "He finds money in the snow",
-      "Grandpa Joe gives it to him",
-      "He wins a race",
-      "He sells his toys"
-     ],
-     "a": 0,
-     "why": "He finds a coin lying in the snow and buys a bar. The second bar has the ticket!",
+     "why": "Dahl shows poverty through food. Little details reveal a lot.",
      "trap": {
-      "1": "Grandpa Joe gives him money for an earlier bar, which doesn't win."
+      "1": "Charlie loves chocolate. That's the point!"
      }
     },
     {
-     "q": "How would you describe Charlie's family?",
-     "type": "infer",
+     "q": "Dahl introduces each ticket winner through a newspaper report before we meet them. Why might he do this?",
+     "type": "analyse",
      "o": [
-      "Very poor but loving",
-      "Rich and spoiled",
-      "Mean to each other",
-      "Famous"
+      "So readers judge each child's bad habit before the tour starts",
+      "To explain how newspapers work",
+      "To make the book longer",
+      "To show the children are famous and good"
      ],
      "a": 0,
-     "why": "They hardly have enough food, but they care about each other."
+     "why": "Augustus is greedy, Veruca spoiled, Violet a gum-chewing show-off, Mike TV-mad. We already expect trouble.",
+     "trap": {
+      "3": "Famous, yes; good, no."
+     }
+    },
+    {
+     "q": "Grandpa Joe leaps out of bed after twenty years. Which word best describes how he feels?",
+     "type": "word",
+     "o": [
+      "Overjoyed",
+      "Nervous",
+      "Confused",
+      "Tired"
+     ],
+     "a": 0,
+     "why": "The ticket fills him with energy and joy.",
+     "trap": {
+      "1": "He might be a bit nervous, but joy is the main feeling."
+     }
+    },
+    {
+     "q": "Charlie finds money in the snow and his first bar has no ticket. Why does Dahl make him nearly give up before the second bar?",
+     "type": "infer",
+     "o": [
+      "To build suspense so the win feels bigger",
+      "To show Charlie is unlucky forever",
+      "To teach readers not to waste money",
+      "To make Charlie seem greedy"
+     ],
+     "a": 0,
+     "why": "The 'almost failed' moment makes the success thrilling.",
+     "trap": {
+      "2": "That's not the point of the scene."
+     },
+     "y6": true
     }
    ],
    "predict": {
@@ -67,8 +77,8 @@
     "o": [
      "They'll get into trouble",
      "They'll win the factory",
-     "They'll be Charlie's best friends",
-     "Nothing"
+     "They'll become Charlie's best friends",
+     "Nothing at all"
     ]
    }
   },
@@ -77,106 +87,132 @@
    "upTo": "the part where Violet turns into a blueberry",
    "qs": [
     {
-     "q": "Who brings Charlie to the factory?",
-     "type": "find",
-     "o": [
-      "Grandpa Joe",
-      "His mum",
-      "His dad",
-      "Grandma Georgina"
-     ],
-     "a": 0,
-     "why": "Grandpa Joe jumps out of bed for the first time in 20 years!"
-    },
-    {
      "q": "What happens to Augustus Gloop?",
      "type": "find",
      "o": [
-      "He falls into the chocolate river and gets sucked up a pipe",
+      "He falls into the chocolate river and is sucked up a pipe",
       "He turns into a blueberry",
-      "He is thrown out by squirrels",
+      "He is thrown down a rubbish chute",
       "He shrinks"
      ],
      "a": 0,
-     "why": "He's too greedy, drinks from the river and falls in."
+     "why": "His greed leads straight to the river."
     },
     {
-     "q": "Who are the Oompa-Loompas?",
-     "type": "find",
+     "q": "Each child's 'accident' matches their bad habit. What does this suggest about Dahl's message?",
+     "type": "analyse",
      "o": [
-      "Tiny workers from Loompaland",
-      "Wonka's children",
-      "Robots",
-      "Elves from the North Pole"
+      "Bad habits bring their own punishment",
+      "Factories are dangerous places",
+      "Wonka planned to hurt the children",
+      "Children should never go on tours"
      ],
      "a": 0,
-     "why": "Wonka rescued them from Loompaland. They love cacao beans."
+     "why": "Greedy Augustus falls into chocolate; gum-crazy Violet chews forbidden gum.",
+     "trap": {
+      "2": "Wonka warns them. They ignore him."
+     }
     },
     {
-     "q": "Why does Violet turn into a blueberry?",
+     "q": "Mrs Beauregarde is more upset about Violet's colour than her safety. What does this suggest about her?",
      "type": "infer",
      "o": [
-      "She chews the experimental gum even though Wonka says no",
-      "She eats too many blueberries",
-      "An Oompa-Loompa paints her",
-      "She falls in a vat"
+      "She cares about appearances more than she should",
+      "She is a doctor",
+      "She is calm in a crisis",
+      "She is cruel to Violet"
      ],
      "a": 0,
-     "why": "She's a gum champion who never listens."
+     "why": "Dahl often makes the parents part of the problem.",
+     "trap": {
+      "3": "Too strong. She's silly, not cruel."
+     }
+    },
+    {
+     "q": "What do the Oompa-Loompas' songs do in the story?",
+     "type": "structure",
+     "o": [
+      "Explain the lesson after each child's downfall",
+      "Tell us what happens next",
+      "Introduce new characters",
+      "Describe the factory rooms"
+     ],
+     "a": 0,
+     "why": "Each song spells out why that child got into trouble."
     }
-   ]
+   ],
+   "predict": {
+    "q": "Who do you think will get into trouble next?",
+    "o": [
+     "Veruca",
+     "Charlie",
+     "Grandpa Joe",
+     "Mike"
+    ]
+   }
   },
   {
    "label": "Part 3: The last child left",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What do the squirrels do to Veruca Salt?",
+     "q": "What do the squirrels decide about Veruca?",
      "type": "find",
      "o": [
-      "Decide she's a bad nut and throw her down the rubbish chute",
-      "Bite her",
-      "Steal her hat",
-      "Turn her into a squirrel"
+      "She is a 'bad nut'",
+      "She is a squirrel too",
+      "She is the winner",
+      "She is too heavy"
      ],
      "a": 0,
-     "why": "She demands a squirrel, and they test her head and find she's a bad nut."
+     "why": "They test her head and throw her down the chute."
     },
     {
-     "q": "What happens to Mike Teavee?",
-     "type": "find",
-     "o": [
-      "He's sent by television and shrinks",
-      "He falls in the river",
-      "He becomes a giant",
-      "He gets stuck in a pipe"
-     ],
-     "a": 0,
-     "why": "He beams himself through Wonka's TV and comes out tiny."
-    },
-    {
-     "q": "What prize does Charlie win?",
-     "type": "find",
-     "o": [
-      "The whole chocolate factory",
-      "A lifetime of chocolate",
-      "A golden car",
-      "A trip to Loompaland"
-     ],
-     "a": 0,
-     "why": "Wonka was looking for a good child to take over the factory."
-    },
-    {
-     "q": "Why does Charlie win?",
+     "q": "Why does Charlie win the factory?",
      "type": "infer",
      "o": [
-      "He's the only one who isn't greedy or naughty",
-      "He's the smartest",
-      "He found the ticket first",
-      "He paid the most"
+      "He's the only child who isn't greedy, spoiled or rude",
+      "He's the cleverest",
+      "He finds the most tickets",
+      "Grandpa Joe asks for it"
      ],
      "a": 0,
-     "why": "Each other child is beaten by their own bad habit."
+     "why": "Wonka wanted an honest, kind child to take over.",
+     "trap": {
+      "1": "Being clever isn't what Wonka tested."
+     }
+    },
+    {
+     "q": "Grandpa Joe secretly drinks Fizzy Lifting Drink with Charlie, yet Charlie still wins. What does this suggest?",
+     "type": "analyse",
+     "o": [
+      "Wonka values Charlie's good heart more than one small mistake",
+      "Wonka didn't notice",
+      "Rules don't matter at all",
+      "Charlie tricked Wonka"
+     ],
+     "a": 0,
+     "why": "In the book they're nearly sliced by a fan but Wonka still picks Charlie.",
+     "trap": {
+      "2": "Too strong. The other children's disasters show rules do matter."
+     },
+     "y6": true
+    },
+    {
+     "q": "Why might Dahl have made the hero a poor boy rather than a rich one?",
+     "type": "purpose",
+     "o": [
+      "To show that goodness matters more than money",
+      "Because poor children are always good",
+      "To make readers feel sorry for the rich children",
+      "Because rich boys don't like chocolate"
+     ],
+     "a": 0,
+     "why": "Dahl contrasts Charlie with spoiled rich kids like Veruca.",
+     "trap": {
+      "1": "Too strong. Dahl says goodness matters, not that all poor kids are good."
+     },
+     "y6": true
     }
    ]
   }
@@ -194,40 +230,44 @@
    "why": "Ticket, Augustus, Violet, factory."
   },
   {
-   "q": "What lesson does the book teach?",
-   "type": "purpose",
+   "q": "Which pair are most alike?",
+   "type": "analyse",
    "o": [
-    "Greed and bad manners get you into trouble",
-    "Always eat chocolate",
-    "Rich people always win",
-    "Never go on trips"
+    "Veruca and her parents, because they always give her what she wants",
+    "Charlie and Mike",
+    "Grandpa Joe and Augustus",
+    "Wonka and Mrs Gloop"
    ],
    "a": 0,
-   "why": "The four naughty children are each punished by their own faults."
+   "why": "Spoiled child, spoiling parents."
   },
   {
-   "q": "Which child watches too much TV?",
-   "type": "find",
+   "q": "Wonka is described as 'eccentric'. Which word means nearly the same?",
+   "type": "word",
    "o": [
-    "Mike Teavee",
-    "Augustus Gloop",
-    "Veruca Salt",
-    "Violet Beauregarde"
+    "Peculiar",
+    "Cruel",
+    "Lazy",
+    "Ordinary"
    ],
    "a": 0,
-   "why": "His name even sounds like 'TV'!"
+   "why": "Eccentric = unusual, odd in a fun way."
   },
   {
-   "q": "Which word best describes Willy Wonka?",
+   "q": "How would you best describe the tone of the book?",
    "type": "infer",
    "o": [
-    "Eccentric (wonderfully odd)",
-    "Boring",
-    "Shy",
-    "Cruel"
+    "Funny but with a serious message underneath",
+    "Completely serious and sad",
+    "Scary all the way through",
+    "Like a factual report"
    ],
    "a": 0,
-   "why": "He's strange, quick and full of surprises."
+   "why": "It's silly AND it teaches a lesson.",
+   "trap": {
+    "2": "There are scary bits, but humour is the main tone."
+   },
+   "y6": true
   }
  ]
 }

@@ -11,61 +11,65 @@
    "upTo": "the part where Grandma drinks the medicine",
    "qs": [
     {
-     "q": "What is Grandma like?",
+     "q": "Grandma tells George that he should eat bugs and slugs. What does this tell us about her?",
      "type": "infer",
      "o": [
-      "Grumpy and mean",
-      "Kind and fun",
-      "Quiet and shy",
-      "Very young"
+      "She enjoys frightening him",
+      "She's a good cook",
+      "She loves nature",
+      "She's joking kindly"
      ],
      "a": 0,
-     "why": "She bosses George and tells him scary things."
+     "why": "She's mean on purpose."
     },
     {
-     "q": "Why does George make a new medicine?",
-     "type": "infer",
+     "q": "George decides to make a medicine to 'fix' Grandma. Is this a good reason?",
+     "type": "analyse",
      "o": [
-      "To change Grandma, because she is so nasty",
-      "Because she is sick",
-      "For a school project",
-      "To sell it"
+      "It's understandable because she's cruel, but it's still dangerous and wrong",
+      "Yes, it's completely right",
+      "No, George is the villain",
+      "He does it by accident"
      ],
      "a": 0,
-     "why": "He decides to make a magic medicine to fix her."
+     "why": "Dahl makes us sympathise, while showing it's risky."
     },
     {
-     "q": "What kind of things go into the medicine?",
+     "q": "Grandma is described as 'grizzly'. What does this mean?",
+     "type": "word",
+     "o": [
+      "Grumpy and complaining",
+      "Hairy like a bear",
+      "Very old",
+      "Tough and strong"
+     ],
+     "a": 0,
+     "why": "'Grizzly' (grumbling) is different from 'grisly' (horrible) or a grizzly bear.",
+     "trap": {
+      "1": "That's a grizzly BEAR."
+     },
+     "y6": true
+    },
+    {
+     "q": "What happens when Grandma drinks the medicine?",
      "type": "find",
      "o": [
-      "Everything he can find: shampoo, paint, animal pills and more",
-      "Only fruit",
-      "Only herbs",
-      "Chocolate"
-     ],
-     "a": 0,
-     "why": "He pours in all sorts from the bathroom, kitchen, shed and laundry."
-    },
-    {
-     "q": "What happens when Grandma drinks it?",
-     "type": "find",
-     "o": [
-      "She grows taller and taller, through the roof",
+      "She grows up through the roof",
       "She turns into a frog",
       "She falls asleep",
       "She becomes kind"
      ],
      "a": 0,
-     "why": "She shoots up through the roof of the farmhouse!"
+     "why": "Whoosh, through the ceiling!"
     }
    ],
    "predict": {
-    "q": "George's dad sees the giant Grandma. What do you think he'll want?",
+    "q": "What do you think the medicine will do to Grandma?",
     "o": [
-     "More medicine for the farm animals",
-     "To call the doctor",
-     "To punish George",
-     "To move house"
+     "Something strange and huge",
+     "Make her nicer",
+     "Nothing",
+     "Make her sleepy"
     ]
    }
   },
@@ -74,52 +78,56 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What does George's father want to do?",
-     "type": "find",
-     "o": [
-      "Make more to grow giant farm animals",
-      "Throw it away",
-      "Sell Grandma",
-      "Call the police"
-     ],
-     "a": 0,
-     "why": "Mr Kranky dreams of feeding the world with giant animals."
-    },
-    {
-     "q": "Why can't George make the same medicine again?",
+     "q": "Why is George's dad so excited?",
      "type": "infer",
      "o": [
-      "He can't remember exactly what went in",
+      "He imagines giant farm animals making him rich",
+      "He loves Grandma",
+      "He wants to be a scientist",
+      "He hates chickens"
+     ],
+     "a": 0,
+     "why": "Mr Kranky sees money."
+    },
+    {
+     "q": "Why do Medicines No. 2 and 3 go wrong?",
+     "type": "infer",
+     "o": [
+      "George can't remember the exact ingredients",
       "The shops are shut",
-      "Grandma drank it all",
-      "His mum stops him"
+      "Grandma swapped them",
+      "Dad mixes them"
      ],
      "a": 0,
-     "why": "Medicines No. 2 and 3 do odd things."
+     "why": "He made No. 1 by chance."
     },
     {
-     "q": "What does Medicine Number Four do?",
-     "type": "find",
+     "q": "Mum doesn't seem sad when Grandma disappears. What might this suggest?",
+     "type": "analyse",
      "o": [
-      "Makes things shrink",
-      "Makes things grow",
-      "Makes things fly",
-      "Makes things talk"
+      "Grandma made everyone's life miserable",
+      "Mum doesn't notice",
+      "Mum caused it",
+      "Mum loves surprises"
      ],
      "a": 0,
-     "why": "It shrinks things instead."
+     "why": "Dahl lets the villain vanish without tears.",
+     "trap": {
+      "2": "Mum didn't do it."
+     },
+     "y6": true
     },
     {
-     "q": "What happens to Grandma at the end?",
-     "type": "find",
+     "q": "The book begins with a warning not to try making George's medicine. Why?",
+     "type": "purpose",
      "o": [
-      "She shrinks away to nothing",
-      "She becomes a baby",
-      "She goes on holiday",
-      "She becomes kind"
+      "Many of the ingredients are poisonous in real life",
+      "To make readers curious",
+      "It's a joke only",
+      "To sell the book"
      ],
      "a": 0,
-     "why": "She drinks No. 4 and disappears."
+     "why": "Dahl is responsible: this is fiction."
     }
    ]
   }
@@ -129,48 +137,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Grandma is horrible to George",
-    "George makes the medicine",
-    "Grandma grows through the roof",
-    "Grandma shrinks away"
+    "Grandma is horrible to George"
    ],
-   "why": "Mean Grandma, medicine, growing, shrinking."
+   "why": "George makes the medicine"
   },
   {
-   "q": "How does George feel at the end?",
+   "q": "How does George change during the story?",
+   "type": "analyse",
+   "o": [
+    "From a bored, bullied boy to someone who takes charge",
+    "From kind to cruel",
+    "From brave to scared",
+    "He doesn't change"
+   ],
+   "a": 0,
+   "why": "He acts instead of waiting."
+  },
+  {
+   "q": "At the end George feels he 'had touched the edge of a magic world'. What does this mean?",
    "type": "infer",
    "o": [
-    "A bit shaken, like he touched something magic",
-    "Very sad",
-    "Bored",
-    "Angry"
+    "He feels something extraordinary happened that he doesn't fully understand",
+    "He touched a magic wall",
+    "He wants to be a magician",
+    "He's dreaming"
    ],
    "a": 0,
-   "why": "He's amazed at what happened."
-  },
-  {
-   "q": "Why shouldn't you copy George?",
-   "type": "purpose",
-   "o": [
-    "Mixing household things is really dangerous",
-    "It's too expensive",
-    "It's boring",
-    "It doesn't work"
-   ],
-   "a": 0,
-   "why": "The book even warns readers not to try it."
-  },
-  {
-   "q": "Which word best describes Mr Kranky's idea?",
-   "type": "infer",
-   "o": [
-    "Excited",
-    "Scared",
-    "Bored",
-    "Sad"
-   ],
-   "a": 0,
-   "why": "He gets carried away with giant chickens!"
+   "why": "He's amazed and a little shaken.",
+   "y6": true
   }
  ]
 }

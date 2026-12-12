@@ -11,43 +11,44 @@
    "upTo": "the part where they arrive at the hotel",
    "qs": [
     {
-     "q": "Who looks after the boy after his parents die?",
-     "type": "find",
-     "o": [
-      "His Norwegian grandmother",
-      "His uncle",
-      "An orphanage",
-      "His teacher"
-     ],
-     "a": 0,
-     "why": "His grandmamma is a former witch-hunter."
-    },
-    {
-     "q": "Which of these is a sign of a witch?",
-     "type": "find",
-     "o": [
-      "She wears gloves to hide claws",
-      "She has blonde hair",
-      "She has a black cat",
-      "She wears a pointy hat"
-     ],
-     "a": 0,
-     "why": "Real witches look like ordinary women but wear gloves and wigs and have square feet with no toes.",
-     "trap": {
-      "2": "That's a story-book witch. Grandma says real ones look ordinary."
-     }
-    },
-    {
-     "q": "Why are witches so dangerous?",
+     "q": "Grandmamma tells the boy real witches look like ordinary women. Why is this so frightening?",
      "type": "infer",
      "o": [
-      "They look just like normal women",
-      "They fly fast",
-      "They are huge",
-      "They shout"
+      "You could never be sure who was a witch",
+      "Ordinary women are scary",
+      "Witches are easy to spot",
+      "She is lying"
      ],
      "a": 0,
-     "why": "You can't easily tell who is a witch."
+     "why": "Danger that hides in plain sight is the scariest."
+    },
+    {
+     "q": "Grandmamma is 'wise'. Which clue best shows this?",
+     "type": "word",
+     "o": [
+      "She teaches the boy exactly how to spot and avoid witches",
+      "She smokes cigars",
+      "She lives in Norway",
+      "She is very old"
+     ],
+     "a": 0,
+     "why": "Wisdom means knowledge and good judgement."
+    },
+    {
+     "q": "Dahl talks directly to readers, warning that a witch could be their own teacher. What is the effect?",
+     "type": "analyse",
+     "o": [
+      "It makes the story feel real and creepier",
+      "It makes readers laugh",
+      "It explains the plot",
+      "It shows Dahl met a witch"
+     ],
+     "a": 0,
+     "why": "Talking straight to 'you' pulls the reader in.",
+     "trap": {
+      "1": "Some readers might laugh, but the main effect is creepiness."
+     },
+     "y6": true
     },
     {
      "q": "Where do the boy and his grandmother go on holiday?",
@@ -56,127 +57,135 @@
       "A hotel in Bournemouth, England",
       "Norway",
       "Paris",
-      "A camping ground"
+      "A campsite"
      ],
      "a": 0,
-     "why": "They stay at the Hotel Magnificent."
+     "why": "The Hotel Magnificent."
     }
-   ],
-   "predict": {
-    "q": "The boy hides in a meeting room at the hotel. Who might come in?",
-    "o": [
-     "Witches",
-     "Teachers",
-     "The police",
-     "Nobody"
-    ]
-   }
+   ]
   },
   {
    "label": "Part 2: The Grand High Witch",
    "upTo": "the part where the boy becomes a mouse",
    "qs": [
     {
-     "q": "What is the witches' plan?",
-     "type": "find",
+     "q": "The witches' meeting pretends to be the RSPCC (for preventing cruelty to children). Why is this clever?",
+     "type": "infer",
      "o": [
-      "Turn all children in England into mice",
-      "Steal all the sweets",
-      "Fly to the moon",
-      "Take over the hotel"
+      "It's the exact opposite of what they do",
+      "It's a real charity",
+      "They want to protect kids",
+      "It's a mistake"
      ],
      "a": 0,
-     "why": "Formula 86 will turn children into mice."
+     "why": "A disguise that hides their real plan."
     },
     {
-     "q": "What is Formula 86?",
-     "type": "word",
+     "q": "How does the boy feel while hiding in the meeting?",
+     "type": "infer",
      "o": [
-      "A delayed-action mouse-maker potion",
-      "A car",
-      "A kind of sweet",
-      "A spell book"
+      "Terrified but trying to stay still",
+      "Excited",
+      "Bored",
+      "Proud"
      ],
      "a": 0,
-     "why": "It makes children turn into mice a little later."
+     "why": "One sniff and he's found!"
     },
     {
-     "q": "Which boy is turned into a mouse first in front of the witches?",
+     "q": "What does Formula 86 do?",
      "type": "find",
      "o": [
-      "Bruno Jenkins",
-      "The narrator",
-      "Billy",
-      "Charlie"
+      "Turns children into mice after a delay",
+      "Makes witches invisible",
+      "Turns adults into cats",
+      "Makes children obey"
      ],
      "a": 0,
-     "why": "Greedy Bruno is used to show it works."
+     "why": "A delayed-action mouse-maker."
     },
     {
-     "q": "How do the witches find the boy?",
-     "type": "find",
+     "q": "Bruno is turned into a mouse and his parents barely care. What is Dahl suggesting?",
+     "type": "analyse",
      "o": [
-      "They smell him",
-      "He sneezes",
-      "He waves",
-      "Bruno tells them"
+      "Some parents value comfort and status over their children",
+      "Mice are better than children",
+      "Bruno deserved it",
+      "Parents always know best"
      ],
      "a": 0,
-     "why": "Witches can smell children, who smell like 'dogs' droppings' to them."
+     "why": "Mr Jenkins worries more about what people will think.",
+     "trap": {
+      "2": "Too harsh. Bruno is greedy, not evil."
+     },
+     "y6": true
     }
-   ]
+   ],
+   "predict": {
+    "q": "The boy is a mouse now. What do you think he'll do?",
+    "o": [
+     "Fight back against the witches",
+     "Hide forever",
+     "Run home to Norway",
+     "Give up"
+    ]
+   }
   },
   {
    "label": "Part 3: The mouse plan",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "How does the mouse-boy defeat the witches?",
-     "type": "find",
-     "o": [
-      "He puts Formula 86 in their soup",
-      "He bites them all",
-      "He calls the police",
-      "He floods the room"
-     ],
-     "a": 0,
-     "why": "He sneaks into the kitchen and pours it into their dinner."
-    },
-    {
-     "q": "What happens to the witches?",
-     "type": "find",
-     "o": [
-      "They all turn into mice",
-      "They fly away",
-      "They go to jail",
-      "They melt"
-     ],
-     "a": 0,
-     "why": "In the dining room, they all become mice and are chased away."
-    },
-    {
-     "q": "What is the boy's next plan with Grandma?",
-     "type": "find",
-     "o": [
-      "Go to the Grand High Witch's castle in Norway to destroy all witches",
-      "Turn back into a boy",
-      "Open a pet shop",
-      "Stay at the hotel"
-     ],
-     "a": 0,
-     "why": "They'll use the formula on all the witches there."
-    },
-    {
-     "q": "How does the boy feel about staying a mouse?",
+     "q": "Why does the boy succeed when the witches are so powerful?",
      "type": "infer",
      "o": [
-      "Happy, because he and Grandma will live about as long as each other",
-      "Very sad",
-      "Angry at Grandma",
-      "He wants to be a cat"
+      "He's small, brave and clever, and they don't expect a mouse",
+      "He's stronger than them",
+      "Grandma does everything",
+      "The witches give up"
      ],
      "a": 0,
-     "why": "A mouse-person lives about nine years, so he won't have to be without her."
+     "why": "Being a mouse helps him sneak in."
+    },
+    {
+     "q": "How are the witches defeated?",
+     "type": "find",
+     "o": [
+      "The boy puts Formula 86 in their soup",
+      "The police arrest them",
+      "They fly away",
+      "A cat chases them"
+     ],
+     "a": 0,
+     "why": "Every witch becomes a mouse."
+    },
+    {
+     "q": "The boy stays a mouse and is happy. Why might Dahl choose this unusual ending?",
+     "type": "analyse",
+     "o": [
+      "It shows love matters more than a normal life: he can stay with Grandma till the end",
+      "He ran out of ideas",
+      "To scare readers",
+      "To show the witches won"
+     ],
+     "a": 0,
+     "why": "A mouse-person lives about nine years, as long as Grandma likely has.",
+     "trap": {
+      "3": "The witches lost."
+     },
+     "y6": true
+    },
+    {
+     "q": "What lesson does the ending teach about being different?",
+     "type": "purpose",
+     "o": [
+      "You can be happy even if you're not like everyone else",
+      "Being different is sad",
+      "Mice are better than people",
+      "Grandparents know everything"
+     ],
+     "a": 0,
+     "why": "He's content with who he is."
     }
    ]
   }
@@ -186,48 +195,46 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "The boy learns how to spot witches",
-    "He hides in the meeting",
-    "He's turned into a mouse",
-    "The witches eat the soup"
+    "Grandmamma teaches the boy about witches"
    ],
-   "why": "Learning, hiding, mouse, soup."
+   "why": "The boy hides in the meeting"
   },
   {
-   "q": "Which word best describes the Grand High Witch?",
+   "q": "Who tells the story, and how does this affect it?",
+   "type": "structure",
+   "o": [
+    "The boy, so we feel his fear and courage first-hand",
+    "Grandma, so we learn the history",
+    "The Grand High Witch, so we understand her",
+    "A narrator outside the story"
+   ],
+   "a": 0,
+   "why": "First person makes it personal and scary."
+  },
+  {
+   "q": "Which word best describes the relationship between the boy and Grandmamma?",
    "type": "infer",
    "o": [
-    "Terrifying",
-    "Friendly",
-    "Clumsy",
-    "Shy"
+    "Devoted",
+    "Distant",
+    "Strict",
+    "Competitive"
    ],
    "a": 0,
-   "why": "She is the most powerful and cruel witch."
+   "why": "They'd do anything for each other.",
+   "y6": true
   },
   {
-   "q": "What makes this ending surprising?",
-   "type": "structure",
+   "q": "Dahl says witches hate children. How does this make readers feel about the boy's victory?",
+   "type": "analyse",
    "o": [
-    "The boy stays a mouse and is happy about it",
-    "He becomes a boy again",
-    "Everyone is turned back",
-    "The witches win"
+    "Cheering, because children win against their worst enemies",
+    "Sad for the witches",
+    "Confused",
+    "Bored"
    ],
    "a": 0,
-   "why": "Most stories would turn him back, but this one doesn't."
-  },
-  {
-   "q": "Who tells the story?",
-   "type": "structure",
-   "o": [
-    "The boy, as 'I'",
-    "Grandma",
-    "The Grand High Witch",
-    "Bruno"
-   ],
-   "a": 0,
-   "why": "It's told in first person by the boy."
+   "why": "It's a children's triumph!"
   }
  ]
 }

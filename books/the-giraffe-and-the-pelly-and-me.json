@@ -11,70 +11,62 @@
    "upTo": "the part where they arrive at the Duke's house",
    "qs": [
     {
-     "q": "What does Billy dream of owning?",
-     "type": "find",
-     "o": [
-      "A sweet shop",
-      "A zoo",
-      "A car",
-      "A castle"
-     ],
-     "a": 0,
-     "why": "He wants to turn the old Grubber building into a sweet shop."
-    },
-    {
-     "q": "Who are the Ladderless Window-Cleaners?",
-     "type": "find",
-     "o": [
-      "A Giraffe, a Pelican and a Monkey",
-      "Three brothers",
-      "Some robots",
-      "Billy's family"
-     ],
-     "a": 0,
-     "why": "The Giraffe's neck is the ladder, the Pelly's beak is the bucket and the Monkey cleans."
-    },
-    {
-     "q": "Why don't they need a ladder?",
+     "q": "Billy dreams of turning the old Grubber into a sweet shop. What does this tell us about Billy?",
      "type": "infer",
      "o": [
-      "The Giraffe's long neck reaches the windows",
-      "They can fly",
-      "They clean from inside",
-      "The windows are low"
+      "He's imaginative and has big dreams",
+      "He's greedy",
+      "He's lazy",
+      "He's rich"
      ],
      "a": 0,
-     "why": "She can stretch her neck up high."
+     "why": "It's his heart's wish."
     },
     {
-     "q": "Who wants their windows cleaned?",
-     "type": "find",
+     "q": "Each animal has a body that suits its job. What does this suggest?",
+     "type": "analyse",
      "o": [
-      "The Duke of Hampshire",
-      "The Queen",
-      "Billy's mum",
-      "A farmer"
+      "Everyone has a special skill to offer a team",
+      "Animals are better than ladders",
+      "Giraffes are the most useful animal",
+      "Jobs should be done alone"
      ],
      "a": 0,
-     "why": "His house has 677 windows!"
+     "why": "Neck, beak and quick hands."
+    },
+    {
+     "q": "The company is called the Ladderless Window-Cleaners. What does 'ladderless' mean?",
+     "type": "word",
+     "o": [
+      "Without ladders",
+      "With many ladders",
+      "With broken ladders",
+      "With tall ladders"
+     ],
+     "a": 0,
+     "why": "'-less' means without."
+    },
+    {
+     "q": "The story is partly told in rhyming songs. What does this add?",
+     "type": "purpose",
+     "o": [
+      "A playful, fun tone that suits younger readers",
+      "Facts about animals",
+      "A serious mood",
+      "A mystery"
+     ],
+     "a": 0,
+     "why": "The songs make it lively.",
+     "y6": true
     }
-   ],
-   "predict": {
-    "q": "They're cleaning a huge house at night. What might they see?",
-    "o": [
-     "A burglar",
-     "A ghost",
-     "A party",
-     "Nothing"
-    ]
-   }
+   ]
   },
   {
    "label": "Part 2: The burglar",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What do they see through a window?",
+     "q": "What do they see through the Duke's window?",
      "type": "find",
      "o": [
       "A burglar stealing the Duchess's jewels",
@@ -83,43 +75,44 @@
       "A tiger"
      ],
      "a": 0,
-     "why": "A thief, the Cobra, is stealing jewels."
+     "why": "The Cobra!"
     },
     {
-     "q": "How do they catch the burglar?",
-     "type": "find",
+     "q": "Why does the Duke reward them so generously?",
+     "type": "infer",
      "o": [
-      "The Pelly scoops him into his beak",
-      "They tie him up",
-      "They chase him",
-      "They call the police and wait"
+      "They saved his family's treasures",
+      "They clean very fast",
+      "He feels sorry for them",
+      "They ask for money"
      ],
      "a": 0,
-     "why": "Pelly snaps him up in his huge beak."
+     "why": "Gratitude for a brave act."
     },
     {
-     "q": "What reward do the animals get?",
-     "type": "find",
+     "q": "Billy gets his sweet shop through helping others, not by working for money. What is Dahl suggesting?",
+     "type": "analyse",
      "o": [
-      "A home and job at the Duke's house, with food",
-      "Lots of jewels",
-      "A car",
-      "Nothing"
+      "Kindness and courage can bring good things",
+      "Money is evil",
+      "Luck is everything",
+      "Children shouldn't work"
      ],
      "a": 0,
-     "why": "The Duke gives them work and the Pelly gets fish forever."
+     "why": "The good deed leads to the reward.",
+     "y6": true
     },
     {
-     "q": "What does Billy get?",
-     "type": "find",
+     "q": "How does Billy feel at the end?",
+     "type": "infer",
      "o": [
-      "The sweet shop he dreamed of",
-      "A new bike",
-      "A medal",
-      "A pet monkey"
+      "His dream has come true",
+      "Disappointed",
+      "Worried",
+      "Bored"
      ],
      "a": 0,
-     "why": "The Duke buys the Grubber for Billy."
+     "why": "The Grubber becomes the sweet shop."
     }
    ]
   }
@@ -129,48 +122,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Billy dreams of a sweet shop",
-    "He meets the window cleaners",
-    "They catch a burglar",
-    "Billy gets the sweet shop"
+    "Billy dreams of a sweet shop"
    ],
-   "why": "Dream, meeting, burglar, reward."
+   "why": "He meets the window cleaners"
   },
   {
-   "q": "What makes each animal useful?",
-   "type": "infer",
-   "o": [
-    "Each has a special body part that helps the team",
-    "They can all fly",
-    "They can talk to people",
-    "They are strong"
-   ],
-   "a": 0,
-   "why": "Neck, beak and quick hands."
-  },
-  {
-   "q": "Who tells the story?",
+   "q": "Who is 'Me' in the title?",
    "type": "structure",
    "o": [
-    "Billy",
+    "Billy, who tells the story",
     "The Duke",
-    "The Giraffe",
-    "The Pelly"
+    "The Monkey",
+    "Roald Dahl"
    ],
    "a": 0,
-   "why": "Billy is the 'me' in the title!"
+   "why": "First person narrator."
   },
   {
-   "q": "What is the book's message?",
-   "type": "purpose",
+   "q": "Which word best describes the friendship between Billy and the animals?",
+   "type": "infer",
    "o": [
-    "Teamwork and kindness are rewarded",
-    "Burglars always win",
-    "Dreams never come true",
-    "Animals can't work"
+    "Loyal",
+    "Competitive",
+    "Distant",
+    "Bossy"
    ],
    "a": 0,
-   "why": "The friends help each other and get rewarded."
+   "why": "They stick together through everything.",
+   "y6": true
   }
  ]
 }

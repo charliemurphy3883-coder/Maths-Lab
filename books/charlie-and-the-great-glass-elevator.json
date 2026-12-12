@@ -14,49 +14,53 @@
      "q": "Where does the Great Glass Elevator go at the start?",
      "type": "find",
      "o": [
-      "Up into space",
-      "Under the sea",
+      "Into orbit around the Earth",
+      "To the bottom of the sea",
       "To Loompaland",
       "Back to Charlie's house"
      ],
      "a": 0,
-     "why": "It shoots so high it goes into orbit around the Earth."
+     "why": "It shoots so high it goes into space."
     },
     {
-     "q": "Who is with Wonka in the elevator?",
-     "type": "find",
+     "q": "The President of the USA thinks the elevator is an enemy spaceship. What does this show about him?",
+     "type": "infer",
      "o": [
-      "Charlie and his whole family, including the grandparents in bed",
-      "Only Charlie",
-      "The Oompa-Loompas",
-      "The other ticket winners"
+      "He jumps to conclusions",
+      "He is very clever",
+      "He likes Wonka",
+      "He's never seen a lift"
      ],
      "a": 0,
-     "why": "Wonka brings the whole family, bed and all."
+     "why": "He panics and blames spies without checking."
     },
     {
-     "q": "What is the Space Hotel?",
-     "type": "find",
+     "q": "Why does Dahl make the President and his advisers so silly?",
+     "type": "purpose",
      "o": [
-      "A new American hotel in space",
-      "Wonka's secret base",
-      "A planet",
-      "A spaceship of aliens"
+      "To poke fun at powerful adults",
+      "To teach how governments work",
+      "To show America is dangerous",
+      "Because they are the real villains"
      ],
      "a": 0,
-     "why": "America has just built the Space Hotel USA."
+     "why": "Dahl loves making important grown-ups look ridiculous.",
+     "trap": {
+      "3": "The Knids are the real danger."
+     }
     },
     {
-     "q": "Who thinks the elevator is from enemies?",
-     "type": "find",
+     "q": "The grandparents complain all the way into space. How does this affect the mood?",
+     "type": "infer",
      "o": [
-      "The American President and astronauts",
-      "The Oompa-Loompas",
-      "Grandpa Joe",
-      "The Knids"
+      "It adds humour even in tense moments",
+      "It makes the story frightening",
+      "It makes the reader feel sorry for them",
+      "It slows the action to a stop"
      ],
      "a": 0,
-     "why": "The Americans think Wonka's group are spies."
+     "why": "Grumbling in a crisis is funny!",
+     "y6": true
     }
    ],
    "predict": {
@@ -74,40 +78,52 @@
    "upTo": "the part where they get back to the factory",
    "qs": [
     {
-     "q": "What are Vermicious Knids?",
-     "type": "find",
-     "o": [
-      "Shape-changing monsters from space",
-      "Tiny sweets",
-      "Friendly aliens",
-      "Astronauts"
-     ],
-     "a": 0,
-     "why": "They're slimy egg-shaped monsters that can change shape."
-    },
-    {
-     "q": "How does the elevator help the Americans?",
-     "type": "find",
-     "o": [
-      "It tows the astronauts' capsule away from the Knids",
-      "It feeds them",
-      "It fights with lasers",
-      "It phones the President"
-     ],
-     "a": 0,
-     "why": "They hook on and pull it to safety, though the Knids chase them."
-    },
-    {
-     "q": "What does 'vermicious' sound like it means?",
+     "q": "'Vermicious' is a made-up word. Which real words does it sound like?",
      "type": "word",
      "o": [
-      "Nasty and dangerous",
-      "Kind and gentle",
-      "Small and cute",
-      "Fast and shiny"
+      "Vermin and vicious",
+      "Very and curious",
+      "Verb and delicious",
+      "Vermont and nervous"
      ],
      "a": 0,
-     "why": "It sounds like 'vermin' and 'vicious'. Wonka made the word up!"
+     "why": "Dahl blends real words to make his invented ones feel right."
+    },
+    {
+     "q": "Why do the Knids attack the Space Hotel?",
+     "type": "infer",
+     "o": [
+      "They are dangerous creatures who attack anything nearby",
+      "They want to make friends",
+      "The astronauts attack first",
+      "Wonka sends them"
+     ],
+     "a": 0,
+     "why": "They're simply nasty monsters."
+    },
+    {
+     "q": "Wonka saves the Americans who had insulted him. What does this suggest about him?",
+     "type": "analyse",
+     "o": [
+      "He does the right thing even for people who are rude to him",
+      "He wants a reward",
+      "He likes fighting",
+      "He didn't hear them"
+     ],
+     "a": 0,
+     "why": "Being kind to the ungrateful is a theme in Dahl.",
+     "trap": {
+      "1": "Nothing suggests he wants a reward."
+     },
+     "y6": true
+    },
+    {
+     "q": "Put these events in order.",
+     "type": "order",
+     "items": [
+      "The elevator flies into space"
+     ],
+     "why": "They see the Space Hotel"
     }
    ]
   },
@@ -116,103 +132,97 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What does Wonka-Vite do?",
+     "q": "What does each Wonka-Vite pill do?",
      "type": "find",
      "o": [
-      "Makes you younger",
-      "Makes you taller",
+      "Takes away 20 years",
+      "Adds 20 years",
       "Makes you fly",
       "Makes you invisible"
      ],
      "a": 0,
-     "why": "Each pill takes away 20 years."
+     "why": "Take too many and you vanish!"
     },
     {
-     "q": "Why do the grandparents get into trouble?",
+     "q": "Why do the grandparents take too many pills?",
      "type": "infer",
      "o": [
-      "They take too many pills because they're greedy",
-      "Wonka tricks them",
-      "Charlie pushes them",
-      "The Knids attack them"
+      "They're greedy to be young again",
+      "Wonka tells them to",
+      "They can't read the label",
+      "Charlie tricks them"
      ],
      "a": 0,
-     "why": "They grab the bottle and take far too many."
+     "why": "Each wants to be younger than the others."
     },
     {
-     "q": "What happens to Grandma Georgina?",
-     "type": "find",
+     "q": "How is the grandparents' mistake like the children's in the first book?",
+     "type": "analyse",
      "o": [
-      "She becomes 'Minus Two' and disappears",
-      "She becomes a baby",
-      "She turns into a Knid",
-      "She flies away"
+      "Greed gets them into trouble",
+      "They fall into rivers",
+      "They are rude to Wonka",
+      "They both win something"
      ],
      "a": 0,
-     "why": "She takes so many she goes below zero years old!"
+     "why": "Same lesson, different characters!"
     },
     {
-     "q": "How do they bring Grandma Georgina back?",
-     "type": "find",
+     "q": "Why does Dahl include 'Minusland', a place for people who have gone below zero?",
+     "type": "purpose",
      "o": [
-      "Vita-Wonk, which makes you older",
-      "A magic spell",
-      "They wait a year",
-      "They phone the President"
+      "To show the silly, dangerous result of greed in an imaginative way",
+      "To teach maths with negative numbers",
+      "To scare readers about ageing",
+      "To make Wonka seem cruel"
      ],
      "a": 0,
-     "why": "Wonka and Charlie travel to Minusland with Vita-Wonk."
+     "why": "It's a funny invention that still teaches a lesson.",
+     "trap": {
+      "1": "Clever link, but the main purpose is the story's lesson."
+     },
+     "y6": true
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "Put these events in order.",
-   "type": "order",
-   "items": [
-    "The elevator flies into space",
-    "They meet the Vermicious Knids",
-    "They get back to the factory",
-    "The grandparents take Wonka-Vite"
-   ],
-   "why": "Space, Knids, factory, Wonka-Vite."
-  },
-  {
-   "q": "Which is the opposite of Wonka-Vite?",
-   "type": "find",
+   "q": "Which book is MORE about adventure and LESS about a lesson for children?",
+   "type": "analyse",
    "o": [
-    "Vita-Wonk",
-    "Fizzy Lifting Drink",
-    "Knid juice",
-    "Everlasting Gobstopper"
+    "Great Glass Elevator, because space and monsters take centre stage",
+    "Chocolate Factory, because it's set in a factory",
+    "Both are exactly the same",
+    "Neither has any adventure"
    ],
    "a": 0,
-   "why": "Wonka-Vite makes you younger; Vita-Wonk makes you older."
+   "why": "The sequel spends more time on wild adventure."
   },
   {
-   "q": "Is this book the first or second about Charlie?",
-   "type": "structure",
+   "q": "How do Charlie and Wonka work together in this book?",
+   "type": "infer",
    "o": [
-    "Second",
-    "First",
-    "Third",
-    "It's a stand-alone"
+    "Like partners, with Charlie sometimes having good ideas",
+    "Like teacher and naughty student",
+    "Like enemies",
+    "They never speak"
    ],
    "a": 0,
-   "why": "It carries on from Charlie and the Chocolate Factory."
+   "why": "Charlie is becoming Wonka's heir."
   },
   {
-   "q": "What lesson do the grandparents learn?",
-   "type": "purpose",
+   "q": "The grandparents are called 'crotchety'. What does this mean?",
+   "type": "word",
    "o": [
-    "Being greedy can go badly wrong",
-    "Space is boring",
-    "Always trust aliens",
-    "Never eat sweets"
+    "Grumpy and easily annoyed",
+    "Very old",
+    "Hard of hearing",
+    "Sleepy"
    ],
    "a": 0,
-   "why": "Taking too much Wonka-Vite causes chaos."
+   "why": "They complain constantly.",
+   "y6": true
   }
  ]
 }

@@ -11,52 +11,59 @@
    "upTo": "the part where Matilda starts school",
    "qs": [
     {
-     "q": "What can Matilda do that's amazing for her age?",
-     "type": "find",
-     "o": [
-      "Read big books and do hard sums",
-      "Fly",
-      "Talk to animals",
-      "Run very fast"
-     ],
-     "a": 0,
-     "why": "She teaches herself to read and reads grown-up novels at four."
-    },
-    {
-     "q": "Where does Matilda go to get books?",
-     "type": "find",
-     "o": [
-      "The public library",
-      "Her dad's office",
-      "School",
-      "A bookshop she owns"
-     ],
-     "a": 0,
-     "why": "Mrs Phelps at the library helps her choose books."
-    },
-    {
-     "q": "How does Mr Wormwood cheat people?",
-     "type": "find",
-     "o": [
-      "He sells second-hand cars with tricks like sawdust in the gearbox",
-      "He steals wallets",
-      "He sells fake jewellery",
-      "He lies about the weather"
-     ],
-     "a": 0,
-     "why": "He tricks customers so his old cars seem better."
-    },
-    {
-     "q": "Why does Matilda play tricks on her parents?",
+     "q": "Matilda reads grown-up novels at four, but her parents call her stupid. What does this show?",
      "type": "infer",
      "o": [
-      "To get back at them for being mean",
-      "Because she's bored",
-      "They ask her to",
-      "For a school project"
+      "Her parents don't notice or value her",
+      "Her parents are joking",
+      "Matilda is showing off",
+      "Her parents can't read"
      ],
      "a": 0,
-     "why": "They call her stupid and ignore her, so she punishes them."
+     "why": "They're too busy with TV and money to see her.",
+     "trap": {
+      "3": "They can read; they just don't care about books."
+     }
+    },
+    {
+     "q": "Matilda punishes her parents with tricks like glue in her dad's hat. Is she right to?",
+     "type": "analyse",
+     "o": [
+      "Her tricks are naughty but feel fair because her parents are unkind first",
+      "Yes, tricks are always fine",
+      "No, she is the villain",
+      "She does it by accident"
+     ],
+     "a": 0,
+     "why": "Dahl makes us cheer, but we know tricks aren't usually OK.",
+     "trap": {
+      "2": "Too strong. Readers are clearly meant to be on her side."
+     }
+    },
+    {
+     "q": "Who helps Matilda find books at the library?",
+     "type": "find",
+     "o": [
+      "Mrs Phelps",
+      "Miss Honey",
+      "Mrs Wormwood",
+      "Lavender"
+     ],
+     "a": 0,
+     "why": "The kind librarian."
+    },
+    {
+     "q": "Mr Wormwood is a 'crook'. In this story, what does that mean?",
+     "type": "word",
+     "o": [
+      "Someone who cheats people for money",
+      "A bent stick",
+      "A bank manager",
+      "A car mechanic"
+     ],
+     "a": 0,
+     "why": "He sells broken cars with tricks.",
+     "y6": true
     }
    ],
    "predict": {
@@ -74,40 +81,46 @@
    "upTo": "the part where Matilda first moves the glass",
    "qs": [
     {
-     "q": "Who is Matilda's kind teacher?",
-     "type": "find",
+     "q": "Why does Miss Honey go to see Matilda's parents?",
+     "type": "infer",
      "o": [
-      "Miss Honey",
-      "Miss Trunchbull",
-      "Mrs Phelps",
-      "Mrs Wormwood"
+      "She believes Matilda is gifted and deserves help",
+      "Matilda is naughty",
+      "She wants to buy a car",
+      "The Trunchbull sends her"
      ],
      "a": 0,
-     "why": "Miss Honey sees how clever Matilda is."
+     "why": "Her parents don't care."
     },
     {
-     "q": "What did Miss Trunchbull do to Amanda Thripp?",
-     "type": "find",
+     "q": "Compare Miss Honey and Miss Trunchbull. Which statement is best?",
+     "type": "analyse",
      "o": [
-      "Threw her by her pigtails",
-      "Locked her in a cupboard",
-      "Made her eat cake",
-      "Sent her home"
+      "One sees the best in children; the other sees children as pests",
+      "Both are strict but fair",
+      "Both care deeply about Matilda",
+      "Miss Honey is braver than Miss Trunchbull"
      ],
      "a": 0,
-     "why": "She swung her round like a hammer throw and flung her over the fence."
+     "why": "They're opposites.",
+     "trap": {
+      "3": "Miss Honey is actually quite scared at first."
+     }
     },
     {
-     "q": "What did Bruce Bogtrotter have to do?",
-     "type": "find",
+     "q": "Why does Dahl include the Bruce Bogtrotter cake scene?",
+     "type": "purpose",
      "o": [
-      "Eat a whole giant chocolate cake",
-      "Run around the school",
-      "Write lines",
-      "Stand on one leg"
+      "To show the Trunchbull's cruelty and the children's courage",
+      "To explain how to make chocolate cake",
+      "To show Bruce is greedy",
+      "To make readers hungry"
      ],
      "a": 0,
-     "why": "He stole a slice, so she made him eat the whole cake. He did!"
+     "why": "The class cheers Bruce on, standing together.",
+     "trap": {
+      "2": "He did take a slice, but the scene is about the Trunchbull."
+     }
     },
     {
      "q": "How does Matilda knock over the glass?",
@@ -116,10 +129,10 @@
       "With the power of her eyes",
       "With a stick",
       "She kicks the table",
-      "She sneezes"
+      "A newt does it"
      ],
      "a": 0,
-     "why": "She feels a strange power and tips it over by staring."
+     "why": "A strange power!"
     }
    ]
   },
@@ -128,52 +141,57 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What is Miss Honey's secret?",
-     "type": "find",
+     "q": "Why is Miss Honey poor even though she's a teacher?",
+     "type": "infer",
      "o": [
-      "Trunchbull is her aunt and took her house and money",
-      "She is Matilda's sister",
-      "She is a witch",
-      "She is very rich"
+      "Her aunt, the Trunchbull, took her money and her house",
+      "Teachers aren't paid",
+      "She spends it all on books",
+      "She gave it to Matilda"
      ],
      "a": 0,
-     "why": "Her aunt, the Trunchbull, treated her cruelly and kept her father's house."
+     "why": "Her aunt cheated her."
     },
     {
-     "q": "How does Matilda scare the Trunchbull away?",
-     "type": "find",
+     "q": "Matilda uses her powers to help Miss Honey, not herself. What does this show?",
+     "type": "analyse",
      "o": [
-      "She uses her powers to write on the board as Magnus's ghost",
-      "She tells the police",
-      "She puts glue on her chair",
-      "She calls her parents"
+      "She uses her gift to fight unfairness",
+      "She wants to be famous",
+      "She doesn't know how else to use it",
+      "She's scared of the Trunchbull"
      ],
      "a": 0,
-     "why": "The chalk writes a message from Miss Honey's dead father, Magnus."
+     "why": "Matilda hates injustice.",
+     "trap": {
+      "1": "She hides her power. She doesn't want fame."
+     },
+     "y6": true
     },
     {
-     "q": "Where do the Wormwoods go at the end?",
-     "type": "find",
+     "q": "Why are Matilda's parents happy to let her live with Miss Honey?",
+     "type": "infer",
      "o": [
-      "To Spain",
-      "To jail",
-      "To Miss Honey's house",
-      "To the library"
+      "They're fleeing and never really wanted her",
+      "Matilda begs them",
+      "Miss Honey pays them",
+      "The police force them"
      ],
      "a": 0,
-     "why": "They have to flee because of Mr Wormwood's crooked deals."
+     "why": "They barely notice she's gone."
     },
     {
-     "q": "Who does Matilda live with at the end?",
-     "type": "find",
+     "q": "Matilda loses her powers at the end. Why might Dahl have done this?",
+     "type": "purpose",
      "o": [
-      "Miss Honey",
-      "Mrs Phelps",
-      "The Trunchbull",
-      "Her brother"
+      "Her brain is now busy with challenging work, so the power isn't needed",
+      "To punish her",
+      "To show magic is bad",
+      "He forgot about them"
      ],
      "a": 0,
-     "why": "Her parents happily let her stay with Miss Honey."
+     "why": "Miss Honey thinks her bored mind needed an outlet.",
+     "y6": true
     }
    ]
   }
@@ -183,48 +201,52 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Matilda teaches herself to read",
-    "She starts school with Miss Honey",
-    "She tips the glass with her eyes",
-    "The Trunchbull runs away"
+    "Matilda teaches herself to read"
    ],
-   "why": "Reading, school, glass, Trunchbull gone."
+   "why": "She starts school with Miss Honey"
   },
   {
-   "q": "Which word best describes Miss Trunchbull?",
+   "q": "What is the strongest message of the book?",
+   "type": "analyse",
+   "o": [
+    "Children deserve to be treated with respect",
+    "Never trust teachers",
+    "Magic solves everything",
+    "Reading is dangerous"
+   ],
+   "a": 0,
+   "why": "Dahl sides with clever, ignored children.",
+   "trap": {
+    "1": "Miss Honey is a teacher who helps!"
+   }
+  },
+  {
+   "q": "The Trunchbull is called a 'tyrant'. What is a tyrant?",
+   "type": "word",
+   "o": [
+    "A cruel ruler who uses power unfairly",
+    "A type of dinosaur",
+    "A sports coach",
+    "A school inspector"
+   ],
+   "a": 0,
+   "why": "She rules the school by fear."
+  },
+  {
+   "q": "Which detail BEST shows that Matilda is brave?",
    "type": "infer",
    "o": [
-    "A bully",
-    "Gentle",
-    "Shy",
-    "Funny"
+    "She stands up to the Trunchbull to protect her friends and teacher",
+    "She reads lots of books",
+    "She goes to the library alone",
+    "She plays tricks at home"
    ],
    "a": 0,
-   "why": "She hurts and scares children."
-  },
-  {
-   "q": "Why does Matilda lose her powers at the end?",
-   "type": "infer",
-   "o": [
-    "Her brain is busy with hard school work now",
-    "Trunchbull takes them",
-    "She's sick",
-    "She gives them away"
-   ],
-   "a": 0,
-   "why": "Miss Honey thinks her mind needed something to do before."
-  },
-  {
-   "q": "What does the book say about reading?",
-   "type": "purpose",
-   "o": [
-    "Books can open up your world",
-    "Reading is a waste of time",
-    "TV is better than books",
-    "Only grown-ups should read"
-   ],
-   "a": 0,
-   "why": "Books help Matilda escape and grow."
+   "why": "Facing the scariest adult in the book takes real courage.",
+   "trap": {
+    "2": "Independent, yes, but not the best evidence of bravery."
+   },
+   "y6": true
   }
  ]
 }

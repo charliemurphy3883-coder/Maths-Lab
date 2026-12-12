@@ -11,63 +11,61 @@
    "upTo": "the part where Mrs Twit floats away on balloons",
    "qs": [
     {
-     "q": "What is in Mr Twit's beard?",
-     "type": "find",
-     "o": [
-      "Bits of old food",
-      "Birds",
-      "Money",
-      "Flowers"
-     ],
-     "a": 0,
-     "why": "He never washes it, so it's full of old scraps."
-    },
-    {
-     "q": "What trick does Mrs Twit play with the spaghetti?",
-     "type": "find",
-     "o": [
-      "She puts worms in it",
-      "She puts glue in it",
-      "She makes it blue",
-      "She hides a frog in it"
-     ],
-     "a": 0,
-     "why": "Wormy spaghetti!"
-    },
-    {
-     "q": "How does Mr Twit trick Mrs Twit into thinking she has 'the Shrinks'?",
-     "type": "find",
-     "o": [
-      "He adds tiny bits of wood to her walking stick",
-      "He shrinks her clothes in the wash",
-      "He uses magic",
-      "He moves the furniture"
-     ],
-     "a": 0,
-     "why": "Her stick gets longer so she thinks she's shrinking."
-    },
-    {
-     "q": "What does the book say happens to people who think ugly thoughts?",
+     "q": "Dahl says ugly thoughts show on your face. What is the purpose of this idea?",
      "type": "purpose",
      "o": [
-      "Their face slowly becomes ugly",
-      "They become rich",
-      "Nothing",
-      "They get cleverer"
+      "To teach that kindness makes you beautiful",
+      "To describe make-up",
+      "To explain how faces grow",
+      "To make fun of old people"
      ],
      "a": 0,
-     "why": "If you have good thoughts, they shine out of your face."
+     "why": "'If you have good thoughts they will shine out of your face.'"
+    },
+    {
+     "q": "Mr and Mrs Twit play endless tricks on each other. What does this show about their marriage?",
+     "type": "infer",
+     "o": [
+      "They seem to enjoy being cruel to each other",
+      "They are very happy",
+      "They are bored",
+      "They are trying to be friends"
+     ],
+     "a": 0,
+     "why": "Neither will ever be kind."
+    },
+    {
+     "q": "The Twits are 'revolting'. Which word means nearly the same?",
+     "type": "word",
+     "o": [
+      "Disgusting",
+      "Rebellious",
+      "Turning",
+      "Clever"
+     ],
+     "a": 0,
+     "why": "Dahl uses this word on purpose to make us squirm.",
+     "trap": {
+      "1": "'Revolting' CAN mean rebelling, but not here."
+     }
+    },
+    {
+     "q": "Mr Twit's beard is full of old food. Why does Dahl spend so long describing it?",
+     "type": "analyse",
+     "o": [
+      "To make readers disgusted and so dislike him from the start",
+      "To show Mr Twit is a good cook",
+      "To teach about beards",
+      "To fill the page"
+     ],
+     "a": 0,
+     "why": "Gross details make the villain memorable.",
+     "trap": {
+      "3": "Dahl chooses every detail with a purpose."
+     },
+     "y6": true
     }
-   ],
-   "predict": {
-    "q": "What do you think the Twits will do next?",
-    "o": [
-     "More nasty tricks on others",
-     "Become kind",
-     "Move to the city",
-     "Go on holiday"
-    ]
-   }
+   ]
   },
   {
    "label": "Part 2: The monkeys and the birds",
@@ -77,63 +75,76 @@
      "q": "How does Mr Twit catch birds?",
      "type": "find",
      "o": [
-      "He paints glue on the Big Dead Tree",
+      "With glue on the Big Dead Tree",
       "With a net",
       "With a cage",
       "With seeds"
      ],
      "a": 0,
-     "why": "He uses HUGTIGHT glue to make Bird Pie."
+     "why": "Hugtight glue for Bird Pie."
     },
     {
-     "q": "Who are the Muggle-Wumps?",
-     "type": "find",
+     "q": "The Muggle-Wumps are forced to stand on their heads all day. How do they feel?",
+     "type": "infer",
      "o": [
-      "Monkeys forced to stand on their heads",
-      "The Twits' children",
-      "Birds",
-      "Neighbours"
+      "Miserable and desperate to escape",
+      "Proud to be in a circus",
+      "Happy and playful",
+      "Lazy"
      ],
      "a": 0,
-     "why": "Mr Twit trains them to be an upside-down monkey circus."
+     "why": "They long to go home to Africa."
     },
     {
-     "q": "Who helps the Muggle-Wumps talk to the birds?",
-     "type": "find",
+     "q": "How do the animals' tricks mirror the Twits' own tricks?",
+     "type": "analyse",
      "o": [
-      "The Roly-Poly Bird",
-      "Mr Twit",
-      "A frog",
-      "A cat"
+      "They use the Twits' own cruel methods, like glue, against them",
+      "They use magic",
+      "They copy the police",
+      "They are much kinder"
      ],
      "a": 0,
-     "why": "He speaks monkey and bird."
+     "why": "The glue that trapped birds now traps the Twits."
     },
     {
-     "q": "How do the animals trick the Twits?",
-     "type": "find",
+     "q": "The Roly-Poly Bird speaks both monkey and bird. Why is he important to the plan?",
+     "type": "infer",
      "o": [
-      "They glue the furniture to the ceiling",
-      "They lock them out",
-      "They steal their car",
-      "They call the police"
+      "He lets the two groups communicate and work together",
+      "He's the strongest",
+      "He owns the glue",
+      "He scares the Twits"
      ],
      "a": 0,
-     "why": "The Twits think they're upside down and stand on their heads."
+     "why": "Without him, the team couldn't form.",
+     "y6": true
     },
     {
-     "q": "What happens to the Twits at the end?",
-     "type": "find",
+     "q": "What is the main message of the ending?",
+     "type": "purpose",
      "o": [
-      "They get the Dreaded Shrinks and disappear",
-      "They say sorry",
-      "They move away",
-      "They turn into monkeys"
+      "Cruel people end up trapped by their own cruelty",
+      "Glue is dangerous",
+      "Never live in the countryside",
+      "Animals are smarter than humans"
      ],
      "a": 0,
-     "why": "Glued on their heads, they shrink away to nothing!"
+     "why": "The Twits shrink away, beaten by their own tricks.",
+     "trap": {
+      "3": "Too strong. The lesson is about cruelty."
+     }
     }
-   ]
+   ],
+   "predict": {
+    "q": "How do you think the animals might get their revenge?",
+    "o": [
+     "Tricking the Twits",
+     "Running away",
+     "Calling the police",
+     "Asking politely"
+    ]
+   }
   }
  ],
  "final": [
@@ -141,48 +152,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mrs Twit puts worms in spaghetti",
-    "Mr Twit glues the tree",
-    "The animals glue furniture to the ceiling",
-    "The Twits shrink away"
+    "Mrs Twit hides worms in the spaghetti"
    ],
-   "why": "Spaghetti, glue tree, ceiling, shrinking."
+   "why": "Mr Twit glues the tree"
   },
   {
-   "q": "Which word best describes the Twits?",
-   "type": "infer",
+   "q": "Which statement best compares the Twits with the animals?",
+   "type": "analyse",
    "o": [
-    "Horrible",
-    "Generous",
-    "Shy",
+    "The Twits are selfish and alone; the animals win by working together",
+    "The animals are crueller",
+    "They are equally kind",
+    "The Twits are smarter"
+   ],
+   "a": 0,
+   "why": "Teamwork beats cruelty.",
+   "y6": true
+  },
+  {
+   "q": "What does 'dreaded' mean in 'the Dreaded Shrinks'?",
+   "type": "word",
+   "o": [
+    "Greatly feared",
+    "Funny",
+    "Sleepy",
     "Brave"
    ],
    "a": 0,
-   "why": "They're mean to each other and to animals."
-  },
-  {
-   "q": "Why do the animals win?",
-   "type": "infer",
-   "o": [
-    "They work together",
-    "They are bigger",
-    "They have magic",
-    "The police help"
-   ],
-   "a": 0,
-   "why": "Monkeys and birds team up."
-  },
-  {
-   "q": "What is the author's message?",
-   "type": "purpose",
-   "o": [
-    "Being cruel comes back to bite you",
-    "Beards are great",
-    "Always eat spaghetti",
-    "Never keep pets"
-   ],
-   "a": 0,
-   "why": "The Twits' meanness ends up beating them."
+   "why": "Something everyone fears."
   }
  ]
 }

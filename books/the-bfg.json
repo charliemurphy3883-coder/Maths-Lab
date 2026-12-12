@@ -11,55 +11,56 @@
    "upTo": "the part where they arrive in Giant Country",
    "qs": [
     {
-     "q": "Where does Sophie live at the start?",
-     "type": "find",
-     "o": [
-      "In an orphanage",
-      "With her grandma",
-      "In a castle",
-      "On a farm"
-     ],
-     "a": 0,
-     "why": "She lives in an orphanage run by the cruel Mrs Clonkers."
-    },
-    {
-     "q": "What is the 'witching hour'?",
+     "q": "The 'witching hour' is described as a time when everyone is in a deep sleep. What mood does this phrase create?",
      "type": "word",
      "o": [
-      "A special moment in the night when everyone is asleep",
-      "Bedtime",
-      "Lunchtime",
-      "A clock in the hall"
+      "Mysterious and a little scary",
+      "Cheerful",
+      "Busy",
+      "Boring"
      ],
      "a": 0,
-     "why": "It's the darkest middle of the night, when strange things happen."
-    },
-    {
-     "q": "What is the giant doing when Sophie sees him?",
-     "type": "find",
-     "o": [
-      "Blowing something through a trumpet into a bedroom",
-      "Stealing food",
-      "Climbing a tree",
-      "Sleeping"
-     ],
-     "a": 0,
-     "why": "He's blowing a dream into a child's room."
+     "why": "It warns us something strange will happen."
     },
     {
      "q": "Why does the giant take Sophie?",
      "type": "infer",
      "o": [
-      "She saw him, and nobody is allowed to know about giants",
+      "She saw him, and no one may know giants exist",
       "He wants to eat her",
-      "She asked to go",
+      "She asked to come",
       "He needs a cook"
      ],
      "a": 0,
-     "why": "If she told people, they'd hunt him.",
+     "why": "If people found out, giants would be hunted.",
      "trap": {
-      "1": "That's what Sophie fears, but the BFG doesn't eat people."
+      "1": "That's what Sophie fears, but he doesn't eat people."
      }
+    },
+    {
+     "q": "Dahl first makes the giant seem terrifying, then gentle. Why?",
+     "type": "analyse",
+     "o": [
+      "To surprise readers and show you shouldn't judge by appearances",
+      "To confuse readers",
+      "Because the giant changes his mind",
+      "To make the book scarier"
+     ],
+     "a": 0,
+     "why": "A classic Dahl twist.",
+     "y6": true
+    },
+    {
+     "q": "Where does Sophie live at the start?",
+     "type": "find",
+     "o": [
+      "An orphanage",
+      "With her grandmother",
+      "In a castle",
+      "On a farm"
+     ],
+     "a": 0,
+     "why": "Run by the cruel Mrs Clonkers."
     }
    ],
    "predict": {
@@ -77,68 +78,60 @@
    "upTo": "the part where they visit Dream Country",
    "qs": [
     {
-     "q": "What does BFG stand for?",
-     "type": "find",
-     "o": [
-      "Big Friendly Giant",
-      "Big Funny Giant",
-      "Brave Fast Giant",
-      "Biggest Fattest Giant"
-     ],
-     "a": 0,
-     "why": "Big Friendly Giant."
-    },
-    {
-     "q": "What is the only food the BFG eats?",
-     "type": "find",
-     "o": [
-      "Snozzcumbers",
-      "Peaches",
-      "Chocolate",
-      "Children"
-     ],
-     "a": 0,
-     "why": "Snozzcumbers: disgusting, but he won't eat humans."
-    },
-    {
-     "q": "What happens when you drink frobscottle?",
-     "type": "find",
-     "o": [
-      "You do a whizzpopper",
-      "You fly",
-      "You grow",
-      "You fall asleep"
-     ],
-     "a": 0,
-     "why": "The bubbles go down, not up, which causes whizzpoppers (big burps... from the other end!)."
-    },
-    {
-     "q": "Why is the BFG bullied by the other giants?",
+     "q": "The other giants bully the BFG. What is the most likely reason?",
      "type": "infer",
      "o": [
-      "He's much smaller and won't eat people",
-      "He's too loud",
+      "He's smaller and refuses to eat people",
+      "He's louder",
       "He steals their food",
-      "He's mean"
+      "He's richer"
      ],
      "a": 0,
-     "why": "The others are huge and eat 'human beans'. He's a runt and kind."
+     "why": "He's a 'runt' and different."
     },
     {
-     "q": "What does the BFG collect in Dream Country?",
-     "type": "find",
+     "q": "The BFG mixes up words, like 'human beans'. What does this show about him, and how should readers feel?",
+     "type": "word",
      "o": [
-      "Dreams, in jars",
-      "Butterflies",
-      "Stars",
-      "Snozzcumbers"
+      "He never went to school, and readers find him funny but loveable",
+      "He's not clever, so readers should laugh at him",
+      "He's joking on purpose",
+      "He's speaking another language"
      ],
      "a": 0,
-     "why": "He catches dreams with a net and keeps them in jars."
+     "why": "His muddled words make him gentle and charming.",
+     "trap": {
+      "1": "He's wise in many ways. His language isn't a sign he's dim."
+     },
+     "y6": true
+    },
+    {
+     "q": "Compare the BFG with the Fleshlumpeater. Which statement is best?",
+     "type": "analyse",
+     "o": [
+      "Both are giants, but one protects children and the other eats them",
+      "They're the same, just different sizes",
+      "The Fleshlumpeater is kinder",
+      "The BFG is the strongest giant"
+     ],
+     "a": 0,
+     "why": "Same species, opposite hearts."
+    },
+    {
+     "q": "Why does Dahl include Dream Country?",
+     "type": "purpose",
+     "o": [
+      "To show the BFG's secret, beautiful job of giving children good dreams",
+      "To explain where giants sleep",
+      "To make the book longer",
+      "To show the BFG is a thief"
+     ],
+     "a": 0,
+     "why": "It reveals his gentle purpose."
     }
    ],
    "predict": {
-    "q": "Sophie wants to stop the giants eating children. Who do you think could help?",
+    "q": "Sophie wants to stop the giants eating children. Who might help?",
     "o": [
      "The Queen",
      "The police",
@@ -152,52 +145,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who do Sophie and the BFG go to for help?",
-     "type": "find",
+     "q": "Why do they go to the Queen instead of the police?",
+     "type": "infer",
      "o": [
-      "The Queen of England",
-      "The Prime Minister",
-      "Mrs Clonkers",
-      "The army general only"
+      "They need someone powerful enough to stop the giants",
+      "The Queen is Sophie's relative",
+      "The police are asleep",
+      "The BFG knows her"
      ],
      "a": 0,
-     "why": "They visit the Queen at Buckingham Palace."
+     "why": "Only a ruler can command an army."
     },
     {
-     "q": "How does the Queen find out about the giants?",
-     "type": "find",
+     "q": "The BFG mixes a nightmare for the Queen. Why is this a clever plan?",
+     "type": "analyse",
      "o": [
-      "The BFG gives her a dream about them",
-      "Sophie writes a letter",
-      "She sees it on TV",
-      "The giants visit"
+      "The Queen sees the danger for herself, so she believes Sophie",
+      "Nightmares are fun",
+      "It scares the Queen away",
+      "It's an accident"
      ],
      "a": 0,
-     "why": "He mixes a special nightmare showing giants eating children, then Sophie is there when she wakes."
+     "why": "Seeing is believing.",
+     "y6": true
     },
     {
-     "q": "How are the bad giants caught?",
+     "q": "How are the bad giants captured?",
      "type": "find",
      "o": [
-      "They're tied up while asleep and carried away by helicopters",
-      "They're shot",
+      "Tied up while asleep and carried off by helicopters",
+      "Shot",
       "They fall into the sea",
       "They give up"
      ],
      "a": 0,
-     "why": "Helicopters carry them off and they're kept in a giant pit."
+     "why": "Then kept in a huge pit."
     },
     {
-     "q": "What happens to the BFG at the end?",
-     "type": "find",
+     "q": "How does the BFG's life change at the end?",
+     "type": "infer",
      "o": [
-      "He gets a home near the palace and learns to read and write",
-      "He goes back to Giant Country",
+      "He's respected, safe and learns to read and write",
+      "He goes back to Giant Country alone",
       "He becomes King",
       "He shrinks"
      ],
      "a": 0,
-     "why": "He lives in a big house next to Sophie's cottage and becomes a writer."
+     "why": "From bullied outsider to honoured friend."
     }
    ]
   }
@@ -207,60 +201,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Sophie sees the giant at the witching hour",
-    "He carries her to Giant Country",
-    "They catch dreams",
-    "They visit the Queen"
+    "Sophie sees the giant at the witching hour"
    ],
-   "why": "Witching hour, Giant Country, dreams, the Queen."
+   "why": "He carries her to Giant Country"
   },
   {
-   "q": "Why does the BFG speak in a funny way?",
-   "type": "infer",
-   "o": [
-    "He never went to school",
-    "He's joking",
-    "He's very old",
-    "He has a cold"
-   ],
-   "a": 0,
-   "why": "He taught himself, so he mixes up words like 'human beans'."
-  },
-  {
-   "q": "Which word best describes the BFG?",
-   "type": "infer",
-   "o": [
-    "Gentle",
-    "Cruel",
-    "Lazy",
-    "Greedy"
-   ],
-   "a": 0,
-   "why": "He's kind, gives children good dreams and won't eat people."
-  },
-  {
-   "q": "What does 'human beans' mean?",
-   "type": "word",
-   "o": [
-    "Human beings, people",
-    "Vegetables",
-    "Giant food",
-    "Jelly beans"
-   ],
-   "a": 0,
-   "why": "It's the BFG's way of saying human beings."
-  },
-  {
-   "q": "What is special about who wrote the book, according to the ending?",
+   "q": "The ending hints the BFG wrote the book. Why is this a clever ending?",
    "type": "structure",
    "o": [
-    "It hints that the BFG wrote it himself",
-    "The Queen wrote it",
-    "Sophie drew it",
-    "There is no author"
+    "It ties back to his learning to write and makes the story feel real",
+    "It confuses readers",
+    "It's a mistake",
+    "It means Sophie lied"
    ],
    "a": 0,
-   "why": "The ending suggests the BFG learned to write and wrote this very book!"
+   "why": "A neat twist!",
+   "y6": true
+  },
+  {
+   "q": "What is the main theme?",
+   "type": "analyse",
+   "o": [
+    "Friendship and courage can defeat bullies",
+    "Giants are always bad",
+    "Dreams aren't real",
+    "Never go out at night"
+   ],
+   "a": 0,
+   "why": "Two outsiders team up."
   }
  ]
 }

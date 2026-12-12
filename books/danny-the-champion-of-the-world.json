@@ -11,16 +11,16 @@
    "upTo": "the part where Danny finds his dad in the pit",
    "qs": [
     {
-     "q": "Where do Danny and his dad live?",
-     "type": "find",
+     "q": "Danny calls his father 'the most marvellous and exciting father any boy ever had'. What does this show?",
+     "type": "infer",
      "o": [
-      "In a gypsy caravan behind a filling station",
-      "In a castle",
-      "In a flat",
-      "On a boat"
+      "Danny loves and admires him deeply",
+      "Danny is exaggerating to be funny",
+      "His father is rich",
+      "His father is strict"
      ],
      "a": 0,
-     "why": "They live in an old caravan next to their filling station and workshop."
+     "why": "They are very close."
     },
     {
      "q": "What is his father's 'deep dark secret'?",
@@ -32,37 +32,41 @@
       "He can fly"
      ],
      "a": 0,
-     "why": "He sneaks into Mr Hazell's wood at night to catch pheasants."
+     "why": "He sneaks into Mr Hazell's wood."
     },
     {
-     "q": "Why doesn't his father come home one night?",
-     "type": "find",
+     "q": "Danny drives the Baby Austin alone at night at nine years old. What does this show about him?",
+     "type": "analyse",
      "o": [
-      "He fell into a pit and broke his ankle",
-      "He got lost",
-      "He went to the pub",
-      "He was arrested"
+      "He's brave and loyal enough to break rules for his dad",
+      "He's reckless and enjoys danger",
+      "He wants to show off",
+      "He doesn't know it's dangerous"
      ],
      "a": 0,
-     "why": "A gamekeeper's trap pit catches him."
+     "why": "He's terrified but does it anyway.",
+     "trap": {
+      "1": "He's scared, not thrill-seeking."
+     },
+     "y6": true
     },
     {
-     "q": "How does Danny get to the wood to find him?",
-     "type": "find",
+     "q": "His dad has 'poaching fever'. What does that mean?",
+     "type": "word",
      "o": [
-      "He drives the Baby Austin car by himself at night",
-      "He walks",
-      "He rides a horse",
-      "He takes a bus"
+      "A strong urge to go poaching",
+      "An illness",
+      "A cooking style",
+      "A fear of the woods"
      ],
      "a": 0,
-     "why": "He's only nine but drives the little car very carefully."
+     "why": "He can't resist the adventure."
     }
    ],
    "predict": {
-    "q": "Danny's dad has a plan to catch lots of pheasants. What might it be?",
+    "q": "Danny's dad has a big plan to catch pheasants. What might it be?",
     "o": [
-     "Something sneaky with food",
+     "A sneaky trick with food",
      "A giant net",
      "Buying them",
      "Shooting them"
@@ -74,64 +78,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "Who is Mr Victor Hazell?",
-     "type": "find",
-     "o": [
-      "A rich, rude man who owns the wood",
-      "Danny's teacher",
-      "The doctor",
-      "A policeman"
-     ],
-     "a": 0,
-     "why": "He's snobby and was rude to Danny's dad."
-    },
-    {
-     "q": "What is Danny's 'Sleeping Beauty' plan?",
-     "type": "find",
-     "o": [
-      "Putting sleeping pills inside raisins for the pheasants",
-      "Singing to the birds",
-      "Hiding in a tree",
-      "Using a magic potion"
-     ],
-     "a": 0,
-     "why": "The pheasants eat the raisins and fall asleep."
-    },
-    {
-     "q": "Who helps hide the pheasants in her pram?",
-     "type": "find",
-     "o": [
-      "Mrs Clipstone, the vicar's wife",
-      "Danny's mum",
-      "Mr Hazell's maid",
-      "A policewoman"
-     ],
-     "a": 0,
-     "why": "She wheels them through the village."
-    },
-    {
-     "q": "What goes wrong in the village?",
-     "type": "find",
-     "o": [
-      "The pheasants wake up and fly out",
-      "The police find them",
-      "The pram breaks",
-      "It rains"
-     ],
-     "a": 0,
-     "why": "They wake and land all over Mr Hazell's fancy car!"
-    },
-    {
-     "q": "Why is Danny called 'the champion of the world'?",
+     "q": "Why do the villagers help Danny and his dad?",
      "type": "infer",
      "o": [
-      "His plan catches more pheasants than anyone ever",
-      "He wins a race",
-      "He's the fastest driver",
-      "He wins a prize at school"
+      "They dislike Mr Hazell too",
+      "They're paid",
+      "They're scared",
+      "They're related"
      ],
      "a": 0,
-     "why": "His dad says it's the greatest poaching idea ever."
+     "why": "He's rude to everyone."
+    },
+    {
+     "q": "Poaching is against the law, yet readers cheer for Danny. Why?",
+     "type": "analyse",
+     "o": [
+      "Mr Hazell is rude and snobby, so it feels like fair revenge",
+      "Poaching is legal",
+      "Danny never poaches",
+      "Readers like pheasants"
+     ],
+     "a": 0,
+     "why": "Dahl makes Hazell the villain."
+    },
+    {
+     "q": "What is the 'Sleeping Beauty' plan?",
+     "type": "find",
+     "o": [
+      "Sleeping pills inside raisins for the pheasants",
+      "Singing to the birds",
+      "Hiding in a tree",
+      "A magic potion"
+     ],
+     "a": 0,
+     "why": "Clever and quiet!"
+    },
+    {
+     "q": "The pheasants wake up and land on Mr Hazell's Rolls-Royce. Why is this ending satisfying?",
+     "type": "infer",
+     "o": [
+      "The villain is embarrassed by the very birds he cared about",
+      "The birds are safe forever",
+      "Danny gets rich",
+      "Hazell becomes kind"
+     ],
+     "a": 0,
+     "why": "Perfect comic justice.",
+     "y6": true
     }
    ]
   }
@@ -141,48 +134,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Danny lives in a caravan with his dad",
-    "Dad falls in a pit",
-    "Danny invents the Sleeping Beauty",
-    "The pheasants wake up in the village"
+    "Danny lives in a caravan with his dad"
    ],
-   "why": "Caravan, pit, plan, wake-up."
+   "why": "Dad falls into a pit"
   },
   {
-   "q": "Which word best describes Danny's dad?",
-   "type": "infer",
+   "q": "At the end Dahl writes a note to readers about what children need from parents. What is his message?",
+   "type": "purpose",
    "o": [
-    "Loving and fun",
-    "Strict and cold",
-    "Lazy",
-    "Mean"
+    "Children want parents who are 'sparky', fun and present",
+    "Parents should be strict",
+    "Parents should buy gifts",
+    "Children should raise themselves"
    ],
    "a": 0,
-   "why": "Danny calls him 'the most marvellous and exciting father any boy ever had'."
+   "why": "Danny's dad shows what a great parent looks like.",
+   "y6": true
   },
   {
-   "q": "Why do people in the village help Danny and his dad?",
-   "type": "infer",
+   "q": "What is the most important theme of the book?",
+   "type": "analyse",
    "o": [
-    "They don't like Mr Hazell either",
-    "They're paid",
-    "They're scared",
-    "They're related"
+    "The bond between a father and son",
+    "How to catch pheasants",
+    "Living in a caravan",
+    "Cars"
    ],
    "a": 0,
-   "why": "Hazell is rude to everyone."
-  },
-  {
-   "q": "Who tells the story?",
-   "type": "structure",
-   "o": [
-    "Danny",
-    "His dad",
-    "Mr Hazell",
-    "A pheasant"
-   ],
-   "a": 0,
-   "why": "Danny tells it in first person."
+   "why": "Every adventure is about Danny and his dad."
   }
  ]
 }

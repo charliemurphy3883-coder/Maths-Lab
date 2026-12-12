@@ -11,52 +11,41 @@
    "upTo": "the part where she points her finger at the Greggs",
    "qs": [
     {
-     "q": "Who lives on the farm next door?",
-     "type": "find",
-     "o": [
-      "The Gregg family",
-      "The Twits",
-      "The Wormwoods",
-      "The Heffleys"
-     ],
-     "a": 0,
-     "why": "Mr and Mrs Gregg and their sons Philip and William."
-    },
-    {
-     "q": "What do the Greggs love doing that the girl hates?",
-     "type": "find",
-     "o": [
-      "Hunting and shooting animals",
-      "Playing loud music",
-      "Fishing",
-      "Picking flowers"
-     ],
-     "a": 0,
-     "why": "They love shooting, which she can't stand."
-    },
-    {
-     "q": "What happened to her teacher, Mrs Winter?",
-     "type": "find",
-     "o": [
-      "She grew whiskers and a tail like a cat",
-      "She turned into a frog",
-      "She disappeared",
-      "She shrank"
-     ],
-     "a": 0,
-     "why": "After Mrs Winter called her stupid, the girl put the Magic Finger on her."
-    },
-    {
-     "q": "When does the Magic Finger work?",
+     "q": "The narrator says she can't stop the Magic Finger when she 'sees red'. What does 'sees red' mean?",
      "type": "infer",
      "o": [
-      "When the girl gets really angry",
-      "Whenever she wants",
-      "Only at night",
-      "When she sneezes"
+      "Becomes very angry",
+      "Sees blood",
+      "Wears red glasses",
+      "Gets embarrassed"
      ],
      "a": 0,
-     "why": "She gets hot and tingly when she's furious, and then the magic happens."
+     "why": "An idiom for fury."
+    },
+    {
+     "q": "The girl turned her teacher into a cat-like creature for calling her stupid. Was that fair?",
+     "type": "analyse",
+     "o": [
+      "It was a harsh punishment for a mean comment",
+      "Yes, completely fair",
+      "The teacher deserved worse",
+      "The teacher was kind"
+     ],
+     "a": 0,
+     "why": "The power is strong and hard to control."
+    },
+    {
+     "q": "Why does the girl warn the Greggs before using her finger?",
+     "type": "infer",
+     "o": [
+      "She'd rather they stop than be punished",
+      "She wants to show off",
+      "She's scared of them",
+      "She hates ducks"
+     ],
+     "a": 0,
+     "why": "She gives them a chance.",
+     "y6": true
     }
    ],
    "predict": {
@@ -74,64 +63,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What happens to the Greggs the next morning?",
+     "q": "What happens to the Greggs?",
      "type": "find",
      "o": [
       "They shrink and grow wings",
       "They become giants",
-      "They turn into ducks completely",
-      "They lose their voices"
+      "They lose their voices",
+      "They turn invisible"
      ],
      "a": 0,
-     "why": "They shrink to tiny size and grow wings instead of arms."
+     "why": "Duck-sized with wings!"
     },
     {
-     "q": "What do the four ducks get?",
-     "type": "find",
+     "q": "The ducks now have guns and the Greggs are hunted. What is Dahl doing with this swap?",
+     "type": "analyse",
      "o": [
-      "Arms and the Greggs' house",
-      "Guns",
-      "A car",
-      "Human voices only"
+      "Making the Greggs experience exactly what they did to the ducks",
+      "Showing ducks are dangerous",
+      "Making a joke with no message",
+      "Teaching about guns"
      ],
      "a": 0,
-     "why": "The ducks grow arms and move into the house!"
+     "why": "Role reversal teaches empathy.",
+     "y6": true
     },
     {
-     "q": "Where do the Greggs have to sleep?",
-     "type": "find",
-     "o": [
-      "In a nest in a tree",
-      "In the barn",
-      "In the girl's house",
-      "In the car"
-     ],
-     "a": 0,
-     "why": "They build a nest, which is hard without hands."
-    },
-    {
-     "q": "Why do the Greggs finally promise to stop shooting?",
+     "q": "Why do the Greggs smash their guns at the end?",
      "type": "infer",
      "o": [
-      "The ducks point guns at them and they know how it feels",
-      "The girl says please",
-      "The police come",
-      "They run out of bullets"
+      "They finally understand how hunted animals feel",
+      "The ducks make them",
+      "They're broken anyway",
+      "They swap to fishing"
      ],
      "a": 0,
-     "why": "They see what it's like to be hunted."
+     "why": "They've learned their lesson."
     },
     {
-     "q": "What do the Greggs change their name to?",
-     "type": "find",
+     "q": "The Greggs change their name to 'Egg'. Why is this funny?",
+     "type": "word",
      "o": [
-      "Egg",
-      "Duck",
-      "Nest",
-      "Feather"
+      "It's a duck joke and shows they've changed",
+      "Egg is a common name",
+      "It's an accident",
+      "They lose a letter"
      ],
      "a": 0,
-     "why": "They become 'Mr and Mrs Egg'."
+     "why": "A new name for a new start."
     }
    ]
   }
@@ -141,60 +119,22 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mrs Winter grows whiskers",
-    "The Greggs shoot ducks",
-    "The Greggs shrink and grow wings",
-    "The Greggs promise never to shoot again"
+    "Mrs Winter grows whiskers"
    ],
-   "why": "Teacher, shooting, wings, promise."
+   "why": "The Greggs shoot ducks"
   },
   {
-   "q": "What is the main message of the story?",
+   "q": "What is the main message?",
    "type": "purpose",
    "o": [
-    "Treat animals the way you'd want to be treated",
-    "Always do your homework",
-    "Never go outside",
-    "Magic is dangerous"
+    "Treat animals as you would want to be treated",
+    "Never get angry",
+    "Magic is dangerous",
+    "Don't live on farms"
    ],
    "a": 0,
-   "why": "The Greggs learn how it feels to be hunted."
-  },
-  {
-   "q": "Who tells the story?",
-   "type": "structure",
-   "o": [
-    "The girl with the Magic Finger",
-    "Mr Gregg",
-    "A duck",
-    "Mrs Winter"
-   ],
-   "a": 0,
-   "why": "She tells it as 'I'. We never learn her name!"
-  },
-  {
-   "q": "How does the girl feel about using the finger?",
-   "type": "infer",
-   "o": [
-    "She can't always control it",
-    "She loves showing off with it",
-    "She uses it every day",
-    "It never works"
-   ],
-   "a": 0,
-   "why": "It happens when she sees red, not on purpose."
-  },
-  {
-   "q": "Which word best describes the girl?",
-   "type": "infer",
-   "o": [
-    "Kind to animals",
-    "Lazy",
-    "Mean",
-    "Scared"
-   ],
-   "a": 0,
-   "why": "She stands up for the ducks and deer."
+   "why": "Empathy for animals.",
+   "y6": true
   }
  ]
 }

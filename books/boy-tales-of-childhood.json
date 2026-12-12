@@ -11,40 +11,41 @@
    "upTo": "the part about the sweet shop and Mrs Pratchett",
    "qs": [
     {
-     "q": "What kind of book is Boy?",
+     "q": "Boy is an autobiography. What does that mean?",
      "type": "structure",
      "o": [
-      "Roald Dahl's true story of his childhood",
-      "A made-up fairy tale",
-      "A comic",
-      "A poem"
+      "Dahl tells the true story of his own life",
+      "Someone else writes about Dahl",
+      "It's a made-up adventure",
+      "It's a book of poems"
      ],
      "a": 0,
-     "why": "It's an autobiography: Dahl tells his own story."
+     "why": "'Auto' = self."
     },
     {
-     "q": "What trick did Roald and his friends play on Mrs Pratchett?",
-     "type": "find",
-     "o": [
-      "Put a dead mouse in a jar of sweets",
-      "Stole her money",
-      "Locked her shop",
-      "Painted her door"
-     ],
-     "a": 0,
-     "why": "The 'Great Mouse Plot'."
-    },
-    {
-     "q": "What was Mrs Pratchett like?",
+     "q": "Dahl describes Mrs Pratchett's filthy hands in great detail. Why?",
      "type": "infer",
      "o": [
-      "Dirty and nasty to children",
-      "Kind and clean",
-      "Funny",
-      "Young"
+      "To make readers share his disgust and understand the boys' revenge",
+      "To describe cleaning",
+      "To show she was poor",
+      "He liked her"
      ],
      "a": 0,
-     "why": "She had filthy hands and was mean to the boys."
+     "why": "Details make us side with the boys."
+    },
+    {
+     "q": "How might Dahl's real childhood have shaped his stories?",
+     "type": "analyse",
+     "o": [
+      "Cruel adults he met became the villains in his books",
+      "He wrote only about Norway",
+      "He never used real life",
+      "He copied his teachers' books"
+     ],
+     "a": 0,
+     "why": "Mrs Pratchett feels like a Dahl villain!",
+     "y6": true
     },
     {
      "q": "Where did the family go for summer holidays?",
@@ -56,28 +57,28 @@
       "Scotland"
      ],
      "a": 0,
-     "why": "Dahl's parents were Norwegian."
+     "why": "His parents were Norwegian."
     }
    ]
   },
   {
-   "label": "Part 2: Boarding school",
+   "label": "Part 2: School days",
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What punishment was common at his schools?",
-     "type": "find",
+     "q": "Dahl writes about caning without much complaint at the time, but criticises it as an adult. What does this show?",
+     "type": "infer",
      "o": [
-      "Being caned (hit with a stick)",
-      "Detention only",
-      "Extra homework",
-      "No punishment"
+      "His view changed as he grew up and understood it was wrong",
+      "He liked being caned",
+      "It didn't hurt",
+      "He forgot about it"
      ],
      "a": 0,
-     "why": "Schools used canes then, which Dahl hated."
+     "why": "Hindsight changes how we see things."
     },
     {
-     "q": "Which chocolate company sent new bars for boys at Repton to test?",
+     "q": "Which chocolate company sent new bars to Repton for boys to test?",
      "type": "find",
      "o": [
       "Cadbury",
@@ -86,31 +87,32 @@
       "Mars"
      ],
      "a": 0,
-     "why": "This gave him the idea of an inventing room, like Wonka's!"
+     "why": "A dream job for a schoolboy!"
     },
     {
-     "q": "Why might the chocolate testing be important to his later books?",
-     "type": "infer",
+     "q": "How is the chocolate-testing memory connected to his later writing?",
+     "type": "analyse",
      "o": [
-      "It inspired Charlie and the Chocolate Factory",
+      "It inspired the inventing room in Charlie and the Chocolate Factory",
       "It made him a chef",
-      "He opened a shop",
-      "It made him sick"
+      "It made him hate chocolate",
+      "It's not connected"
      ],
      "a": 0,
-     "why": "He dreamed of working in a chocolate inventing room."
+     "why": "He dreamed of inventing new bars."
     },
     {
-     "q": "What job did he take after school?",
-     "type": "find",
+     "q": "Why does Dahl include his mother's letters and his love for her?",
+     "type": "purpose",
      "o": [
-      "Working for the Shell oil company",
-      "Teacher",
-      "Chocolate maker",
-      "Pilot straight away"
+      "To show how important family was to him",
+      "To fill space",
+      "To show she was strict",
+      "To complain about her"
      ],
      "a": 0,
-     "why": "He wanted to travel to faraway places."
+     "why": "He wrote to her every week.",
+     "y6": true
     }
    ]
   }
@@ -120,48 +122,34 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "The Great Mouse Plot",
-    "Holidays in Norway",
-    "Testing Cadbury chocolate at Repton",
-    "Starting work at Shell"
+    "The Great Mouse Plot"
    ],
-   "why": "Mouse plot, Norway, chocolate, Shell."
+   "why": "Holidays in Norway"
   },
   {
-   "q": "How is this different from Dahl's other books?",
-   "type": "structure",
+   "q": "How is reading Boy different from reading Matilda?",
+   "type": "analyse",
    "o": [
-    "It's true, not made up",
-    "It has no pictures",
-    "It's about animals",
-    "It's very short"
+    "Boy is real memories, so the cruelty actually happened",
+    "Boy is funnier",
+    "Boy has magic",
+    "There's no difference"
    ],
    "a": 0,
-   "why": "It's his real memories."
+   "why": "True stories hit differently.",
+   "y6": true
   },
   {
-   "q": "Which word best describes young Roald?",
-   "type": "infer",
+   "q": "Dahl calls his headmaster 'a frightening figure'. What does 'figure' mean here?",
+   "type": "word",
    "o": [
-    "Cheeky",
-    "Shy",
-    "Lazy",
-    "Mean"
+    "Person",
+    "Number",
+    "Shape",
+    "Statue"
    ],
    "a": 0,
-   "why": "He loved jokes and mischief."
-  },
-  {
-   "q": "Why do you think Dahl wrote about mean grown-ups in his stories?",
-   "type": "infer",
-   "o": [
-    "He met some cruel grown-ups as a child",
-    "He didn't know any adults",
-    "His parents were mean",
-    "He wanted to scare kids"
-   ],
-   "a": 0,
-   "why": "Cruel teachers and shopkeepers stayed in his memory."
+   "why": "A frightening PERSON."
   }
  ]
 }

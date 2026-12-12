@@ -11,52 +11,56 @@
    "upTo": "the part where Mr Hoppy starts swapping tortoises",
    "qs": [
     {
-     "q": "Who does Mr Hoppy love?",
-     "type": "find",
-     "o": [
-      "Mrs Silver, who lives below him",
-      "His sister",
-      "The shop lady",
-      "Nobody"
-     ],
-     "a": 0,
-     "why": "He's too shy to tell her."
-    },
-    {
-     "q": "Who does Mrs Silver love most?",
-     "type": "find",
-     "o": [
-      "Her tortoise, Alfie",
-      "Mr Hoppy",
-      "Her cat",
-      "Her son"
-     ],
-     "a": 0,
-     "why": "She wishes Alfie would grow bigger."
-    },
-    {
-     "q": "What is 'Esio Trot'?",
-     "type": "word",
-     "o": [
-      "'Tortoise' spelt backwards",
-      "A magic word from Italy",
-      "Mr Hoppy's name",
-      "A town"
-     ],
-     "a": 0,
-     "why": "Mr Hoppy says it's a magic tortoise language."
-    },
-    {
-     "q": "Why does Mr Hoppy buy lots of tortoises?",
+     "q": "Mr Hoppy has loved Mrs Silver for years but never told her. Why?",
      "type": "infer",
      "o": [
-      "To swap them for bigger ones so Alfie seems to grow",
-      "To open a shop",
-      "To eat them",
-      "For a race"
+      "He's very shy",
+      "He doesn't like her",
+      "He's too busy",
+      "She's never home"
      ],
      "a": 0,
-     "why": "He secretly swaps in slightly bigger tortoises."
+     "why": "He can't find the courage."
+    },
+    {
+     "q": "'Esio Trot' is 'tortoise' backwards. Why does Mr Hoppy say it's a special language?",
+     "type": "word",
+     "o": [
+      "To make his trick seem like real magic",
+      "Because tortoises speak backwards",
+      "To confuse Mrs Silver's neighbours",
+      "It's the tortoise's name"
+     ],
+     "a": 0,
+     "why": "It sounds mysterious."
+    },
+    {
+     "q": "Is Mr Hoppy's trick honest?",
+     "type": "analyse",
+     "o": [
+      "No, but it comes from love and harms no one",
+      "Yes, completely",
+      "No, and it's cruel",
+      "It's real magic, so it doesn't matter"
+     ],
+     "a": 0,
+     "why": "Readers forgive him because his heart is good.",
+     "trap": {
+      "2": "The tortoises are well cared for."
+     },
+     "y6": true
+    },
+    {
+     "q": "How many tortoises does Mr Hoppy buy?",
+     "type": "find",
+     "o": [
+      "About 140",
+      "Two",
+      "Ten",
+      "One thousand"
+     ],
+     "a": 0,
+     "why": "He buys from every pet shop in London."
     }
    ]
   },
@@ -65,52 +69,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "How does Mr Hoppy swap the tortoises?",
-     "type": "find",
+     "q": "Why must Mr Hoppy swap in a SMALLER tortoise?",
+     "type": "infer",
      "o": [
-      "With a long grabbing pole from his balcony",
-      "He sneaks into her flat",
-      "He asks her",
-      "With a net"
+      "Alfie has 'grown' too big to fit through the door",
+      "Mrs Silver wants a smaller one",
+      "The big one ran away",
+      "He ran out of big ones"
      ],
      "a": 0,
-     "why": "He lowers a special hook to her balcony."
+     "why": "His plan works too well!"
     },
     {
-     "q": "What happens when Alfie gets 'too big'?",
-     "type": "find",
+     "q": "How does Mrs Silver feel about Alfie's growth?",
+     "type": "infer",
      "o": [
-      "He can't fit through the door, so they shrink him a little",
-      "He runs away",
-      "He gets sick",
-      "Nothing"
+      "Delighted and grateful",
+      "Scared",
+      "Suspicious",
+      "Angry"
      ],
      "a": 0,
-     "why": "Mr Hoppy has to swap in a slightly smaller one."
+     "why": "She thanks Mr Hoppy."
     },
     {
-     "q": "How does the story end for Mr Hoppy?",
-     "type": "find",
+     "q": "The real Alfie ends up with a girl who notices he grows slowly over years. What is Dahl showing?",
+     "type": "analyse",
      "o": [
-      "He and Mrs Silver get married",
-      "He moves away",
-      "She finds out and is angry",
-      "He becomes a vet"
+      "Real growth takes time, unlike the trick",
+      "Girls are better pet owners",
+      "Tortoises never grow",
+      "Mr Hoppy was wrong"
      ],
      "a": 0,
-     "why": "She's so grateful she says yes."
+     "why": "A gentle, funny twist.",
+     "y6": true
     },
     {
-     "q": "What happens to the real Alfie?",
-     "type": "find",
+     "q": "What is the main idea of the story?",
+     "type": "purpose",
      "o": [
-      "A girl named Roberta buys him, and he grows big over many years",
-      "He's lost forever",
-      "Mrs Silver keeps him",
-      "He's set free"
+      "Love can make people brave and creative",
+      "Pets should be big",
+      "Never lie",
+      "Shopping is fun"
      ],
      "a": 0,
-     "why": "Roberta Squibb owns him, and he slowly grows."
+     "why": "Mr Hoppy goes to great lengths for love."
     }
    ]
   }
@@ -120,48 +125,22 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Mr Hoppy loves Mrs Silver",
-    "He teaches her the magic words",
-    "He swaps the tortoises",
-    "They get married"
+    "Mr Hoppy loves Mrs Silver from afar"
    ],
-   "why": "Love, magic words, swapping, marriage."
+   "why": "He teaches her the magic words"
   },
   {
-   "q": "Is Mr Hoppy's trick honest?",
+   "q": "Mrs Silver never discovers the trick. How does this affect the ending?",
    "type": "infer",
    "o": [
-    "No, but it's kind-hearted",
-    "Yes, totally",
-    "It's real magic",
-    "He tells her the truth"
+    "It keeps the ending happy and sweet",
+    "It makes it sad",
+    "It makes Mr Hoppy feel guilty",
+    "It's a mystery left unsolved"
    ],
    "a": 0,
-   "why": "It's a sneaky trick, but done out of love."
-  },
-  {
-   "q": "Which word best describes Mr Hoppy?",
-   "type": "infer",
-   "o": [
-    "Shy",
-    "Loud",
-    "Mean",
-    "Lazy"
-   ],
-   "a": 0,
-   "why": "He's too shy to say how he feels."
-  },
-  {
-   "q": "Why does the author use 'tortoise' backwards?",
-   "type": "purpose",
-   "o": [
-    "To make it sound like a magic spell",
-    "To confuse the reader",
-    "It's a mistake",
-    "To rhyme"
-   ],
-   "a": 0,
-   "why": "Backwards words sound mysterious."
+   "why": "Everyone ends up happy.",
+   "y6": true
   }
  ]
 }

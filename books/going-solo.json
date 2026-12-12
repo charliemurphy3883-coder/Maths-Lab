@@ -11,52 +11,53 @@
    "upTo": "the part where the war begins",
    "qs": [
     {
-     "q": "Where did Dahl go to work for Shell?",
-     "type": "find",
-     "o": [
-      "East Africa (Tanganyika)",
-      "America",
-      "Norway",
-      "India"
-     ],
-     "a": 0,
-     "why": "He lived in Dar es Salaam."
-    },
-    {
-     "q": "Which dangerous animal did he meet in Africa?",
-     "type": "find",
-     "o": [
-      "A deadly mamba snake",
-      "A shark",
-      "A bear",
-      "A crocodile in his bath"
-     ],
-     "a": 0,
-     "why": "Green and black mambas were feared."
-    },
-    {
-     "q": "What happened with the lion?",
-     "type": "find",
-     "o": [
-      "It carried off the cook's wife but dropped her unhurt",
-      "It ate Dahl's dog",
-      "It chased Dahl's car",
-      "It was a pet"
-     ],
-     "a": 0,
-     "why": "A shot scared the lion and it dropped her."
-    },
-    {
-     "q": "Is this book true or made up?",
+     "q": "Going Solo follows on from which book?",
      "type": "structure",
      "o": [
-      "True, it's about Dahl's life",
-      "Made up",
-      "Half fairy tale",
-      "A poem"
+      "Boy",
+      "Matilda",
+      "The BFG",
+      "Danny"
      ],
      "a": 0,
-     "why": "It's the second part of his autobiography, after Boy."
+     "why": "It's part two of his life story."
+    },
+    {
+     "q": "Dahl describes the green mamba's speed and venom in detail. What is the effect?",
+     "type": "infer",
+     "o": [
+      "It builds tension and shows how dangerous Africa could be",
+      "It teaches snake care",
+      "It makes the snake seem cute",
+      "It's boring"
+     ],
+     "a": 0,
+     "why": "Real danger, told like a thriller."
+    },
+    {
+     "q": "Why do true stories of danger feel different from made-up ones?",
+     "type": "analyse",
+     "o": [
+      "Readers know it really happened, which makes it more gripping",
+      "They're always funnier",
+      "They're shorter",
+      "They have no danger"
+     ],
+     "a": 0,
+     "why": "Truth adds weight.",
+     "y6": true
+    },
+    {
+     "q": "What did the lion carry off?",
+     "type": "find",
+     "o": [
+      "The cook's wife, who it dropped unhurt",
+      "A goat",
+      "Dahl's dog",
+      "A child"
+     ],
+     "a": 0,
+     "why": "A shot scared the lion."
     }
    ]
   },
@@ -65,52 +66,53 @@
    "upTo": "the end of the book",
    "qs": [
     {
-     "q": "What did Dahl join when the war started?",
-     "type": "find",
+     "q": "Dahl crashes on his very first flight to the squadron. What does this suggest about the war?",
+     "type": "infer",
      "o": [
-      "The RAF, to be a fighter pilot",
-      "The navy",
-      "The army as a cook",
-      "Nothing"
+      "Pilots were sent into danger with little training or support",
+      "Planes were safe",
+      "He was a bad pilot",
+      "It was a game"
      ],
      "a": 0,
-     "why": "He trained as a pilot in Kenya."
+     "why": "He was given wrong directions."
     },
     {
-     "q": "What happened on his first flight to his squadron?",
-     "type": "find",
+     "q": "Dahl calls the fighting in Greece 'a shambles'. What does 'shambles' mean?",
+     "type": "word",
      "o": [
-      "He crashed in the desert and was badly hurt",
-      "He shot down five planes",
-      "He got lost in the sea",
-      "He landed safely"
+      "A chaotic mess",
+      "A victory",
+      "A celebration",
+      "A building"
      ],
      "a": 0,
-     "why": "His Gladiator ran out of fuel and he crashed in Libya."
+     "why": "A handful of planes against a huge enemy."
     },
     {
-     "q": "Where did he fly Hurricanes against huge enemy forces?",
-     "type": "find",
+     "q": "What changes in Dahl's tone from Africa to the war?",
+     "type": "analyse",
      "o": [
-      "Greece",
-      "England",
-      "Australia",
-      "Norway"
+      "From light and adventurous to more serious and sad",
+      "From sad to funny",
+      "It stays the same",
+      "From serious to silly"
      ],
      "a": 0,
-     "why": "He fought in Greece with very few planes."
+     "why": "Friends die; it's no longer a game."
     },
     {
-     "q": "Why was he sent home?",
-     "type": "find",
+     "q": "Why might Dahl have written about his war experience for young readers?",
+     "type": "purpose",
      "o": [
-      "Bad headaches from his crash injuries",
-      "He wanted a holiday",
-      "He was in trouble",
-      "The war ended"
+      "So they understand the courage and cost of war",
+      "To make war look exciting",
+      "To brag",
+      "To teach flying"
      ],
      "a": 0,
-     "why": "He went home to his mother in England."
+     "why": "He's honest about fear and loss.",
+     "y6": true
     }
    ]
   }
@@ -120,12 +122,22 @@
    "q": "Put these events in order.",
    "type": "order",
    "items": [
-    "Working for Shell in Africa",
-    "Joining the RAF",
-    "Crashing in the desert",
-    "Flying Hurricanes in Greece"
+    "Working for Shell in Africa"
    ],
-   "why": "Africa, RAF, crash, Greece."
+   "why": "Joining the RAF"
+  },
+  {
+   "q": "Why do you think the book is called Going Solo?",
+   "type": "infer",
+   "o": [
+    "He's alone, far from home, flying by himself",
+    "He sings solo",
+    "He plays tennis",
+    "He travelled with friends"
+   ],
+   "a": 0,
+   "why": "A pilot flying alone goes 'solo'.",
+   "y6": true
   },
   {
    "q": "Which word best describes Dahl in this book?",
@@ -133,35 +145,11 @@
    "o": [
     "Brave",
     "Lazy",
-    "Scared of everything",
+    "Careless",
     "Bored"
    ],
    "a": 0,
-   "why": "He faced snakes, lions and battles."
-  },
-  {
-   "q": "Why do you think the book is called Going Solo?",
-   "type": "infer",
-   "o": [
-    "He was out on his own, flying alone and far from home",
-    "He sang solo",
-    "He played tennis",
-    "He travelled with friends"
-   ],
-   "a": 0,
-   "why": "A pilot flying alone goes 'solo'."
-  },
-  {
-   "q": "Who did he write letters to the whole time?",
-   "type": "find",
-   "o": [
-    "His mother",
-    "His teacher",
-    "The King",
-    "His sister only"
-   ],
-   "a": 0,
-   "why": "He wrote to his mother almost every week."
+   "why": "Snakes, lions, war."
   }
  ]
 }
